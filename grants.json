@@ -1,58 +1,11 @@
 {
-  "fetched_at": "2026-11-28T00:24:44.257485+00:00",
-  "fetched_at_kst": "2026-11-28 09:24 KST",
+  "fetched_at": "2026-11-28T22:42:59.087766+00:00",
+  "fetched_at_kst": "2026-11-29 07:42 KST",
   "source": "K-Startup 공공데이터 API + detail page",
-  "total": 177,
-  "detail_fetch_success_count": 177,
+  "total": 176,
+  "detail_fetch_success_count": 176,
   "detail_fetch_failed_count": 0,
   "items": [
-    {
-      "pbanc_sn": 179848,
-      "title": "2027 지역 창업 솔버톤 대회",
-      "organization": "주식회사 유디임팩트",
-      "supervising_institution": "민간",
-      "category": "창업교육",
-      "region": "전국",
-      "application_period": {
-        "start": "2026-11-16",
-        "end": "2026-11-28",
-        "d_day": "D-day"
-      },
-      "target": [
-        "대학생",
-        "일반인",
-        "대학",
-        "1인 창조기업"
-      ],
-      "startup_period": [
-        "예비창업자",
-        "1년미만",
-        "2년미만",
-        "3년미만"
-      ],
-      "age": [
-        "만 20세 이상 ~ 만 39세 이하"
-      ],
-      "contact": "07041558534",
-      "summary": "비수도권 대학 예비·초기창업자의 지역 문제 해결형 창업 아이템을 발굴하여 인큐베이팅, VC 1:1 오피스아워, 투자연계 및 총 상금 4,000만 원을 지원하는 사업입니다",
-      "application_target_detail": "비수도권(서울·경기·인천 외) 소재 대학(원) 재학생·휴학생 또는 졸업 3년 이내인 자로 구성된 예비창업자 및 초기창업자(창업 3년 이내)\n\n- 1인 또는 최대 5인 이내 팀\n- 팀 지원 시 팀원 과반수가 비수도권 대학(원) 소속 또는 출신일 것\n- 지역 문제 해결과 연계된 창업 아이템을 보유한 자",
-      "exclusion_target": "",
-      "preferential": "",
-      "detail_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179848",
-      "detail_fetch_status": "success",
-      "detail_fetch_error": null,
-      "detail_raw": "2027 지역 창업 솔버톤 대회\n사업안내 바로가기\n지원분야\n창업교육\n대상연령\n만 20세 이상 ~ 만 39세 이하\n기관구분\n민간\n담당부서\nAI IMPACT\n지역\n전국\n접수기간\n2026-11-16 ~ 2026-11-28 18:00\n주관기관명\n주식회사 유디임팩트\n대상\n대학생, 일반인, 대학, 1인 창조기업\n창업업력\n예비창업자, 1년미만, 2년미만, 3년미만\n연락처\n070-4155-8534\n2027 지역 창업 솔버톤 대회\n※(유의)해당 공고는 중소벤처기업부와 창업진흥원이 아닌 민간에서 지원하는 사업으로, 신청부터 관리까지 모든 과정을 해당기관에서 전담\n비수도권 대학 예비·초기창업자의 지역 문제 해결형 창업 아이템을 발굴하여 인큐베이팅, VC 1:1 오피스아워, 투자연계 및 총 상금 4,000만 원을 지원하는 사업입니다\n2026년 11월 19일\n주식회사 유디임팩트\n신청방법 및 대상\n신청기간\n2026.11.16(월) 18:00\r\n~\r\n2026.11.28(토) 18:00\r\n까지\n신청방법\n온라인 접수 :\n접수 바로가기\n신청대상\n비수도권(서울·경기·인천 외) 소재 대학(원) 재학생·휴학생 또는 졸업 3년 이내인 자로 구성된 예비창업자 및 초기창업자(창업 3년 이내)\n- 1인 또는 최대 5인 이내 팀\n- 팀 지원 시 팀원 과반수가 비수도권 대학(원) 소속 또는 출신일 것\n- 지역 문제 해결과 연계된 창업 아이템을 보유한 자\n신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.\n제출서류\n온라인 구글폼 지원\n온라인 구글폼 지원\n제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.\n선정절차 및 평가방법\n1차 서류 평가를 통한 내부 심사를 통한 선정\nRound 1. 지원서 접수\nRound 2. 서류 심사\nRound 3. 발표 심사\nRound 4. 최종 선발\n교육안내\n2027 지역 창업 솔버톤 사전 웨비나 (무료)\n일시: 2026. 11. 23(월) 18:00~\n장소: 온라인 (접속 링크는 신청자에게 개별 안내)\n내용: 솔버톤 대회 소개 및 지역 창업가 특강 「지역에서 창업한다는 것, 그리고 AI」(다른 파도 이강희 대표)\n· Part 1. 하동에서의 로컬 창업 경험\n· Part 2. 지역 기업 대상 AI 적용(AX) 사례\n교육비: 무료\n신청: https://forms.gle/LCiKjcS9qjNssAsSA\n2027 지역 창업 솔버톤 대회 (무료)\n일시: 2027. 1. 18(월) 본선 [시간]\n장소: 과학기술회관 (서울 강남구)\n내용: 지역 문제 해결형 창업 아이템 경진대회\n· 진행 절차: 참가 신청(~11.27) → 서류 심사 → [발표 심사] → 선발팀 인큐베이팅 → 본선(1.18)\n· 선발팀 지원: 창업 아이템 고도화 컨설팅, VC 1:1 오피스아워, 투자확약 연계\n· 시상: 총 상금 4,000만 원 및 기관장상 [시상 내역]\n교육비: 무료 (참가비 없음)\n신청: https://forms.gle/khUWma8mLArCS5oi7\n상기 일정은 사업운영기관의 내부사정으로 변경될 수 있습니다.\n문의처\n문의처\nE-Mail : hyesu.hong@udimpact.ai\nTel : 010-2762-1781 (평일 10:00 ~ 18:00)\n자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.\nK-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 되오니\n이점 유의하여 주시기 바랍니다.\n※(유의)해당 공고는 중소벤처기업부와 창업진흥원이 아닌 민간에서 지원하는 사업으로, 신청부터 관리까지 모든 과정을 해당기관에서 전담\n첨부파일 일괄 다운로드\n(최종)지역창업솔버톤_모집 포스터.jpg\n바로보기\n다운로드\n2027_지역창업솔버톤_포스터.txt\n바로보기\n다운로드\n본 저작물은 창업진흥원(K-Startup)이 게시한 공공누리 제1유형의 저작물이며, 공공데이터포털(www.data.go.kr)에서 공공데이터로 개방중이며 무료로 활용할 수 있습니다.\n접수 바로가기\n목록",
-      "attachments": [
-        {
-          "name": "(최종)지역창업솔버톤_모집 포스터.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1AaNtwQF9WIRwFS1nbs_n_BAL7PeHcNYWqvtcXf9vTb8b8g"
-        },
-        {
-          "name": "2027_지역창업솔버톤_포스터.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1MgsGNw63tsZZSuGec5dQheUYDuX1KrbnQeLYMjTkpEe73w"
-        }
-      ]
-    },
     {
       "pbanc_sn": 179877,
       "title": "2026년 한국외대 창업보육센터 입주기업 모집 공고",
@@ -63,7 +16,7 @@
       "application_period": {
         "start": "2026-11-24",
         "end": "2026-11-29",
-        "d_day": "D-1"
+        "d_day": "D-day"
       },
       "target": [
         "일반기업"
@@ -88,23 +41,23 @@
       "attachments": [
         {
           "name": "붙임 1. 2026년 한국외국어대학교 창업보육센터 입주공고.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ub3L4fOLJOgua4vlaGGv-fC135eU3N-Dugef1EfnbFw2lw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Zx4Z64qxnv9YH-Pos9FEDx7b7rt-epgx8LW2lTM4qRIN_g"
         },
         {
           "name": "붙임 2. 입주신청서 및 사업계획서 양식.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1DkDZF7400WfaAaxXqsZFmRwQrTl5esBe-MJWPr2XLzSamA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1tvkE7Ub-0Fukez6hif_3bxd1dWuW_tKw9BYAB60YahjT7A"
         },
         {
           "name": "붙임 3. 개인정보활용동의서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1FofeIE1W07_EMuTDv-ZLGfPQzmI_9ywkgNtr1l8GRV0aCw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1T90kosCG2gfXRPFBfuoP0lEEwz8e-mhEW4voRdJIf67fnw"
         },
         {
           "name": "입주호실(207호, 15평).hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1v96IhsSFfOONKzc42nurIo9_aqIif4g6XYDK1JU8ql5ayA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1TE7jtflaV82ZZ6OnVKkNPaGpgBL9PyxPQtcATy_wLU_kWA"
         },
         {
           "name": "입주호실(207호, 15평).jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v14VDve0VXdBFnQdoB1VTdN33MetYo-VX0DSosvL72p10ugg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1mAIre3Q2nxtUltJxbarMsdm6-OCcT5gvJ7CNdnOKg6_ZXg"
         }
       ]
     },
@@ -118,7 +71,7 @@
       "application_period": {
         "start": "2026-11-12",
         "end": "2026-11-29",
-        "d_day": "D-1"
+        "d_day": "D-day"
       },
       "target": [
         "대학생",
@@ -147,11 +100,11 @@
       "attachments": [
         {
           "name": "[모두의 창업등 정부지원사업 완벽 대비!] 일대일 창업멘토링.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rSI2KiZ0w4jp-4nRplcof8QY5QTi2uZ0OeKC_VMWwnV63Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v16qggBUPSu2SY3zcsDuKsReq-iBGAnsMD7CPD_3zwcWNRPg"
         },
         {
           "name": "[모두의 창업등 정부지원사업 완벽 대비!] 일대일 창업멘토링.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1OBjrBC3LjgeXGTgUwY86LDqdiOHzkvfhSBh2Pc6FfcllyQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1GyjAi-qnxjwvc0YwzZoWdZIPiAGHbUjT_CfcI-AjG15mhQ"
         }
       ]
     },
@@ -165,7 +118,7 @@
       "application_period": {
         "start": "2026-10-14",
         "end": "2026-11-29",
-        "d_day": "D-1"
+        "d_day": "D-day"
       },
       "target": [
         "청소년",
@@ -202,11 +155,11 @@
       "attachments": [
         {
           "name": "포스터_취약분야 상시 컨설팅_2026년.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v19_2pBzVTkYiP1PT3oZ4sn0EtZrhIB0sbbpKYJfhzM7YNzA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1SAZhWvP3IhAeTCN7UYFWQOFs5DJlT5nMtKqj-S0gvLQ38g"
         },
         {
           "name": "포스터_취약분야 상시 컨설팅_2026년.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1oFnUe1VrV6dh-WTM1Sfs52-FGRvOvZO2rmJj2HkqIMmZow"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_mLfvFdgviZarFoi-K2Mb32PxYnhIIv2aC6KLab4Lnem-w"
         }
       ]
     },
@@ -220,7 +173,7 @@
       "application_period": {
         "start": "2026-11-23",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "대학생",
@@ -251,7 +204,7 @@
       "attachments": [
         {
           "name": "(마포청년나루) 창업특강_창업가를 위한 온라인 마케팅&브랜딩 정복하기.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Zr1UzrFCmjJFHAVQMT_nqZkXJAPWhgI55GHSYdMkWmhLXg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v15fm0LVHxpqqxU5isDoC47bCWLWkr6R-totRTeYZ3WQv2xQ"
         }
       ]
     },
@@ -265,7 +218,7 @@
       "application_period": {
         "start": "2026-11-23",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "청소년",
@@ -311,7 +264,7 @@
       "application_period": {
         "start": "2026-11-20",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "청소년",
@@ -348,11 +301,11 @@
       "attachments": [
         {
           "name": "[오픈마이크] 11월 포스터.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-4_Li6FE6kOWZpgLDFINwOX3qBOvJFg2ZwfDrc5KKu9ejQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1JjntuassdFyo2rj3a3mLFq7TcpTizx9_OA5MECVj2IEVng"
         },
         {
           "name": "[오픈마이크] 11월 포스터.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1odpc_DgDJDmGr52GDG-xloM2xof_Eceyy5t3ajm3C-jHEA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Anbnh1-6uMq0rLsuNc1cIhSuvhwQl_1ZMNisc-1Ju3JvTQ"
         }
       ]
     },
@@ -366,7 +319,7 @@
       "application_period": {
         "start": "2026-11-16",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "일반기업"
@@ -391,19 +344,19 @@
       "attachments": [
         {
           "name": "1. 서울창업허브 창동 하반기 입주기업 모집 공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1TQqHGh5_l8hC3MAlMMw-_mBx74CSDF2y5-BMGkbGGVBYtw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1goT7zUjCE-XD_c0v1vd5l6mz9biSiUUYWuZLk2D73ctnXQ"
         },
         {
           "name": "2. 서울시 창업지원시설 입주신청서 표준안(별지1호).hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Eyrl_sqxsCb7POr_z3mHLjGTp7RV2xy27Q2F_vrgREtDEg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1RKJwI1iH9YnMKQxG17twTDWozvlDB5056HAnyHYH9MChUg"
         },
         {
           "name": "3. 서울창업허브 창동 하반기 입주기업 모집 포스터.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1eIR-o6cP5oDYdOn--T_Srf_teur7h8wOkNZvYEw3OtCO1A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1HR5mVXcID0SDv4H7PN2QZSGzWtI_CetZZ_cfz_KRLYeA6Q"
         },
         {
           "name": "4. 서울창업허브 창동 하반기 입주기업 모집 문구.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1CEgNzp3orlSqEP_T5xft5qO1LL43Cf_mhVBuMHkGqal7lg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1pAIX9s5ax24WIGmklxzXNd4U5V6hZzeyNbLc6QRkiE0dGQ"
         }
       ]
     },
@@ -417,7 +370,7 @@
       "application_period": {
         "start": "2026-11-23",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "청소년",
@@ -454,11 +407,11 @@
       "attachments": [
         {
           "name": "2026 벤처브릿지 오픈이노베이션 참가기업 모집.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1iAfv7Q2Ss7H0tecjqMTTFgUAxyfMMomWYyOHCVLSG3WLMw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1i5Ni_XeFsiUv1W8_J0KsMOykismsx-eDdfPZYjNI4ea5iQ"
         },
         {
           "name": "2026 벤처브릿지 오픈이노베이션 참가기업 모집.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1cRlEsPEBni4gL0ulJLOQs9T3UpTh9NWLEVMm0pCZ5yx4Eg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1AA-FHFio0fezm7WEJJK0Sr-m10lWUSDLtcDP2F7ke1qD4A"
         }
       ]
     },
@@ -472,7 +425,7 @@
       "application_period": {
         "start": "2026-11-13",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "대학생",
@@ -500,11 +453,11 @@
       "attachments": [
         {
           "name": "2027년 여성플러스센터 창업지원실 입주기업 모집 공고문.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v13RpphPmBLzIcEyTbvPsq75zlYOfp4jPTPAwz-V_VxTIRXg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ze9ycaoSdHtfxjbOzIxwyQWg-27ovp0D03E9e1Cm2spipw"
         },
         {
           "name": "창업지원실 입주신청서 및 사업계획서(2027).hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1lzsDyPy1kKwcpeNl4sFKG-LAOsHJwE9p2LvLN9JShFSKeQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1JzobQ6zo95BREK4PRff9-2o1b_HnAIZc4bKTYgS1Lg69Mw"
         }
       ]
     },
@@ -518,7 +471,7 @@
       "application_period": {
         "start": "2026-11-16",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "청소년",
@@ -554,7 +507,7 @@
       "attachments": [
         {
           "name": "언론 홍보 지원사업 안내문 및 보도문안 양식_2026년.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1RA3SwSn5heZU0aoKKTODISY4iwOSvnasW1B8a-sAgxHStw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1BzldC_L3l2nzzHHJmZYw598m-6UBzecbbGueQr3jfjU07A"
         }
       ]
     },
@@ -568,7 +521,7 @@
       "application_period": {
         "start": "2026-11-11",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "청소년",
@@ -604,15 +557,15 @@
       "attachments": [
         {
           "name": "1.(제출필수)_글로벌 G테크벤처센터 입주기업 요약서.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v153YSaky58ZYe9kJ3Vs8XCrrwrlDfrOPr7zNAJtFD2QKorg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1NRMM-BtT6zoqHhr_K7yBvdvlccWJEJlJYfydsLmyxKJicA"
         },
         {
           "name": "2.(제출필수)_글로벌 G테크벤처센터 입주신청서(사업계획서 포함).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1fnrIOV4zWX6x2uK8gkn5uVhG8v-zrssh3SFa34Iy7IioVg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1jLpusvDRY43M3rsxrMPkoOBb9ZM3b1cEirFZ4X9XCZefXw"
         },
         {
           "name": "충북대학교 G테크벤처센터 입주기업 모집 공고문 11월.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v16ViJD5-i6WeU_OsZJQyT6Aiav7zkG9mwF3AnHsxeKesG7A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1YwDfFmYFB00ieHH7N9u8AAGmxzWvc2z54PaWkrQpoU0tSA"
         }
       ]
     },
@@ -626,7 +579,7 @@
       "application_period": {
         "start": "2026-11-11",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "청소년",
@@ -663,11 +616,11 @@
       "attachments": [
         {
           "name": "[오픈마이크] 11월 포스터.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1MrPsh29xGYQ78NaL80ZNelewrApkxMw5dZTpPSRP6sElMw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ioM6zSlu0a3f7-CM6eADltAqfm_wPWZTSIckfF-_dxCNaA"
         },
         {
           "name": "[오픈마이크] 11월 포스터.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1mS8-WksLgcrUXhcOo-xRYBPus_Tfjk6rt1kkLU5h_58oiw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1yrdkvClVAAilqXk0seeTUlAf6iwbDIGe_Jrgm276yShQzA"
         }
       ]
     },
@@ -681,7 +634,7 @@
       "application_period": {
         "start": "2026-11-16",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "대학생",
@@ -716,15 +669,15 @@
       "attachments": [
         {
           "name": "2026년 17차 특허출원등록비용 지원사업 시행계획 공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1sL2We_DhelqBi10Q6G11lFSy5wh_tXKEnJIU9UEUSNaJ_A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1qSlD96OCS495d3K55ZwKUaTGexjRrRPUvAR8dROKyN5V1g"
         },
         {
           "name": "1. 2026년 특허출원·등록 비용 바우처 지원사업 참가신청서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1j108A4hdogXwSXH1J6RIQBC1nWwVDfUEuBJ0gZ5juqNakw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1IqyQQ04BCKtq1SKfzF7NAnY2xHxcaJ-n7dJoalFQJ1924A"
         },
         {
           "name": "2. 2026년 특허출원·등록 비용 바우처 지원사업 신청서_개인정보동의서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Y5ap3zyy92spfuKKaJHNbu7UBP0eom6sr-ZalrwRu206Ww"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1d93mPRiCgOm1vFl4aDIEB7PyUvRHe2Qi6y0UG2XX5IJ_5Q"
         }
       ]
     },
@@ -738,7 +691,7 @@
       "application_period": {
         "start": "2026-11-10",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "청소년",
@@ -770,7 +723,7 @@
       "attachments": [
         {
           "name": "2026 스타트업 언론홍보·미디어 콘텐츠 확산 지원사업 모집 공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Ur-mrN8zo_cqtp4lIr-ZUjvhlsHQbrkt46wBnpfXULTHag"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1hhrRuZ17XefOWjKfTHArlnQilZKq_507-C9hBgTkLp0eKw"
         }
       ]
     },
@@ -784,7 +737,7 @@
       "application_period": {
         "start": "2026-11-09",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "대학생",
@@ -811,7 +764,7 @@
       "attachments": [
         {
           "name": "한라대학교창업보육센터 입주신청서_202611.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1m3-KvYyskcN0h09MTioxuJl6Be3Nd0PRPj6FM16d9s9PRQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v15S3khxdpHFerw975WWc-Rw7KJ7mc4OR0z4t4dc4WrZjq5Q"
         }
       ]
     },
@@ -825,7 +778,7 @@
       "application_period": {
         "start": "2026-11-04",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "일반기업",
@@ -857,19 +810,19 @@
       "attachments": [
         {
           "name": "[공고문] 2027년 '맞춤형 해외 저작권 바우처 지원' 수행기관 신규 모집.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1cCppWUvLeTSfqeDmslxwlQprqNHfqv3oc8eEZh65A4K4lA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v151Jr5Ov5LAroG6US5AtqxQmNrbtVEtiReLUtgg__Pgy9Rw"
         },
         {
           "name": "[공고문] 2027년 '맞춤형 해외 저작권 바우처 지원' 수행기관 신규 모집.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1TkdEr0BNV8CBeLZJYiOnVtqHcWj5P7KmP8g3UPJIA77pcw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-DefwXiPAUpPrlPUquuo3zC0y_hNE8aY6Vel_8e32KlhKw"
         },
         {
           "name": "[포스터] 2027년 '맞춤형 해외 저작권 바우처 지원' 수행기관 신규 모집.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1d92GxORT7Qa86-0G_Jf1huZywnrIXIyaQtVwdoPt2aEIvA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1J1v4iy7lxxaojLZEUk985AVmX9RVMjOzrp38GzVNB7dTLQ"
         },
         {
           "name": "[포스터] 2027년 '맞춤형 해외 저작권 바우처 지원' 수행기관 신규 모집.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1hFTl7Bp00mfokFLS9wF1QbFYejj2eswDmRTz4sXnuPuT5Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1b1_TU3LvBhcUG9ugsRxaZvEcnvRRgJFZAaeYKPmbeY0TEQ"
         }
       ]
     },
@@ -883,7 +836,7 @@
       "application_period": {
         "start": "2026-11-03",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "대학생",
@@ -918,11 +871,11 @@
       "attachments": [
         {
           "name": "[무료 세미나] 글로벌 진출 초기 챙겨야 할 GEO 전략.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1nNoVrMtJsG2VLWdog7rby-02n_ci6FT8_Zr065jubMOYUA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1m8Md7hBFzuuocj3-oPqmNuVJBLdlTtDw-qMcWn0ANyZ1wA"
         },
         {
           "name": "[무료 세미나] 글로벌 진출 초기 챙겨야 할 GEO 전략.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1dr62kn-7QMCvECewoI50NUjgWHyOuXGuQQFkd4HMqvpt6A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1zUPddjPU5PrKgliYSiTcv6sDj8SI1KrZQBM-4j1PuLqqKA"
         }
       ]
     },
@@ -936,7 +889,7 @@
       "application_period": {
         "start": "2026-11-02",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "청소년",
@@ -970,11 +923,11 @@
       "attachments": [
         {
           "name": "[공고문] 의료·헬스케어센터 입주 모집공고(안)_최종본_1.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Hp2RPCaofhhCJWz4_EjykvNIhtc2eDEV8hUfKjJm--Zo9w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1nbYGweQbBJRlP3l-fbs2A-WB3JJcZgJf5JlJnk_xjp8HeA"
         },
         {
           "name": "[신청서] 2026 입주기업 신청서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v137J0kyZcsrQbHLN-z-DboPsYGuuaz05h6zylcy1aisNPGA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1va3OEoFsOYfl-DopiiaHIWvOLeIoNdyHU-234hjLTkn_WA"
         }
       ]
     },
@@ -988,7 +941,7 @@
       "application_period": {
         "start": "2026-11-04",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "청소년",
@@ -1025,11 +978,11 @@
       "attachments": [
         {
           "name": "연구소기업_BD프로그램_포스터_공유(11월).jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1nzWMku3f5UYpM6FZsjceym9Zu-jGy7uE-CGJ93WuluzUFQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1EjX5kEFsLyS8Rgy3GIUfWMIGBvy8avdVMME1wnDwDSF9Ag"
         },
         {
           "name": "연구소기업_BD프로그램 포스터_공유(11월)_수정.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Orqzwk1iO6lo_ADBhbzoqxCffGYSnuuzKc1t67Cs6ZCPIw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Rj49nbxybSSZw1WrhBZxL_h2ZgLLF3zdMlpNSdq6wrVlcw"
         }
       ]
     },
@@ -1043,7 +996,7 @@
       "application_period": {
         "start": "2026-11-01",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "청소년",
@@ -1080,15 +1033,15 @@
       "attachments": [
         {
           "name": "2026 방탈출 공간 게임 제작 지원사업.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1NvTiC2F3FPGDXVLvSM7T3SWa8SqjHqpkf515TcZOc_Lbjw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1yb7_yHiCUhfXNsU4-JwM_2KmlNqelnuqKJVQhMvTTyuwqg"
         },
         {
           "name": "2026 방탈출 공간 게임 제작 지원사업.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ThbLLmqCfdbimxQ8iPK5sFVXwv0QYvrzczOaBENdNhrSdw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1zazvqKRheTAhB38dpswDRjztdDJs2P1qY88NluoMW-xIFQ"
         },
         {
           "name": "2026 방탈출 공간 게임 제작 지원사업.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1T1M2op80SnF5dTo_SruZ5E-SxugYStHl_4knVTMwbS2sCw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1VUu9lBrElNSoNPFfoA46NKfy3X_aHcNQyO_a7RwQpsoKMQ"
         }
       ]
     },
@@ -1102,7 +1055,7 @@
       "application_period": {
         "start": "2026-11-03",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "일반기업",
@@ -1133,11 +1086,11 @@
       "attachments": [
         {
           "name": "2026 벤처확인 인증준비기업 맞춤형 무료 진단 지원사업.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ZvL73G9Jfr-BaaYP1lqSl_XZTrDDtM0ZxhhP4Mm2ycgnnA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1eGBZ-7xvnJrER7gt1EzULlwCVEgcylfle0oiuqqQrhvotA"
         },
         {
           "name": "2026 벤처확인 인증준비기업 맞춤형 무료 진단 지원사업.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v19J6KwGTgpCNwXEjlY1DPY9W8nI-k9xksapmR_CpTsQ_vkQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1uPbShPnDJjOOP83klC9YkKMCzol_DF48EsmiTJ2dXl8sAw"
         }
       ]
     },
@@ -1151,7 +1104,7 @@
       "application_period": {
         "start": "2026-10-29",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "일반기업"
@@ -1179,7 +1132,7 @@
       "attachments": [
         {
           "name": "우리금융그룹 공동모금회 지정기탁 우리 새희망가게 모집안내문 및 신청양식_4차_260903.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1XRzxlFqBLhZFA1Jmv6ErCYOTMllNrGbqx3G_zqjdX_rDHw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1JYhMq45PgIU1ee9tw2UtLADE1zadJ9h5CPM-4t4V4qGZXQ"
         }
       ]
     },
@@ -1193,7 +1146,7 @@
       "application_period": {
         "start": "2026-11-01",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "청소년",
@@ -1230,19 +1183,19 @@
       "attachments": [
         {
           "name": "공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1zbMKg8izYJxrAB1_bICHocE5FnQqZoi7Rj8WgFtAuXJ4Ag"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1fTm_sSQ3I4UbsQZPYvpC9L6upFu3-0nFlPf9a5E-RXlkQQ"
         },
         {
           "name": "포스터.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1OEvutGeSXCaUzOacwRb5CV71aicbVLDAe3Xx1yz5LyUvJA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v13Ki70qKsnIoV46x52W1Q6drX1dvDlve9EQuZLPpm7JT6Fw"
         },
         {
           "name": "포스터.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1hQgjAxS1HuZFb57eqorRsebxbIdnKLyl4_u_1tPJXtZEPA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1pVwFq5UiaDblgK8uQNXeGPRuMkL1OVZpZMIa2scv5uBb4Q"
         },
         {
           "name": "개인정보 수집‧이용 제공 동의서.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1knQ-xBtFH0sqvwWMdcwuCJngLFK8HgUFZ1trMO3LrQLSWg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Fqg-ZErY5FiQXjTfDYpCovBsNS1A43drSKHqKe5hM7gigw"
         }
       ]
     },
@@ -1256,7 +1209,7 @@
       "application_period": {
         "start": "2026-11-02",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "일반기업",
@@ -1287,11 +1240,11 @@
       "attachments": [
         {
           "name": "「벤처·이노비즈·메인비즈 스케일업 밋업」.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1IBKieEBhRkaP0ZsfI90qvko2uVPAN7T1kRfS-rwtNaRe5w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1OMEpwou3Mkp3cZxFf38JET85eZP4vjo5JgMdBBIABHm5tA"
         },
         {
           "name": "「벤처·이노비즈·메인비즈 스케일업 밋업」.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1NuYA66waJMLgjfo_2d5Y7eNt1BO4vyCMqXtT7tJij1THfA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Ketq9l604GauKP1b3fUQiHhBdx-WRJNekd7bhHd2QClMlg"
         }
       ]
     },
@@ -1305,7 +1258,7 @@
       "application_period": {
         "start": "2026-10-28",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "일반인",
@@ -1336,7 +1289,7 @@
       "attachments": [
         {
           "name": "은행연합회_청년소상공인_무료컨설팅.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1o_vM1stn2iaYWh3Kz0wRf28Mx5KW_wuadLnRvMfNHr7cQg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v15x417rG1Ys2SuCKRMONTfDtwlZsmleJAUBNjuQAxQ5pvkw"
         }
       ]
     },
@@ -1350,7 +1303,7 @@
       "application_period": {
         "start": "2026-10-26",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "대학생",
@@ -1394,7 +1347,7 @@
       "application_period": {
         "start": "2026-10-01",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "일반기업",
@@ -1424,19 +1377,19 @@
       "attachments": [
         {
           "name": "[붙임1] 참여 공고.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1pToBsRzzBBGgApFpbBqhkM_Q15rrxYUCHHn5NpEO9BsUSA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Pj6eOP9H8cVyz2J2a4zAsdYa3LUAvVDKjOLl3l0cHeE3rg"
         },
         {
           "name": "[붙임2] 수출 부대비용 지원 신청서.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v11TNmUJTNnFTKO0jlyswhgDJ70FyPel2lE8oK6uFpsCfFoQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1G-RfrXp-BWHaulw8oiTmzvfPYODJJiDszmxvEi8fjeE8SA"
         },
         {
           "name": "2026년 중소기업 수출 부대비용 지원사업.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_ju_vHu0tp9mD0NsM3KtyaNDMvIQgws59sZe3UrBLNervA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1AUgpbftvmoDQUpFHrV1NqUnaQ3Q-f3b4V-JHU9bclonI2A"
         },
         {
           "name": "2026년 중소기업 수출 부대비용 지원사업.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rxmFiTvMHc-xwyco3msvutLCalKoXYOTJvc-l4Qf9vs1PA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1lQxaIgRXOj2MANObUERIhYNPsA596b79KwriUvQOfDlusA"
         }
       ]
     },
@@ -1450,7 +1403,7 @@
       "application_period": {
         "start": "2026-09-30",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "일반인",
@@ -1487,7 +1440,7 @@
       "application_period": {
         "start": "2026-09-04",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "대학생",
@@ -1522,19 +1475,19 @@
       "attachments": [
         {
           "name": "(공고문)_컨설팅_.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1P3f8Wd7yfNqLudxZgyZMz4f_Byh-Qenu5ILef_Qv1YSDPw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v13J16Ww16HmZkTWPTkeFMY3eOHqdyNSzrlyBCcdkB8aHIuQ"
         },
         {
           "name": "(공고문)_컨설팅 한글_.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rYw4-r3iKPFYSHVOsAiEa1eEGnLLXmiWOiSjakPL5u7orA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1YNu3oUBTzHmUuOXyPvPufwBIwVcYrh2keseNw28m3DEmRA"
         },
         {
           "name": "(신청서)_컨설팅_.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v14gHer_CR86vCNMhke04NSaXa851m9Elh6-7urLxxrcLoeQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v18EAjlFZ3OuR-MOAZ01H_zLJa50HDTt8eBFIZvnk5m4b29w"
         },
         {
           "name": "(신청서)_컨설팅 한글_.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1FAIOszIrDeggjUjaZNT7GNU5t65TUTtW8-mZC3B4wadYPQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Wvv_mzLWP4DGeyXNNKSdBHm8ZklDobFJyYweATjE0AH4xw"
         }
       ]
     },
@@ -1548,7 +1501,7 @@
       "application_period": {
         "start": "2026-08-25",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "대학생",
@@ -1578,7 +1531,7 @@
       "attachments": [
         {
           "name": "★(컴퍼니 빌더형 기술 경영촉진) TechBiz Venture Clinic 지원기업 모집 공고문.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1uSBCtD9bTE_V_LFbrpiZxSuPzwfC_3mSprTiYlOVdUF8SQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1BfoRefxmK1FJ26b7NBfl--Zn2wgD8S7tSsYtaeGrNpEJyQ"
         }
       ]
     },
@@ -1592,7 +1545,7 @@
       "application_period": {
         "start": "2026-05-15",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "일반기업"
@@ -1623,15 +1576,15 @@
       "attachments": [
         {
           "name": "[공고문] 2026년 충남벤처투자포럼 및 IR컨설팅 운영 사업 참여기업 모집.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1SeXCzJ-9raUvqpi0c1ihmOzn-cOvx86cWDoXVcieYWP-oQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1FnYctNaxSTBIMDf7hE5TyjesYNB0aWH7fQlOJeq59u8gRg"
         },
         {
           "name": "[포스터] 충남벤처투자포럼 및 IR컨설팅 참여기업 모집.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1a-orx7w83-Bfram4pvGMFnjX8nKqbQFoJXMipnHsged4Qg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1YIrishEI-hs9IraQCoEnSjrh6HAQclJ8YYWW4joiNdacPQ"
         },
         {
           "name": "[포스터] 충남벤처투자포럼 및 IR컨설팅 참여기업 모집.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1oY84B1CIUsVh5gIl4tLvnv9ykj52uPoKpX8c_Iec4yTb0w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1DgJter-ESJlvasTLANqUQsvk1xmW5iZ9QKQ-f3fwm3SZCQ"
         }
       ]
     },
@@ -1645,7 +1598,7 @@
       "application_period": {
         "start": "2026-05-11",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "일반기업",
@@ -1675,11 +1628,11 @@
       "attachments": [
         {
           "name": "(1P)(포스터) 26년 KPC 중소중견기업 ESG 공급망실사.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v13NJ05ATzB0j61p1z3giBYiBXUOP1uwDibQbb6i0mSQauQw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1KsGMmgBUlLdzHlkCQhFriSk1SwksODE8laBnIR-VEYXwNA"
         },
         {
           "name": "(포스터) 26년 KPC 중소중견기업 ESG 공급망실사.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1pRe_JqXI7gQQy7whs5z9w-V5IhR26J8W97gQXk4WC_b89w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1bHaawdSguiwFrqM_m9tNN1MmlaGDUtNdGNWhTm-YmOkZyg"
         }
       ]
     },
@@ -1693,7 +1646,7 @@
       "application_period": {
         "start": "2026-02-20",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "청소년",
@@ -1724,11 +1677,11 @@
       "attachments": [
         {
           "name": "★(2026-06호)2026년 창업BuS at 경북 참여기업 모집 공고문.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1IfZJgvEsFJsnfYZC9f6Uj7AXCFR3e1cTI9jNmKTxm-XwGw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_SZYMI1t-pVPbwoTH3pSjtRoDl38ijqE_4pfMuIj00BKEw"
         },
         {
           "name": "★(2026-06호)2026년 창업BuS at 경북 참여기업 모집_신청서(양식).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v168hhfhhu_dvoqyUQ2QTPE_U6zMCjYde16cmVhhmGiQN8Iw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1nQ2voisZafIJ0A6JHktjRgeCA23tL52KuXCyAr_Vpm18Qg"
         }
       ]
     },
@@ -1742,7 +1695,7 @@
       "application_period": {
         "start": "2026-02-13",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "청소년",
@@ -1773,11 +1726,11 @@
       "attachments": [
         {
           "name": "비상주오피스 이용공간(공유라운지).jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1fgQ72-m2bg8BJ4el6VQ8XOALkgsJn1_-ru8wASaBr8-h9A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1jxabSBq8LFS-fs-RjQSc2JBL5fRUvT0Osuf453KGHUFdkw"
         },
         {
           "name": "붙임 2. 창업·벤처 녹색융합클러스터 그린아이디어랩 이용자 모집공고(비상주오피스).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1qRZG8SSYg1V2dz-NgejYhXvr1K-slVVxY8bVOxYhDF2d2g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-QjO5OcMA0S_mqB2n1yzOuFRItLipj76aAbO9kRXmuL-MA"
         }
       ]
     },
@@ -1791,7 +1744,7 @@
       "application_period": {
         "start": "2026-02-09",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "대학생",
@@ -1819,19 +1772,19 @@
       "attachments": [
         {
           "name": "붙임1. 2026년 IP디딤돌프로그램 지원대상 모집공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1WknfB4FBdW38u3R1tsYYaPR35ZwVnIu1C2bgC2USer3-Nw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v153eViQLOYldOAMNAyVraf_qKJ6ij10Fh4c1GvahnXYMsqQ"
         },
         {
           "name": "붙임2. 2026년 IP디딤돌프로그램 아이디어 권리화 신청서 양식.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1IqRHdqizZy6HQ9W6DMODkk0tVrz52xnfMq3UqpWT3OKVJg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1uEmIg6vArPS-tGkejLAZIdsOdhE-nI88swHEBt7yRBXvfQ"
         },
         {
           "name": "붙임3. 2026년 IP기반 창업 교육 교육생 모집 안내.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ZXJ_2CDR573KSl2JvzGq3sDBRAxgEyinc5KJR8UddOAQpg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ZBJWjuwjlHiNSt0hKcboYHwzM7pbOPCWsv104wxWxe6pwQ"
         },
         {
           "name": "붙임4. 2026년 IP기반 창업 교육 신청서 및 개인정보제공활용동의서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1m2Ly-5dAvMKI_HC59FkKNwFVKGsJc0MgZumeht74GRXXpw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1wC5I71s3uJ9Xx6R5rDDUVS0Z12w-9ESfxMHtcFYEiEfMFQ"
         }
       ]
     },
@@ -1845,7 +1798,7 @@
       "application_period": {
         "start": "2026-02-04",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "청소년",
@@ -1878,15 +1831,15 @@
       "attachments": [
         {
           "name": "붙임1. [공고] 2026년 신개념 세대융합 청년 창업지원 청년창업자(멘티) 모집 공고.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1BU-GvJtDH6fxHN8T5cQBwXzt3azZMas77G3wc5WdslWGNA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1XfEvjrSvdz3nkzkat-c_npwyozLhNfUyDo1gr1mdUl5Yeg"
         },
         {
           "name": "붙임2. 2026년 신개념 세대융합 청년 창업지원 멘티 상시모집.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Z12rd6Cpy8gaJt3T7Twx1NA0Lm-_iq-uw6UlVj8jR58dIA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1QMiYBJiXVaVaN6jMdOid28HaulvGkO_LG-PGJ3JP4FoGAA"
         },
         {
           "name": "붙임3. 2026년 신개념 세대융합 청년 창업지원 멘티 상시모집.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1SE6-aUZRqnCQtO2dotDKP4hEpAJF7pE7TV6kE4GZ1bHP0Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1n7xxa_9vNl0Se7I8ymOBhfE1jXKKOFQYqkPBobhk1Ih-7Q"
         }
       ]
     },
@@ -1900,7 +1853,7 @@
       "application_period": {
         "start": "2026-01-27",
         "end": "2026-11-30",
-        "d_day": "D-2"
+        "d_day": "D-1"
       },
       "target": [
         "대학생",
@@ -1932,15 +1885,15 @@
       "attachments": [
         {
           "name": "(붙임 1)일자리기금 청년기업 융자지원 계획 공고문.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Bx2fSs0ZbbJl4vw9UM8VsTQs44UGQG3kM1BJXYsAq2VIkw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1NciwwAjBxgUqbKlncsffao5WhbaVf2hmhFP_UzVR4C0I5Q"
         },
         {
           "name": "(붙임2) 융자신청 심사 채점표.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1FsX1yQ1Bnwq-bsa9ycXx6xmAvnoVIuE37Zu1cL15wg7ygA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1GJuXv7rDuKnjgDFf1E5Or5JQtPHC-PYwp1r_ngl71rAdbQ"
         },
         {
           "name": "(붙임3) 신청서식 등 관련서식.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1nB8iL3d2LCqHsoMSrVGNDZYbc7zlC-DBODgLRCl2m-6ucA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1d9zx_dM6lz_luyar1BwmaMDeyoGZ7-boKy1MUa4iH-1nWA"
         }
       ]
     },
@@ -1954,7 +1907,7 @@
       "application_period": {
         "start": "2026-11-26",
         "end": "2026-12-01",
-        "d_day": "D-3"
+        "d_day": "D-2"
       },
       "target": [
         "대학생",
@@ -1989,11 +1942,11 @@
       "attachments": [
         {
           "name": "AI 창업 인사이트 특강 홍보 포스터.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rr6PGzdGLdotkH2uI_VtupssJpRsrvtbiaJhf3NyhBGNeA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v11WMH9nhDUugj41g1OuMRnavRQFB-m-fV0Ixt1yHghIPxuw"
         },
         {
           "name": "AI 창업 인사이트 특강 홍보 포스터.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1qyFErghO8uzjmVFR5zfPdp2U8BQeh2d4g6FBCyHD8_uEFg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1pIx-snfyDVtdrRVRmoHozIiV_qBWJZpndS2qwnyj6OYqnw"
         }
       ]
     },
@@ -2007,7 +1960,7 @@
       "application_period": {
         "start": "2026-11-04",
         "end": "2026-12-01",
-        "d_day": "D-3"
+        "d_day": "D-2"
       },
       "target": [
         "일반인",
@@ -2035,11 +1988,11 @@
       "attachments": [
         {
           "name": "[공고문] 서부 경기문화창조허브 공간입주 18기 입주기업 모집.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1RiX8yMBTeQn0kSrfLeqrEI8vINYrt_E1jR-6yezPR_8EWQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1JYzVUMJ9lEj04l7QdA8HxViRIwrY0h6b5BItAsqGOavCdg"
         },
         {
           "name": "스페이스S.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v19qJTHBB2VUgJxYOFn92VZAtHHpzW6VhawGf0yiWrF8MezA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1wtOHrfemeP8S-Cj1ZxONavV-KogXpjYj6Uoe39l4_KyW-Q"
         }
       ]
     },
@@ -2053,7 +2006,7 @@
       "application_period": {
         "start": "2026-11-19",
         "end": "2026-12-01",
-        "d_day": "D-3"
+        "d_day": "D-2"
       },
       "target": [
         "대학생",
@@ -2084,7 +2037,7 @@
       "attachments": [
         {
           "name": "[마포청년나루] AI 숏폼 워크샵.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Prqn8gtvS1YnsWMvwsasvcfHnSscdZw0L_kzDrZ8-Tss5g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1DxbLYj-tB4NijztnTe_Z-RoomSemiNPVGOBWoHcOl5102A"
         }
       ]
     },
@@ -2098,7 +2051,7 @@
       "application_period": {
         "start": "2026-11-26",
         "end": "2026-12-02",
-        "d_day": "D-4"
+        "d_day": "D-3"
       },
       "target": [
         "연구기관",
@@ -2130,11 +2083,11 @@
       "attachments": [
         {
           "name": "최종)시흥시 R-AI-S-E 워케이션 포스터.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1o0frCHHZBW6HtY4rVCWWxSHHL_qXPziLMnppJlLSDbnPcQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1u-9CownR6CaVVx9k8qf68e-SyWfhh40Mi_CtIDmA-3DV0A"
         },
         {
           "name": "최종)시흥시 R-AI-S-E 워케이션 포스터.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1x06hvLz4k2OC63O_lWqUHZB9CCmux0_WB_ll8w5NMHwTMg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1sFCLzQULui1Grc_upsm0qKbm2XU8zW7PgfzmRzFRlyRj8w"
         }
       ]
     },
@@ -2148,7 +2101,7 @@
       "application_period": {
         "start": "2026-11-25",
         "end": "2026-12-02",
-        "d_day": "D-4"
+        "d_day": "D-3"
       },
       "target": [
         "청소년",
@@ -2185,11 +2138,11 @@
       "attachments": [
         {
           "name": "서울디자인런_12회차.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1QPMEcAu02-YJ-H5rxbsOWyrycO7l7hsEHLPr6KSNvSsYrA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v13GFIEPPQbCa2gd3sLSUwf70f1QpMSzFKHmHwljtkzMbt7w"
         },
         {
           "name": "서울디자인런_12회차.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1lzBHTWPoMMajE8Mo621AKR5NHKETU38aHiR82qBTWEYdYw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1h9Pqglo3XvFHdZRw0wO-KS-uTK-yCD7JVjA01LQJyisV2w"
         }
       ]
     },
@@ -2203,7 +2156,7 @@
       "application_period": {
         "start": "2026-11-25",
         "end": "2026-12-02",
-        "d_day": "D-4"
+        "d_day": "D-3"
       },
       "target": [
         "청소년",
@@ -2240,7 +2193,7 @@
       "attachments": [
         {
           "name": "2026년 제5회 부기테크 투자쇼 안내자료.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1aOeBtkFj9AOSUt8VIv1ceRH69nkPmMv4oqeWILrl_a8fKQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1NLd3TyvMuBQnTFWfnZe_oZXmILPkxMOuAeLREWg-f7UI-g"
         }
       ]
     },
@@ -2254,7 +2207,7 @@
       "application_period": {
         "start": "2026-11-24",
         "end": "2026-12-02",
-        "d_day": "D-4"
+        "d_day": "D-3"
       },
       "target": [
         "청소년",
@@ -2291,19 +2244,19 @@
       "attachments": [
         {
           "name": "[붙임1] 제3회 K-ROBOTICS STARTUP CUP_GRAND FINAL_계획(안)_일반용.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-YyVweEorgojh1ZE8kU-1tiG1HZL4y0pe8kTcr-ZeydPoA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1E17DASwXJsc0E3yWDPGXVVsrCi_isrRtJJXH-IKn66FOng"
         },
         {
           "name": "[붙임1] 제3회 K-ROBOTICS STARTUP CUP_GRAND FINAL_계획(안)_일반용.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1yDFYoGPx2pgauJeuGLdBzA7A2X7tYJ04zUWBc6SLxTGMKw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1WOZvCj-btWi3Ryox1VpHTnhB2rxSz1NwjdlggqPgrKhqjg"
         },
         {
           "name": "[붙임2] 포스터_제3회 K-ROBOTICS STARTUP CUP GRAND FINAL_QR추가용.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1d6bbLIciUw6iShjb2Gq3_NaYVBrCKNNM5onBZN8wQaMuKA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1spMDJigd_8sWpAhGeI8MYoTRQkXcod7vb3hdgcgEvEx-Xw"
         },
         {
           "name": "[붙임2] 포스터_제3회 K-ROBOTICS STARTUP CUP GRAND FINAL_QR추가용.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1vzlKg3t69rDR7j0hD-mH65BmiKrdF_GnBzXN7ySqHeBY7w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1E0pSJ7OL1oH7a-HegRt5dgbXWsk8KlrTd6juGqZ_NO2ZCw"
         }
       ]
     },
@@ -2317,7 +2270,7 @@
       "application_period": {
         "start": "2026-11-23",
         "end": "2026-12-02",
-        "d_day": "D-4"
+        "d_day": "D-3"
       },
       "target": [
         "청소년",
@@ -2354,11 +2307,11 @@
       "attachments": [
         {
           "name": "12월 허브아워 안내사항.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rGotS6bthMamYJWzhKVfmJPRSJXLT82NFkL2zYy7M-VR9g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1cX8GL9yCsA7k7igIkEHhG71iZSInhKiqcz6pItIFJdL_hw"
         },
         {
           "name": "12월 허브아워 안내사항.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1xyu2LER-a6lyEd2zCTsiv7HoyfRtgQ7C8qw5ws2JBu5Khw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1TMpkX9NEbp5EssqtyYMFiwYSOqWAaQgqkseuEdJQuYTdXg"
         }
       ]
     },
@@ -2372,7 +2325,7 @@
       "application_period": {
         "start": "2026-11-20",
         "end": "2026-12-02",
-        "d_day": "D-4"
+        "d_day": "D-3"
       },
       "target": [
         "청소년",
@@ -2409,7 +2362,7 @@
       "attachments": [
         {
           "name": "2026년 보건의료 빅데이터 미래포럼 포스터.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1o3PjLGKqa-r00wyCWEyfRq5RehXpdpbRl--wWW_Uz7bY7A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1qXW7tDEYk6UHFtWOhpHNC3rfLNo253BmpGkoJV5DLCEe8w"
         }
       ]
     },
@@ -2423,7 +2376,7 @@
       "application_period": {
         "start": "2026-11-20",
         "end": "2026-12-02",
-        "d_day": "D-4"
+        "d_day": "D-3"
       },
       "target": [
         "청소년",
@@ -2460,11 +2413,11 @@
       "attachments": [
         {
           "name": "AX POC지원 성과공유회.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1znl6YR8lgdklPYhFc0_rPV4bYv6fO9w-37fIhv9phCPx1g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1AoFdO_6cGXl-JrXdpX4jxmly7QKdhSJlVeGpQtZ1IKS3Gg"
         },
         {
           "name": "AX_PoC_성과공유회_포스터_대체텍스트.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_dxVnwO9ke2CYooAuI0PFinlLQqc9C57XwYnBktFwtfhXA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v17CJvPsNJn8vCsAsflnn4Ba8Fka1UHiBA0n4iP3woYSi5Gw"
         }
       ]
     },
@@ -2478,7 +2431,7 @@
       "application_period": {
         "start": "2026-11-19",
         "end": "2026-12-02",
-        "d_day": "D-4"
+        "d_day": "D-3"
       },
       "target": [
         "청소년",
@@ -2515,15 +2468,15 @@
       "attachments": [
         {
           "name": "(붙임) 2026 AI x 바이오 융합기술 파트너링데이 안내.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1BHPCfUKF8lGnAPoCOiV9P21w2wLrOwFszLcYbD_mtbzlug"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v18rX4Frp4hbUD6Si7SUFrZYt_Aiq2vdRxmQ0cco3-mPWaSA"
         },
         {
           "name": "(붙임) 2026 AI x 바이오 융합기술 파트너링데이 안내.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1TFchNGbZzQnv0K_xqqTemMv3VPmO46C1FmwSlqdkwRuqZA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1pJZ9FZC600bfBXKfhNomCnS9J87K1tsJl_KFRSmJHouFqg"
         },
         {
           "name": "(붙임) 2026 AI x 바이오 융합기술 파트너링데이 안내.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1qP8EKvxjnyF5V1BcWpiN_m3yyu3wgiJEtX5k-Hdsgmr1Sw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v127Po9as4bbXInMHUCTPGMMn-JEOi3kNVQ3M8Bed7O4uoeg"
         }
       ]
     },
@@ -2537,7 +2490,7 @@
       "application_period": {
         "start": "2026-11-17",
         "end": "2026-12-02",
-        "d_day": "D-4"
+        "d_day": "D-3"
       },
       "target": [
         "청소년",
@@ -2574,19 +2527,19 @@
       "attachments": [
         {
           "name": "방송미디어통신위원회 X KISA 위치정보 보호조치 비대면 이론교육8차 배너.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1zaZ3cIoHg-s_9m6K0BKSC6kdZUK5Cx40ztm-ScSUy6Mnog"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1jn--XqpG4RUuWfilk3dvo6zeV85E-OW2Yed62b82nqtPWw"
         },
         {
           "name": "방송미디어통신위원회 X KISA 위치정보 보호조치 비대면 이론교육8차 배너.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v19CKghpQ5DOgEbhTLrA_ZH3nkjaCG9LOLxVZIYyUjAltklw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1EQcfy7lXlsku12pgY5fEQql8Ewb0AoAKMRGpfwnGxNQXng"
         },
         {
           "name": "방송미디어통신위원회 X KISA 위치정보 보호조치 비대면 이론교육8차 포스터.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Xeu8Shbw6NiH2aEyl6flYc4KMzyOGRq2CV_OljtVd56f2w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1R_NIO4rTMqGTG_qbaonyC1C5Q8CwCAYPHrpCUNqAWb0scQ"
         },
         {
           "name": "방송미디어통신위원회 X KISA 위치정보 보호조치 비대면 이론교육8차 포스터.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1G28qpZMoT0VBT8PipK8jpEPrcHty5b3KTHepw7_GVo7FBQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1JGS1GKrPzVWx2aVCn2BSntA46o_dpIiCn63YwfbnosohpA"
         }
       ]
     },
@@ -2600,7 +2553,7 @@
       "application_period": {
         "start": "2026-11-24",
         "end": "2026-12-03",
-        "d_day": "D-5"
+        "d_day": "D-4"
       },
       "target": [
         "일반기업",
@@ -2632,11 +2585,11 @@
       "attachments": [
         {
           "name": "스담스담_13회_채명수 대표_포스터.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1kMDabEIxu4CfhonURZQwc9kY6oWx0cg1mkSjpq5czdzU-g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1jNWklsyf3E_7ucSay6RZxXvqOqrb3DA0wDGBTWWGuaeasw"
         },
         {
           "name": "스담스담 13회차_참여기업 모집.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1WmHs5Dym22LwEjqgmj7CE6OgKBfLG0fdfL5l-y-eDQQ-dA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v14IJUlcGLC6jcnEDYa25vIsAa80-1JjENZKnAHUcMLC1UxA"
         }
       ]
     },
@@ -2650,7 +2603,7 @@
       "application_period": {
         "start": "2026-11-23",
         "end": "2026-12-03",
-        "d_day": "D-5"
+        "d_day": "D-4"
       },
       "target": [
         "청소년",
@@ -2685,15 +2638,15 @@
       "attachments": [
         {
           "name": "1_한국항공대학교 창업보육센터 신규 입주기업 모집 공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v16JlSx61KqT779XbwxMrKrfEA_aURBK2RNCVKXem286oCOw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1UK-X9K5DSm_i7FdRSbNX6CoIyh-IrXsbTx_2L8zMiX_uvg"
         },
         {
           "name": "2_입주신청서 및 사업계획서 양식.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1AVnl1d6hSCIwWpBZJeWaEU-_5yGKYCxZ_6WoHVZIzjC3sw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1dR_HVYiyXNDkMYBLnQvMfpuIKn8XP9r-1vMzoK7NKTT3eg"
         },
         {
           "name": "한국항공대학교 공간사진.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1sOw0vQVGpqpPPJ34Y6Qa2cFwvzTwPZx74-9oN9yxh2Hb6w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1cxCw54yXouAzBfSFgKx7Mym6-fEO01sDuTV_bb643Ffclg"
         }
       ]
     },
@@ -2707,7 +2660,7 @@
       "application_period": {
         "start": "2026-11-23",
         "end": "2026-12-03",
-        "d_day": "D-5"
+        "d_day": "D-4"
       },
       "target": [
         "대학생",
@@ -2738,7 +2691,7 @@
       "attachments": [
         {
           "name": "(마포청년나루) 나루 스타트업 Passion Day.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1PhASHrxtFJ5t6lj2G5fm39XoyIRYx2evYVoHferZYPwdiw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1IQedA6yJuoR4RobJYAEy-9NHMMBNvIuJIYd2NPqaN7wZ6A"
         }
       ]
     },
@@ -2752,7 +2705,7 @@
       "application_period": {
         "start": "2026-11-23",
         "end": "2026-12-03",
-        "d_day": "D-5"
+        "d_day": "D-4"
       },
       "target": [
         "청소년",
@@ -2797,7 +2750,7 @@
       "application_period": {
         "start": "2026-11-18",
         "end": "2026-12-03",
-        "d_day": "D-5"
+        "d_day": "D-4"
       },
       "target": [
         "청소년",
@@ -2829,23 +2782,23 @@
       "attachments": [
         {
           "name": "붙임 1. [공고문] 2026년 광교 바이오허브 랩 스테이션 참여기업 모집_최종(경기도 공고 제2026–2579호).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1u3WRx0yLTbEZ9Q2ENCWlaKLh1ZfA2gEFPRzK6VzfQDJZIg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v14v4S2yCsuU-kBXAfGE-fnvoULZIsQct_PlxozOV9KtnvWg"
         },
         {
           "name": "붙임 2. [크기변환] 2026 랩 스테이션 참여기업 모집 공고.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1XyrG8xBKbrtxf3YPow1trDcJR20pHFsNEpaoLegyJFpEoQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1v9ih15LCDSaxeyJFKMxnBGUAoW13GuV8fTs9-sbEXPY_7g"
         },
         {
           "name": "붙임 2. [크기변환] 2026 랩 스테이션 참여기업 모집 공고.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1jMNZIvWI8ZZs5X7bzXktGommps3iOIov06KQaG2qYm35Gg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1u2zAPCjjJf3fnDIL2NVSMZeAzXiEnJszNwpQqBbmf8sxJA"
         },
         {
           "name": "붙임 3. [필수서식] 2026년 광교 바이오허브 랩 스테이션 참여기업 모집 제출서식.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1i7TDNvk3afgYe73a7oAH0Bs-1PiJyD7s6uDH0-sw-QweNw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rqAasb9wkIPxBLev27SrlYulnTdm4HKJilJxZ93Y2k-qaA"
         },
         {
           "name": "붙임 4. 광교 바이오허브 랩 스테이션 운영지침.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1GCedQ49ZM_RJqpkdiie6oiJhDjX-K4u69eMx4QvxBm-UHA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v18Wo8XUYFvFJZ-p_rfVB6LCwQ1He1ch1adDHF09eVG8Ok4w"
         }
       ]
     },
@@ -2859,7 +2812,7 @@
       "application_period": {
         "start": "2026-11-18",
         "end": "2026-12-03",
-        "d_day": "D-5"
+        "d_day": "D-4"
       },
       "target": [
         "청소년",
@@ -2896,11 +2849,11 @@
       "attachments": [
         {
           "name": "2026 신한퓨처스랩 데모데이_상세페이지_vf.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1TrmqrDwm9q_1gFfpR3REPWVXi6FjF9u8QUnZhUOx7xOSDg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v16YIFR3iPbfxSOPXr2BmYPo5kioy5WajJSHgfAseFzSo-Aw"
         },
         {
           "name": "2026 신한퓨처스랩 데모데이_상세페이지_vf.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1c_q9sr4jhovmXFHdGR3ve1N8O4vMBqwYHtWCz2PPkemRoQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1bOOxBHcFa7cED_QBq7eh65or0ht7Y4B5vlU3-bTuJMLI1A"
         }
       ]
     },
@@ -2914,7 +2867,7 @@
       "application_period": {
         "start": "2026-11-09",
         "end": "2026-12-03",
-        "d_day": "D-5"
+        "d_day": "D-4"
       },
       "target": [
         "대학생",
@@ -2956,7 +2909,7 @@
       "application_period": {
         "start": "2026-11-20",
         "end": "2026-12-04",
-        "d_day": "D-6"
+        "d_day": "D-5"
       },
       "target": [
         "대학생",
@@ -2985,11 +2938,11 @@
       "attachments": [
         {
           "name": "2026년 『여성창업 Change-up 피칭대회』 공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1PNkEmgME_WTuSiom6d70EDGsWYt9OEEsp3PbhfmjPKbcrA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Hl2nBzUxT54pIE043fwFh6Cyf51EozdpRMbnTFbN8Oz_CQ"
         },
         {
           "name": "여성창업 Change-up 피칭대회 신청서식(양식).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1IVbxbV2sAYrxUkWHSJYD-EeQJ2Fbneo9Lcdje7WRI_kf6w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1iVdRzcqibikv8BbCFq77qJql0L2urqc35CSY62BWi5R49Q"
         }
       ]
     },
@@ -3003,7 +2956,7 @@
       "application_period": {
         "start": "2026-11-19",
         "end": "2026-12-04",
-        "d_day": "D-6"
+        "d_day": "D-5"
       },
       "target": [
         "일반기업",
@@ -3035,7 +2988,7 @@
       "attachments": [
         {
           "name": "AMCHAM-SBA K-Beauty Forum 2026 안내자료(최종).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v15U7eGXIZHpznVCMSyePnmSJw0cK4exKQOC_Ewv31k4ofYQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1QXZfo4_yyAwRLi6M10_LXjPrl90g2FOoV2naeiLpJxBSKQ"
         }
       ]
     },
@@ -3049,7 +3002,7 @@
       "application_period": {
         "start": "2026-11-20",
         "end": "2026-12-04",
-        "d_day": "D-6"
+        "d_day": "D-5"
       },
       "target": [
         "청소년",
@@ -3080,23 +3033,23 @@
       "attachments": [
         {
           "name": "[공고문] 2026년 초기창업패키지_로켓십 IR 경진대회(4회차) 참가기업 모집.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1tOoWrRNyCXeen51ISJnBUertMcBFktGNlMGa1F9TiGk75w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1tm_2X56hTAIQI7qqFKf86NrxypWdXDQBydWjja4ySEyMWQ"
         },
         {
           "name": "[공고문] 2026년 초기창업패키지_로켓십 IR 경진대회(4회차) 참가기업 모집.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1J5WzfgGFnuQUHh_lsjeIEHTCSCHE9KYHLxlxrKmsAaXBFg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-1cnJ-yDkjebuzM34Zc5KKZHPrp7Pgyq2gJZeBhMer_DIQ"
         },
         {
           "name": "[붙임1] 2026년 초기창업패키지_로켓십 IR 경진대회(4회차) 참가신청서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v13-rtIMKxK_eE911dQcWlBNvVO_qDjxYBbR5DU2Sa14vtsQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1zPocApdngPMLrFzcCmV7mMztPiCi4CmNIR3JfWOL7Kr5BQ"
         },
         {
           "name": "[웹포스터] 2026 초기창업패키지_로켓쉽 IR 경진대회(4회차) 참가기업 모집.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1wfOAWKd6ZceBgp-Bjs7I9A5kqL8B-zhdqpXVZof30yDvfA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1aEmo5p6w6dTMlRoLTrYJEAQ6aR-kbWNiyBiH_Y-WEJ2Cjw"
         },
         {
           "name": "[웹포스터] 2026년 초기창업패키지_로켓십 IR 경진대회(4회차) 참가기업 모집.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1fEdSejFTGutS6wWs2xNerShQsDmHQB410DtjmBHkEhKddQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1go2M2e6MRyFvui-JQZKfPjaGKXyMNT_f5XdAzUK7Phj6Vw"
         }
       ]
     },
@@ -3110,7 +3063,7 @@
       "application_period": {
         "start": "2026-11-18",
         "end": "2026-12-04",
-        "d_day": "D-6"
+        "d_day": "D-5"
       },
       "target": [
         "일반기업"
@@ -3134,7 +3087,7 @@
       "attachments": [
         {
           "name": "경기도여성BI_입주사무실 사진.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1kNoPexez-B_ETlQtO5ooxAqLDiZRArwi-wffBTGwv7hJQQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-XuU8o3ZJLavkTe0jqKAJ2LQ2kGoHgSYMK9N6gY6Y7OkBg"
         }
       ]
     },
@@ -3148,7 +3101,7 @@
       "application_period": {
         "start": "2026-11-09",
         "end": "2026-12-04",
-        "d_day": "D-6"
+        "d_day": "D-5"
       },
       "target": [
         "청소년",
@@ -3184,19 +3137,19 @@
       "attachments": [
         {
           "name": "[붙임1] 2027년 입주기업 발굴‧육성사업 모집 공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1kuzOaFcrSnjt_hBQx5vuISIo9H3PKNHSlPP5_eMdFn_lcQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1KS8OhM1uzVc8RPR4aQpbMdy35qapPaFxyfF9-SXSTpOTzQ"
         },
         {
           "name": "[붙임2] 2027년 입주기업 발굴‧육성사업 참가신청서 서식.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v11JAuc4qIDq8slcUdqqDjNfsEhuPVMchZ_6yHo-U4woOgZQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1UFWVwi8gZ9WriLm9V4mHmr5RUmrIBtTi7Mm1Tq1uPse5Dw"
         },
         {
           "name": "[붙임3] 2027년 입주기업 발굴‧육성사업 모집 공고 포스터.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1x1e2TbzmUOJn5q00lFJxL4MprNeywWZYdGKZLwhRyvRkBA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Bb8X6dvRogwlGIeLpH7-maUMTLxcz8_UKiUBPH4X1Xx4Kg"
         },
         {
           "name": "[붙임4] 경남창업포털 메뉴얼.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1N0tIf3CIfJe3CT5RJ-qUT-F1TIWchRP3kxfg0Gne-VSnRQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rtZdTNbvxG4OY3P9fMpzV8WxxtDOI5mrSgY4x4CA8sIEpg"
         }
       ]
     },
@@ -3210,7 +3163,7 @@
       "application_period": {
         "start": "2026-11-13",
         "end": "2026-12-04",
-        "d_day": "D-6"
+        "d_day": "D-5"
       },
       "target": [
         "청소년",
@@ -3247,19 +3200,19 @@
       "attachments": [
         {
           "name": "붙임2_판교_제2테크노밸리_기업성장센터_산업시설(임대)_입점기업_모집공고문(안).hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1R-b5hP6fRYLFLWWd8ZrzudTT7b0V6aL3kOl7xNHj2JVSbQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Dn9x0Nn59KKWGQKYSJN-4TRysVZm3VGeK432AwbS8VnPEQ"
         },
         {
           "name": "붙임3_층별 평면도 및 임대조건.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1uicuNePLFGpnVdJ9mKXMC6YQ6-8wvBk5PcflxCEjYpE3Sw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1WMvE9mpOPEQqiqoZ3DLJN-LqU9WwiBVnjGSTzdHY1KrXgA"
         },
         {
           "name": "붙임4_판교_제2테크노밸리_기업성장센터_산업시설_호실별_임대조건.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1jCRSrOrKm4njCse33OH0Z8G_UKgNjQ2XO9K16daqablLwg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1IPeX9AQlKJikvBpTFTvPnYxnFrUumO90n5yqMjsDX2BLjQ"
         },
         {
           "name": "붙임5_임대신청서_및_사업계획서_개인정보수집및이용동의서_서식.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1uo-dUZXnFXv86YRrQ5aOW3r9zC7HJ8bN-TpBDH97PUxNBQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1TcjFHk2-MRUEXQ0TwG7eEPNTJiUDV-dRM0CLBpxsa0IdYQ"
         }
       ]
     },
@@ -3273,7 +3226,7 @@
       "application_period": {
         "start": "2026-11-09",
         "end": "2026-12-04",
-        "d_day": "D-6"
+        "d_day": "D-5"
       },
       "target": [
         "대학생",
@@ -3302,19 +3255,19 @@
       "attachments": [
         {
           "name": "공공임대주택 창업공간 입주기업 모집 공고문_최종.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1z-AbGzLO6obnACmEGH6-eMQj635sseOMh5ylHcPwKqwudg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1NX7jfwchujpAi1NP8ddNl9DkKovAZUTBhibvcMgDt4A_hA"
         },
         {
           "name": "각화입주기업 모집 포스터.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1T6cGan-XygbKIi1LaioVnSj4gpULFaUpccIEbgdHppp27A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1w1IU5aAmnA-28HnLHjIKKv6KA0zT-bWCYc4x5rOoN1H44A"
         },
         {
           "name": "각화입주기업 모집 카드뉴스.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1oDFLFnfYXx4k1bC33jRefWgdIA2_PuiXSxzDmINSUM50bw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1L70YOBT_roysvLBVyywOrlRVVaJJVdEnJk-sEibt-30HKA"
         },
         {
           "name": "[참고] 각화청년공작소 내외부 전경 사진.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1AtwS8mIreUId-0R8fTxEfnVn4be8swNQFvfK-z6_pxU31g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v13qwx0oaLbfbtwYFLoHr2iB0Ea3DrerLubs5qEBTBN5fzMA"
         }
       ]
     },
@@ -3328,7 +3281,7 @@
       "application_period": {
         "start": "2026-11-06",
         "end": "2026-12-04",
-        "d_day": "D-6"
+        "d_day": "D-5"
       },
       "target": [
         "대학생",
@@ -3356,15 +3309,15 @@
       "attachments": [
         {
           "name": "2027년도 1인 창조기업 지원센터 상반기 입주기업 1차 모집 공고문.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1iu5oF3iKJx1avcUR3qQ0DFm7xJ0FayAVh9HxTBI1FvBKEg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rWGtwCYJkwGewWuUItM5wPRzrkCYZVz_hvWry6tdK9RVRQ"
         },
         {
           "name": "별첨1. 예비 창업기업 센터 입주신청서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1S-ptkNuiT0cUTwPxYOwFQCRVoVg9b-kKhG0V8E-iMm0BBg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1OfRhRHNcxImAeNlI3GUHW1Cno8BOx6FMHIZPm1rVQ3GtMA"
         },
         {
           "name": "별첨2. 1인 창조기업 인정범위 및 확인절차.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1VSxH9_B8IplGwfi34u-FpHWJLAPnuNb4u-XwtslMgGX-oQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1HyL_hdHLdUK66WAvgJMGPOshNiacEL-TZxBzzYRcVgi4dQ"
         }
       ]
     },
@@ -3378,7 +3331,7 @@
       "application_period": {
         "start": "2026-11-20",
         "end": "2026-12-06",
-        "d_day": "D-8"
+        "d_day": "D-7"
       },
       "target": [
         "일반기업"
@@ -3407,7 +3360,7 @@
       "attachments": [
         {
           "name": "2026 12월 KICXUP_서울_입주기업_모집공고.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1p-y7gsh848kF2gC39X9M69jODamb8dVmZoEdP0rsXEb73Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1DRec78yBGOUTuE1dyE5qVETXxH7G_PFHdW_3GYsD2KmoJw"
         }
       ]
     },
@@ -3421,7 +3374,7 @@
       "application_period": {
         "start": "2026-11-20",
         "end": "2026-12-06",
-        "d_day": "D-8"
+        "d_day": "D-7"
       },
       "target": [
         "청소년",
@@ -3454,15 +3407,15 @@
       "attachments": [
         {
           "name": "[강동구 청년해냄센터] 입주기업 모집.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1xMNiOUKmKC_xTnB0b0nRMrMVkvuFXC9WMQhBDjQXow6lCA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1VLE9idlUwXhTo_zWf56RL87yorAJ4b7DJhkE8A5S8nKqHA"
         },
         {
           "name": "[강동구 청년해냄센터] 입주기업 모집.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Fy5q3BdlsTyvBpDU1m4Pcigrw58WPynr3Bcbe7Y5wwyyMA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-Yp8H0NsgjzbFAoxA6754bJRwAj0IMWIq0ycWzuakuYI1g"
         },
         {
           "name": "붙임1_입주기업+모집+공고+안내문+및+지원신청서 (1).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1wS8a_ZcElRP2NaxPIzDMV81FM0lTQlQ6VK-SwKZ1htU72g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1MOBvYDq7ZMlf9FKREc-EpmiMSmHrutuIQ1QuGMWkfepwuA"
         }
       ]
     },
@@ -3476,7 +3429,7 @@
       "application_period": {
         "start": "2026-11-13",
         "end": "2026-12-06",
-        "d_day": "D-8"
+        "d_day": "D-7"
       },
       "target": [
         "청소년",
@@ -3510,15 +3463,15 @@
       "attachments": [
         {
           "name": "[공고] 2027 디노랩 통합 모집 (강남,부산,경남)_.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1gkbjdh98skkH6S11Ca4p8TZ1Fe201KSZ2qyy3OavFhsAHw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1LBnIbSczYCVlntviMkcr0vo3psF09o2ZMmh_sAYU_Yb5eA"
         },
         {
           "name": "2027 디노랩 통합선발(강남,부산,경남) 포스터.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v19l7QgiIkqwImqCOh8wF6WRQ0DCofdoloDzgjesOKk00yIQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1C0xzrdIcJ9t4VuXVFlrCcscJStK5tXB49aX_cuNBD7Uibg"
         },
         {
           "name": "2027 디노랩 통합선발(강남,부산,경남).txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Q1gsXlRV1HdqV4zLOSpGta5F0FzsQpNhZFPe_YTTFLsZhw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Wh_kPNesZB-AGlEK_pBBE7jGfhnO1S_-TdNzhwJapilCOA"
         }
       ]
     },
@@ -3532,7 +3485,7 @@
       "application_period": {
         "start": "2026-11-09",
         "end": "2026-12-06",
-        "d_day": "D-8"
+        "d_day": "D-7"
       },
       "target": [
         "청소년",
@@ -3566,19 +3519,19 @@
       "attachments": [
         {
           "name": "붙임2. 입주기업 모집 신청서 및 사업계획서(양식).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ZJgSFAdptSh3WwpM22ZLr0ykNwpuKJhSxriUycAFGV5pXA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1pJ_ZA-cShV8rwMCAFDHYCvbosLcwXdTW6gcI6xKbTNqcoA"
         },
         {
           "name": "붙임1. 신규 입주기업 모집 공고문 (1).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1kqXyrvseLkbqfIz9k4GCA9VpuMzPPVyz4iielGUeZ4kuYA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v14-6RJZNbB9z1Zmr5UkZVxvFzWbv5kAH_KJcssuRJ0UDuIQ"
         },
         {
           "name": "창업혁신공간(동부권) 신규 입주기업 모집 포스터.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1UE-GjG-Z_vuWuvdzj6SqOL7AWz_JS1klu63Pl6eH1iC5JA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1M9BRF7C4cV4kI-oS27PGK47YnZL_YBhIrrN2DYJc980NXw"
         },
         {
           "name": "창업혁신공간(동부권) 신규 입주기업 모집 포스터.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1OMIQ9bp9lLCLF1r_3B-V0WXHMWGnghQdN-31xGyZXy_R_A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1imEBPp3PzltiOUyV737nIz1PtYKu3eUcYhFTW0rH6ZzY9A"
         }
       ]
     },
@@ -3592,7 +3545,7 @@
       "application_period": {
         "start": "2026-11-27",
         "end": "2026-12-07",
-        "d_day": "D-9"
+        "d_day": "D-8"
       },
       "target": [
         "청소년",
@@ -3629,7 +3582,7 @@
       "attachments": [
         {
           "name": "(붙임)스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집 안내문 .pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Nt-kPs4NHonLXqahddRrdMfaOmDCX3x-jn2gBtWyIOrZlg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v19EZMsGSgF4-l_iSYc1sFsxD8ZVQo60CVASxYKqM2BaMDCA"
         }
       ]
     },
@@ -3643,7 +3596,7 @@
       "application_period": {
         "start": "2026-11-25",
         "end": "2026-12-07",
-        "d_day": "D-9"
+        "d_day": "D-8"
       },
       "target": [
         "일반인"
@@ -3666,7 +3619,7 @@
       "attachments": [
         {
           "name": "청년창업매장 공모문.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v12LCLC0CA9yB4UUfigvyG4RsNKQuK0RYuVoRDASqSkKsunQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1QDNlsZoHXElP6y1Z84dG83ufAigUaxUDiP-Ja2fAjQT3xw"
         }
       ]
     },
@@ -3680,7 +3633,7 @@
       "application_period": {
         "start": "2026-11-09",
         "end": "2026-12-07",
-        "d_day": "D-9"
+        "d_day": "D-8"
       },
       "target": [
         "청소년",
@@ -3717,11 +3670,11 @@
       "attachments": [
         {
           "name": "[디캠프 스타트업 oi 지역실증] 홈페이지 썸네일.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_6igz-4OUqTufhh9dSIJw-uTeZMapNN1ZSJpNCbz33Smhg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1SPXmovh8yXQg1QzznlHaxq7TOIE2IeuoXGTKClsvSCO61g"
         },
         {
           "name": "[디캠프 스타트업 oi 지역실증] 홈페이지 썸네일.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1TY71BlmRgBhovu6Hfu5QKXDuIhnRa24xE1rQBpVvy7-Q6A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1FrAXcf_B_yivrJFR3qDf2eBu0pLP0ol79BHLljXRfAOe9g"
         }
       ]
     },
@@ -3735,7 +3688,7 @@
       "application_period": {
         "start": "2026-11-26",
         "end": "2026-12-07",
-        "d_day": "D-9"
+        "d_day": "D-8"
       },
       "target": [
         "청소년",
@@ -3772,7 +3725,7 @@
       "attachments": [
         {
           "name": "[공고]춘천시 1인 창조기업 지원센터 입주기업 모집 공고문 2026-11.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1nqjkB_s_uhPwbpY_BVdH5gZDqhd1icXdewCglWU5fVLpdg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1tklcn2KG4nMARETjvzhSkdtVeka73eXIxglt_My6nvaklQ"
         }
       ]
     },
@@ -3786,7 +3739,7 @@
       "application_period": {
         "start": "2026-11-17",
         "end": "2026-12-07",
-        "d_day": "D-9"
+        "d_day": "D-8"
       },
       "target": [
         "일반기업"
@@ -3816,11 +3769,11 @@
       "attachments": [
         {
           "name": "Rohto_Thumbnail.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1q4KQC5blHKUcUbsyLQm6hdpaUtRZQDIhl7lKssCBKpgtZQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rGbskcqmhJWjHfroOFmzwkLb7eZ82mzw2b9wE_yqXetOrA"
         },
         {
           "name": "Rohto_Thumbnail.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ZddHSZftBzfyuPvY_C34IMTwatFTnsoUfDxXZgGXhqZZzA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1QCGOWPcHx1Rt5kAQFwCIsJfy8DZ60Hx_02uE6Fsl2FraZg"
         }
       ]
     },
@@ -3834,7 +3787,7 @@
       "application_period": {
         "start": "2026-11-17",
         "end": "2026-12-07",
-        "d_day": "D-9"
+        "d_day": "D-8"
       },
       "target": [
         "대학생",
@@ -3876,7 +3829,7 @@
       "application_period": {
         "start": "2026-09-28",
         "end": "2026-12-07",
-        "d_day": "D-9"
+        "d_day": "D-8"
       },
       "target": [
         "대학생",
@@ -3910,7 +3863,7 @@
       "attachments": [
         {
           "name": "2026_기술가치평가.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1bHq5Xh_74-8zQxo5v9Aoq2waEXVOD6C86unP6ffggI13RA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v10BDHLm8BCv7IASac_Rd8RSBgBu5285ZIe4_N3Z8_iqRD-A"
         }
       ]
     },
@@ -3924,7 +3877,7 @@
       "application_period": {
         "start": "2026-09-09",
         "end": "2026-12-07",
-        "d_day": "D-9"
+        "d_day": "D-8"
       },
       "target": [
         "청소년",
@@ -3961,11 +3914,11 @@
       "attachments": [
         {
           "name": "2026 서강리더스포럼 포스터_.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v10OtukmzBB3gC1_b_iFE0-BrnbpIHJsPMXrbXpjtfnjfZnQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1tAGMr6YZPPdSAz8s-17VrbaG4KZ6m8nWNL0ca6g3tt1Gcw"
         },
         {
           "name": "2026 서강리더스포럼 포스터 TEXT.docx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1iu0QsTusUZP4EaoolqhbVawdqStwgUMYZPhswINGwhL3tQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Y6G0s7Gh1ajhGPoKJXwrll_UX4g4Um1aXlcpfe_dHXbQ1Q"
         }
       ]
     },
@@ -3979,7 +3932,7 @@
       "application_period": {
         "start": "2026-11-27",
         "end": "2026-12-08",
-        "d_day": "D-10"
+        "d_day": "D-9"
       },
       "target": [
         "일반기업",
@@ -4004,11 +3957,11 @@
       "attachments": [
         {
           "name": "[공고] 2026년 하반기 양주시 스타트업 성장 지원센터 입주기업 모집 공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1oQNTiRhJH86TLvBzNz8F-IqAK-qPiCsOY_WwsHo4knuuRA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1bcjB-LLFrRWNlTvl0lnn38E2Ru1tbmOUC1Nd6WQpD15RMQ"
         },
         {
           "name": "제출서식.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1uJsd9aSDMLW44qVMmYkVE_iHq7PXi3Ac-wN-n9ijVgjHCA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v13mHA9KL_uulOoGw8PYO-D3jWjcpCnCW-l91JYRC4Y7hHLw"
         }
       ]
     },
@@ -4022,7 +3975,7 @@
       "application_period": {
         "start": "2026-11-17",
         "end": "2026-12-08",
-        "d_day": "D-10"
+        "d_day": "D-9"
       },
       "target": [
         "청소년",
@@ -4050,19 +4003,19 @@
       "attachments": [
         {
           "name": "붙임 1. 2026년 제5차 입주기업 모집(2차 연장) 공고문(안).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1qBWcSTvlJpub1nbvMfmkv47aDE2ZkY5q9DmM54QhF9VjRQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1DPV4Dhom1yp4uCGf9IAzhfTfb5pQIfo4GOZ2iT8yrnZs4g"
         },
         {
           "name": "붙임 3. 입주신청서 양식.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1edrl20VdZiYGRrA5xeJWZAJryVwJosD86klX9OoVTXyWJQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1WA0s-X53yyw2VNpqCaMIONE79k5wzzqTW-pG62t3OyY4vg"
         },
         {
           "name": "붙임 5. 개인정보 수집·이용·제공 동의서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1CCzF6lUU5--25o67l43yO-1tMFJEBBccjmYjg7rKusl6cQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ZSmH9-dqvkjDzrh6gUr7K77zuKzhFYVlI_o_YVBCHifwxQ"
         },
         {
           "name": "붙임 국립공주대학교 창업보육센터 시설 현황.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v12s9DkvsN_jukrmnTBiJteH5mrESpJTxxL2GkBR6-JmpTbw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1sKrQeE_h7h2gjoY0lRDnC266tEDZKAB20vo2jqSlg_cdSw"
         }
       ]
     },
@@ -4076,7 +4029,7 @@
       "application_period": {
         "start": "2026-11-24",
         "end": "2026-12-09",
-        "d_day": "D-11"
+        "d_day": "D-10"
       },
       "target": [
         "대학생",
@@ -4106,11 +4059,11 @@
       "attachments": [
         {
           "name": "[26년 6차]달구벌여성창업보육센터 입주기업 모집 공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_-cL9KuJQ5B6tU_Xa3O6hQn4B0naXMZHBfMUo9cbksxexQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-WaB-GD-ndqa-6h1FnOTXi5lA5xURCLsvc8nTVHRWoWzlQ"
         },
         {
           "name": "2. 2026년 달구벌여성창업보육센터 6차 입주신청서_및_사업계획서_창업신청서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1IKXfDlRyynoH2pwEo_SeItEaiX7mElPNoAC_7w81-ohogA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1zBfrT3Txdvf97K6Ij9dpxxrtJZ1FJHo1tIZYTWU3D4oVAg"
         }
       ]
     },
@@ -4124,7 +4077,7 @@
       "application_period": {
         "start": "2026-11-19",
         "end": "2026-12-09",
-        "d_day": "D-11"
+        "d_day": "D-10"
       },
       "target": [
         "청소년",
@@ -4161,19 +4114,19 @@
       "attachments": [
         {
           "name": "네트워킹데이_포스터.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1nR8Q9qJQdTuYtJJ6U9KcLVCUrseVSJvO5_7sDzrtBJD6xw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1VWGfh14Cj0Ofza5hHRqNGZ1qBce9uCLBvwzKLo5sGzpZ4A"
         },
         {
           "name": "카드뉴스.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1i9ZoNBP0M_kSpKAEoQOzR0oN2W6Bdbrg8aeuZsrRCqee0g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1jfAzZzQKOX7Zpl2LT3NKpmahcEeFmPrv1CDAmKkA27QuuQ"
         },
         {
           "name": "2026 가죽·패션 소상공인 네트워킹데이 공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1vpIGUeFy3JWVz5TsrL7EdDWxBwaOAz6sI4csDsEN0jKWKw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1eXZOj0_EzTfqxDZ8tQYXiN_49w8XYetUId1hWW40Bp4Syw"
         },
         {
           "name": "2026 가죽패션 소상공인 네트워킹데이 행사개요.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v17QV1mI1VUjdGtT0w8zORzGw4w78QBKzEkc01GH6_sgf1jg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1XjetdN88f9tArCuwgpy_7wuYBc9Lq2I4LcEaHo-nVh-5PA"
         }
       ]
     },
@@ -4187,7 +4140,7 @@
       "application_period": {
         "start": "2026-11-13",
         "end": "2026-12-09",
-        "d_day": "D-11"
+        "d_day": "D-10"
       },
       "target": [
         "청소년",
@@ -4224,7 +4177,7 @@
       "attachments": [
         {
           "name": "2026 제조공정 마스터 클래스 프로그램 홍보 포스터.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v10DfvBIIF3KnFb166Qj3FBEhRoW3bT8CAvWlXjRefgkAcTg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1nJjqG_cYmdGA8ii5zI3aaatrJciLdr5Vy97UXO57MfZNOw"
         }
       ]
     },
@@ -4238,7 +4191,7 @@
       "application_period": {
         "start": "2026-11-25",
         "end": "2026-12-10",
-        "d_day": "D-12"
+        "d_day": "D-11"
       },
       "target": [
         "일반인",
@@ -4266,19 +4219,19 @@
       "attachments": [
         {
           "name": "붙임1. [공고문] 유니콘 랩(U-Lab) 대구 2026년 3차 입주기업 모집 공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v14zSpn_M26kGmcfJrLDHvVl8msPFDwQ4FV7_dC-kQ5ye4xg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1jeSJhxK0WuexP04CksMsQ3R9PGw2BTjt0BdUJF3kaTXs5Q"
         },
         {
           "name": "붙임2. 창업기업(예비창업자) 입주신청서 및 사업계획서 양식.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1JYY78AJV2fBvpI3pWiwfV8ioQJx9aaA8j8e-4jhkFrLBvQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1M4ewxUMSL0ohxvgzXTAnQkIRk0FVEqcn5Jz5Pt4j-J-1Yw"
         },
         {
           "name": "붙임3. 엑셀러레이터 및 투자사 입주신청서 및 운영계획서 양식.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1XOUbFYdjtvWJnG6RFv_rPIAV89ZKRh4ODXUcC7Rofhe_0Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1pSNOEvdfv78G7HBS0lOrXt4tam0WO1WXyxIb8AWM9jv_Fg"
         },
         {
           "name": "붙임4. (참고자료) 공간 현황.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1gMU_IGAIGA1GbdNlc79fdyC15UWLmzagrLYk2yoVm8YF7A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v12zTjuG4n6wU3WKQ8X51OcWR47ZKoJ1snpKYyVuAgR4GmvQ"
         }
       ]
     },
@@ -4292,7 +4245,7 @@
       "application_period": {
         "start": "2026-11-25",
         "end": "2026-12-10",
-        "d_day": "D-12"
+        "d_day": "D-11"
       },
       "target": [
         "청소년",
@@ -4329,11 +4282,11 @@
       "attachments": [
         {
           "name": "2026년 충청 스타트업 벤처포럼 3회차_포스터.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1tMEV6JCSVvDa5bUWBdO2nokE-5C-nOfME0VNm8dZHZOKqw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1R-fNKSp-H8GHXj7gA25LOR0Eo5I07qm6uXNThc-KLj3vTg"
         },
         {
           "name": "2026년 충청 스타트업 벤처포럼 3회차_포스터.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1AS4TmqEGM0ZoXboxF3aZGnet-xH2ioIXEebvPGbcuFUMRg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v101N49BBtSjfyGYTUKzm_1SlVAqEkmv2pI4zGuDj_1Ri8dA"
         }
       ]
     },
@@ -4347,7 +4300,7 @@
       "application_period": {
         "start": "2026-11-16",
         "end": "2026-12-10",
-        "d_day": "D-12"
+        "d_day": "D-11"
       },
       "target": [
         "대학생",
@@ -4376,15 +4329,15 @@
       "attachments": [
         {
           "name": "2027년 상반기 「IBK창공(創工)UNIST캠프」 모집 공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v11zzPxfgTwUX34-S7ZvLS2jq0I9Y56Eatjz6ymfScA5esyw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1VzJ3axaa5oytzmCWlWBIKxeGVE8jd2ZXEQtjcgr2TMRoFA"
         },
         {
           "name": "2027년 상반기 「IBK창공(創工)UNIST캠프」 모집 포스터.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1gieXnIIjS2mwd23_YNgb4bXDE3YmjikLyur9y3kfmQ6VYw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v10Cas2cOCGaE-DDtThwgaXuqrAKvgmIG3y3f6rcd2Pk7H2w"
         },
         {
           "name": "2027년 상반기 「IBK창공(創工)UNIST캠프」 모집.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-rgZiaAE3yb57tuWa5Bq2Z2SCblIW0tl9THr2MViLZ1C2w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_boCLq3zk6WoNx6mt22m7nMQY_eSMVeufWe2ffYy_yTynA"
         }
       ]
     },
@@ -4398,7 +4351,7 @@
       "application_period": {
         "start": "2026-11-13",
         "end": "2026-12-10",
-        "d_day": "D-12"
+        "d_day": "D-11"
       },
       "target": [
         "일반인",
@@ -4425,7 +4378,7 @@
       "attachments": [
         {
           "name": "[공고문] 2027년 농촌창업 경진대회 공고문.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1KIJm2G1-bKp2plBIME1j1JuIgKsvHuT5EuBNQLTQ7-DAnA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v18KHF2IP6Gk3ecNAVwIEw5aipffolADDUkgFBphnvPi7epA"
         }
       ]
     },
@@ -4439,7 +4392,7 @@
       "application_period": {
         "start": "2026-11-17",
         "end": "2026-12-10",
-        "d_day": "D-12"
+        "d_day": "D-11"
       },
       "target": [
         "청소년",
@@ -4476,7 +4429,7 @@
       "attachments": [
         {
           "name": "홈커밍.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1HL2iqAQ9OOmA6jcFw1birH2dtouszU7pghsEr6QbsU1NcQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1jLG2YfG3wjX9CNlQGdc0ahHqZpYgM0L0OMRirZP6wnefyA"
         }
       ]
     },
@@ -4490,7 +4443,7 @@
       "application_period": {
         "start": "2026-11-16",
         "end": "2026-12-10",
-        "d_day": "D-12"
+        "d_day": "D-11"
       },
       "target": [
         "대학생",
@@ -4520,15 +4473,15 @@
       "attachments": [
         {
           "name": "(붙임) 2027년 상반기 IBK창공 서울대캠프 모집 포스터.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1YVFyNRv4ouRofUnyD2O4W-BYhfkL9PL5FOosUT-tIZsUnA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v16ZxONqv3Y5KC-x7DhC4v--rX6tWxEyZszcnUbTTcuUfvUw"
         },
         {
           "name": "(붙임) 2027년 상반기 IBK창공 서울대캠프 모집 공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1pn8jiZlAKSzpviGQd5y28UODgUkrOLV5V9VQ6EddF66g4w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1sMn0atOfurKghpXoRBVUoX3iq5tpxJfqks0m68UNoLt_FA"
         },
         {
           "name": "(붙임) 2027년 상반기 IBK창공 서울대캠프 모집 포스터.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v17-PfkiBMsDW6vj2bXpgq-1kNV2E0k2aXkFXpdLt96rwKRA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v18I5fryQE4j_T9_Am9ifUi8D94SmOfHYZV0eVJyJi40x3VA"
         }
       ]
     },
@@ -4542,7 +4495,7 @@
       "application_period": {
         "start": "2026-11-26",
         "end": "2026-12-11",
-        "d_day": "D-13"
+        "d_day": "D-12"
       },
       "target": [
         "일반인",
@@ -4574,27 +4527,27 @@
       "attachments": [
         {
           "name": "모집 공고문(2027 양천공공오 입주기업 모집).hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1uLtzzyuuwBQx5alsovRn6rNTyr7PFWum57meSoIeg48Uwg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1t3LD2mvM4IifQOIw8Ci_tGF0EXaFUcfpjsvj9Oph7aeeyQ"
         },
         {
           "name": "제출서식(2027 양천공공오 입주기업 모집).hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Tq-be2-MyVpItbEHB0j6gMDxvyLqgVFRBr-CRlRyJ3UktQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v14jtGtj7_YADO1ULLHU7HYekcTVufUuSUBU4DE7_xBD1ZKg"
         },
         {
           "name": "양천공공오 내부사진(2층 라운지 및 카페테리아).png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ORKN6CV5nIkqu0StgwEUFXMOzIkXY57xupTQHTe3gmSgIQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1c2jYaGNoGQcRkBxILdD8ZTGDtUimliel57sIy9g9NwsV7Q"
         },
         {
           "name": "양천공공오 내부사진(3,4층 기업입주공간).png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-4KEdbw1PiChC1EedmgSRL6WC3D1mF5i6obY7KGggUvGUA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1CmmZ8oHlDsWdK3srR_Klq0s2MfGmFE6Ib-VDx-y-BTj_Ww"
         },
         {
           "name": "사진 설명2- 양천공공오 내부사진(3,4층 기업입주공간).txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1bhVg815mn9vu4edi2R4eMxmqHGcCMzLuzbeD_2X7gWcCtQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1TFpFKKgFY940LSt4VrhHrWMJxh88iSObkJQ-Q47pVPIklg"
         },
         {
           "name": "사진설명-양천공공오 내부사진(2층 라운지 및 카페테리아).txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1dAGlJiR5qMWLrAyXP5QnVtk1isN21nfjUoZvQqqg2LbNfA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ma6MULk45ApK2O2LrRkuWIe4vXExPo_Txs2d0cyQ2yGvMA"
         }
       ]
     },
@@ -4608,7 +4561,7 @@
       "application_period": {
         "start": "2026-11-26",
         "end": "2026-12-11",
-        "d_day": "D-13"
+        "d_day": "D-12"
       },
       "target": [
         "대학생",
@@ -4642,11 +4595,11 @@
       "attachments": [
         {
           "name": "[붙임] 2026년 서울창업센터 관악 하반기 입주기업 모집 공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1AA9mYQWqbCXXZlr9awIdujzlicsxVVGttUJ8jbe5W34VTA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1KX0ucciaq5jH8h9DlHJTYas0Btzncrw-xpNmy-E4iGxLqA"
         },
         {
           "name": "시설 안내.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ugJWw7tLyo99ZaYjsb7CeVH63fm5CjZFZkeuuQhnRBHQQw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1IWAqRLnFeSOICu9F53xD1aoglbEXD6ZQa9Uuzm_-cMsJZg"
         }
       ]
     },
@@ -4660,7 +4613,7 @@
       "application_period": {
         "start": "2026-11-23",
         "end": "2026-12-11",
-        "d_day": "D-13"
+        "d_day": "D-12"
       },
       "target": [
         "청소년",
@@ -4697,19 +4650,19 @@
       "attachments": [
         {
           "name": "2026년 3차 서울 AI 허브 신규 입주기업 모집 안내.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v10iRQXRKM_nwLNN4LfiVJWD_3aiw4rLozFk4Pow_mxDQXyQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1FUlI6xJiVdEVyVjnoHc8CtwUv0z5uTsu2HbTTF87brS3jQ"
         },
         {
           "name": "[붙임1]입주신청서 및 사업계획서_기업명.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1GQyDtxg0XykmRN8L_EjNm6GYFL2GCRP2taFe_IsU8BZ7XA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1HBDhRYoN56Rl6-dK-NyYwr_fx9cdxC0GXkiaebx_YNCWPQ"
         },
         {
           "name": "[붙임2]개인정보 수집이용 및 제공 동의서_기업명.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1zaC4GldL_o_ET7shV1FuAfzZy3uUlP3pHsqTADSc0ajYww"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v11RGjLADLieSTA8agFEzxdXmGOqTwCL6KhaJkghDiFNEMSQ"
         },
         {
           "name": "[붙임3]입주자격요건 확인서_기업명.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1OnY1PX6io9RAcddaGoCpSabboOPajlSN7F5PMKSgnPmdwQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1cbR1ua07dJ-DLw0rO7jVu58kJ0t6KWW0uuQeYntHVVCp2A"
         }
       ]
     },
@@ -4723,7 +4676,7 @@
       "application_period": {
         "start": "2026-11-23",
         "end": "2026-12-11",
-        "d_day": "D-13"
+        "d_day": "D-12"
       },
       "target": [
         "대학생",
@@ -4757,23 +4710,23 @@
       "attachments": [
         {
           "name": "2026년 제10차 신규창업기업(바이오 특화) 모집공고.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1oIzH7-6AST5j2ZsVptLi62ZHEnLsEFpO5c7kVKYqe890Nw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-jB39iOrfJCq1ih5PSbBf8p19pKf2z_Z2vsLC7Q-mRWr_g"
         },
         {
           "name": "2026년 제10차 신규창업기업(일반) 모집공고.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1r4JW_4oPP8vQRs3m5mHgQksOQPQACPl6U4WwCKz97a18Eg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rc75A2c0xtI9QbCuRrOsXdo_gGpLVnaNc3w6qFUkffRgjw"
         },
         {
           "name": "경기과학기술대학교 창업보육센터 입주신청 서식(바이오헬스케어 분야).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1dzw-y6vLH7hrN_JDDp1oJ6P_EpTG4ETK25veL70sdDszgQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1fNw5t7qvx-HV0YWe37QZ5JZAHDNZROqP_LPcTkabu00KfA"
         },
         {
           "name": "경기과학기술대학교 창업보육센터 입주신청 서식(일반).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v136TvXPt6_ODxYCBjBFDEDURFKtgQR8lWdfwHfBRGX_sWxw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ANJoFwqOMqbNoX4IWqB1ncIjP5Cmz_rahnmVuGfZ8rbiog"
         },
         {
           "name": "보육실 사진.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v13j8zz0zT2IB-m3OIa11HMtKvVk-IvJDOkjTpmZ2CR3YqdA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1W5hoayN3xNMbBSeBvhe79rgS7dLuof91kLMKOGwAQoOk5Q"
         }
       ]
     },
@@ -4787,7 +4740,7 @@
       "application_period": {
         "start": "2026-11-23",
         "end": "2026-12-11",
-        "d_day": "D-13"
+        "d_day": "D-12"
       },
       "target": [
         "청소년",
@@ -4818,11 +4771,11 @@
       "attachments": [
         {
           "name": "[공고문] 2026년 3차 포텐셜 씨드(Potential Seed) 경작형 프로그램 참여기업 모집 공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1KE6YHZ3PMWcMzkRNpqpJFe2WCrdx9TeOX1LC8CLLkGVZ6g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1EFJ_nmP3FER8aG7n1vT48Y9yBKlTIdu_OHa8TtIrBhMdoA"
         },
         {
           "name": "[신청서] 2026년 3차 포텐셜 씨드(Potential Seed) 경작형 프로그램 참여기업 신청서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1tgmCoFt3aO6Q_yZthk4pZjsTpikbGziLNlhGCJH5DBHj0Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ydnkjiMDs59kDqTM6pS5_JjxJRkeH8mnxCaSPsc2egeK4w"
         }
       ]
     },
@@ -4836,7 +4789,7 @@
       "application_period": {
         "start": "2026-11-16",
         "end": "2026-12-11",
-        "d_day": "D-13"
+        "d_day": "D-12"
       },
       "target": [
         "청소년",
@@ -4873,11 +4826,11 @@
       "attachments": [
         {
           "name": "10 teams.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1xG-Dkv5MuzVzHNtN-uWFLe40sQERDnk0RAhVqFTue5JVrQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1BLkv_VNvB2jXs8cbabC2bADpZaBZgG9KWopG_THYGbL6xA"
         },
         {
           "name": "10_teams.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1c0ZvUpua44rPPAr_6a7Q3h4KXxcN7Pqw-1fBTTYjEJu4ag"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1x_ucrosFMPvE7WjkLrLhbusBy0BYbn85DBUmCpOwcBQG_A"
         }
       ]
     },
@@ -4891,7 +4844,7 @@
       "application_period": {
         "start": "2026-11-04",
         "end": "2026-12-11",
-        "d_day": "D-13"
+        "d_day": "D-12"
       },
       "target": [
         "청소년",
@@ -4928,23 +4881,23 @@
       "attachments": [
         {
           "name": "[붙임1] 신산업 분야 및 시장전문가 예비위원단 공개모집 안내문.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1DcUp0sX3GMaz5ed-a1qavoBy8mMlZUO7V1PUZ6b2jBaJVQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v18Z5tkGPEVIKKH_4ZOdTwfCeNedwvvTfLGxqCnBaW1J2RiA"
         },
         {
           "name": "[붙임2] 신산업 분야 경력기술서.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ibYZ24LXaLoIXeWaiK1w1fmoFXTqdoAK7-rDlTkBk9aJOw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rK2YaowuyluVbbY10XyevwECGlYLw7OrxnimDzwLt9pUwA"
         },
         {
           "name": "[붙임3] 시장전문가 경력기술서.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1OXmsYCInBB27kX46VY5JUAlRVM83n8Y4x55JcBixVGxurA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1QncsIp3oHHG1t-S7u2aNh8wSER3esx2PtDC7j6_f-dA1AA"
         },
         {
           "name": "[붙임4] 신산업 분야, 시장전문가 경력기술서.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1kEQoVzDmyKO28hxENHtkIqh0jUN1AVO82H_4_98SP7O2IQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1h-wPd7RT_0uhNR8Zc-u6NHy3X16ClR2-DEK1VD6whhwgnA"
         },
         {
           "name": "[붙임5] 창업지원사업 예비위원 신청 가이드.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1sq5OIz3LZsPrJRSqpsOVFLOEx7N0NCq2y4T3e_ESgGOz4w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1M-DYwvrG2OJam9chYrpHUc0DKEmUkSC1nuv1DmvswlQFQQ"
         }
       ]
     },
@@ -4958,7 +4911,7 @@
       "application_period": {
         "start": "2026-08-06",
         "end": "2026-12-11",
-        "d_day": "D-13"
+        "d_day": "D-12"
       },
       "target": [
         "청소년",
@@ -4991,27 +4944,27 @@
       "attachments": [
         {
           "name": "1. 2026 SVC(Startup Venture Campus) Seoul Membership (Global) Recruitment Announcement.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1MSfLI4qbKbfVAx9Qd9rTQakuHSKDX8-KwVQ-xwgMgfseAA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v18QNyemnUsSFfda5Jctde8fmBCraCqFl_KAGVTfxQrm39EQ"
         },
         {
           "name": "1. 2026년 SVC Seoul 멤버십 (글로벌) 모집공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1biXDBQZxfsC8Lj_OWHtRUCpmjpkXimP5L67OF_E1o2swFA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v14_0QJJkHo8qAvz1ttMECN46Jy0ERZ0x3Fi4geRfiDJhTTg"
         },
         {
           "name": "2. 2026 SVC Seoul Membership(Global) Application Form.docx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v18wZdssdp7pEplpdQSis_sOJZ0_M5LIsgK24cyGLI1-WT0A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Kc0EJsn4JGI_hvQC2uVg5xKTVSswmuYFDTU-mHIuNK5lRA"
         },
         {
           "name": "2. SVC Seoul 멤버십 (글로벌) 신청서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1sqeP9oQdvPcRpaYY3PCjKjSHoBdrQvIv7vLfmOkJRTfk2Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1tAfztFXub9vjUiKspIYbwDa_l93M9SM1bXnqCxUaczTWeA"
         },
         {
           "name": "3. Guide to the list of Supporting Documents to Submit.docx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1JNczcp7MzHvrpNH-4IX1rx4BS5PSvbHcpd8w4aRrR3iJZg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Iy9joMOyohPCfImTvF-crluYGVCIRHi8sgGQCulQFIZv1w"
         },
         {
           "name": "3. SVC Seoul 멤버십 (글로벌) 증빙서류.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1m0X85CePtHUUmfNE5tW7p8ZDd0MjO1MZquDFsS9-AWnlNg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1VWT_2mMLR_iOldSXGrMTKoFQLVLnIPFyv7QAAYkPmnIysQ"
         }
       ]
     },
@@ -5025,7 +4978,7 @@
       "application_period": {
         "start": "2026-08-06",
         "end": "2026-12-11",
-        "d_day": "D-13"
+        "d_day": "D-12"
       },
       "target": [
         "청소년",
@@ -5058,23 +5011,23 @@
       "attachments": [
         {
           "name": "1. 2026년 SVC Seoul 멤버십(확장형) 모집공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1R-HZSdbABUhpjaV6shwx5UPUAGr43WLX_923_OIy6SazFA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1XFZLG-Umy_lIrJEgB_BsB8Tzrd4Rr9SpufGiqHXm0kEufQ"
         },
         {
           "name": "2. SVC Seoul 멤버십 (확장형) 신청서.docx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1RIsEfcqFMtA2vg8w-y1Do9meWvKO3CCn2wTq_pO04nIeCg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1y1DKms6yI00bYD9PCBW-mFnpxVaAQDa2atTfGzg49gYgbw"
         },
         {
           "name": "2. SVC Seoul 멤버십 (확장형) 신청서.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1qf8MJ8wk3zaM_LWEBoN14jCZjlZpS-x4qylW3KTWgWUaWA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1aCvdJI-IMgSlnRshHH_Fhos4NZvTSr9bB90_SG9FBTodLw"
         },
         {
           "name": "3. SVC Seoul 멤버십 (확장형) 증빙서류.docx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v17Pyk06JNq5ysyyfm-Y3ojxM5ZF-toItspqBSN26hJ3JIKA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1KHMCjFS_0ifR6LH8GZQ9bbmzESqWpxKmWmPSTbUVRUGiYw"
         },
         {
           "name": "3. SVC Seoul 멤버십 (확장형) 증빙서류.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1vXZN7xMpDuXdTU5QXGJyiLBvBmuNPKqLjMl1JafdfH1ieg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1kLaNX_Nog4zbUZIOOidF9MbWl5zqkD1SBh5NwQdDeYEiPA"
         }
       ]
     },
@@ -5088,7 +5041,7 @@
       "application_period": {
         "start": "2026-11-26",
         "end": "2026-12-13",
-        "d_day": "D-15"
+        "d_day": "D-14"
       },
       "target": [
         "청소년",
@@ -5125,15 +5078,15 @@
       "attachments": [
         {
           "name": "2026년 2차 공간정보 창업지원센터 입주기업 모집공고문.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1po-h7rihVcFbnAIHCGH0N0E-avzGrqrpuDlOVcUxflKsdw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1pEUsITHEhwH_WhxCvZwBRbxXraX5DP_jul2_7K31YeyeLg"
         },
         {
           "name": "2026년 2차 공간정보 창업지원센터 입주기업 모집공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rWwiBSVkidadDxb0gRktDGlypqTrBnyPOZyc8kEcm9vRBw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1gjIVe8qW-QpSo-r91wIetr8ovk7EV0AMAGzyiND6LVwQNw"
         },
         {
           "name": "신청서 및 사업계획서_기업명.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1bGLZnGbWnFVA0N9yREvgs02sqMrKLejhuSRb03WAyjWSOw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1axi0q3dYGg9yb9KchbvmJHbnQdeUHSjOjvIm1kZW9VS-QQ"
         }
       ]
     },
@@ -5147,7 +5100,7 @@
       "application_period": {
         "start": "2026-11-20",
         "end": "2026-12-13",
-        "d_day": "D-15"
+        "d_day": "D-14"
       },
       "target": [
         "일반기업"
@@ -5177,19 +5130,19 @@
       "attachments": [
         {
           "name": "(공고문)2027년 서울소셜벤처허브 1차 입주기업 모집 공고.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1iC1r028FIqs0_Ip2ItxsPZNDm_QWCduCDnmrCsuROfhhYQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1grusYT_SpSgWSQiNW0Y1iU8KthFcftz-j_y0prkgjScH_g"
         },
         {
           "name": "(포스터)2027년 서울소셜벤처허브 1차 입주기업 모집.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1h88udY1iFbbT2qbnNl5R4QQ62srLFBDVzGBzDtNC_SxbIQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1dOhoyFszxrw9OlN3fvFkDYeWDUP-LRAl4IEx6R7tqhBxKQ"
         },
         {
           "name": "(포스터)2027년 서울소셜벤처허브 1차 입주기업 모집.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1IEE8PSL3rcDg30yawgsjtTzSnNx1Bcm_oB-MgTvVeW24zg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1R-vXLLAsX18HiAezJoJSW5VjjI7EMdWDW4l1dx-ly8ykZw"
         },
         {
           "name": "(신청서)1_입주신청서_기업명.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1wFUrkNQiWw_otHgUpgTSY1_xptsi9OCgj4Bgo74MLLL7fg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1KhMBVjOga1LGSj48_FQ92Rk5od6rjf72md929hsdSOIuMw"
         }
       ]
     },
@@ -5203,7 +5156,7 @@
       "application_period": {
         "start": "2026-11-13",
         "end": "2026-12-13",
-        "d_day": "D-15"
+        "d_day": "D-14"
       },
       "target": [
         "대학생",
@@ -5234,15 +5187,15 @@
       "attachments": [
         {
           "name": "[공고] 2027년 송파ICT청년창업지원센터 입주모집 계획(안).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1spfSuc23v1lLWAU29OsMq9gNEKBLnsE3QpSAUWnFMH-srw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1MFWaeJGAhntGh6FLVh_pTZc8kApoeRhS5j4Qt9fLnFfPMA"
         },
         {
           "name": "[서식1] 입주신청서_기업명.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1N2PGJsjkGz3K3ZBJ6mj531rTsDYbHU9sDslHMqe079FA6Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1bPFYEzVHypNTKJw1VrDA9XPALxtuJu60r0OpFAtmsyrbSw"
         },
         {
           "name": "[서식2] 개인정보동의서_기업명.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1bPFP0kX4DlQ6J6HSaPG8iqw6YUnbSp76Vlj6uc1jQ8i8AQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1tg0bsHiuAaxtE-_26VLVKsElgQz1RhEJysfm7K25gogzEg"
         }
       ]
     },
@@ -5256,7 +5209,7 @@
       "application_period": {
         "start": "2026-11-09",
         "end": "2026-12-14",
-        "d_day": "D-16"
+        "d_day": "D-15"
       },
       "target": [
         "청소년",
@@ -5293,11 +5246,11 @@
       "attachments": [
         {
           "name": "[첨부]'26년 8회차 개인 및 5인미만 소기업대상 초청교육 수요조사 홈페이지 공지이미지.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1p2X2knsSOMlPOb1OIIDcJSFdfmiOjmv8kailQ6WCGVetjg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1FgpDshiqdhYnwTk8neWVedn8VfreUWTVoWiKDg40ShgYYQ"
         },
         {
           "name": "[붙임]`26년 8회차 개인 및 5인미만 소기업대상 초청 교육 안내문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v12jRdyELXIvS58U4zxh5p2bYw1nBU2Vuej6vAXl-5ycfbuw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1GS2JRbjnbKqMUMestkaKNtaoMRj4W-YKtPJmA6mEDW8XXQ"
         }
       ]
     },
@@ -5311,7 +5264,7 @@
       "application_period": {
         "start": "2026-12-01",
         "end": "2026-12-15",
-        "d_day": "D-17"
+        "d_day": "D-16"
       },
       "target": [
         "대학생",
@@ -5346,15 +5299,15 @@
       "attachments": [
         {
           "name": "1. 2026년 특허출원·등록 비용 바우처 지원사업 참가신청서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ussVz9NmXC6QADabQwox2BPXg8tx5YXY7IeYP59D3xCglg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v10nutkKKP_3rTeoy0UKJmN5wXP2-d8pDg3t1Yu75CBKHsTg"
         },
         {
           "name": "2. 2026년 특허출원·등록 비용 바우처 지원사업 신청서_개인정보동의서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1QgWUJaxlk01ZWt_MKyVI1GAtJxErZbwlyhCJyT5Nh0Ls5Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1H0nCnPwd5SRLCbZ_dyz7cu6r0tUKrwiM1orxCRfS2et6uQ"
         },
         {
           "name": "2026년 18차 특허출원등록비용 지원사업 시행계획 공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1S0H4YQ83nVnDfD_a6JB2A6ZrPqB7Ka3rzmSj8FPixUD9uA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1W7zPurRcJQOsxvv3TEXzJHVYVh6DtDh8Zjdh86sbA-8Mcw"
         }
       ]
     },
@@ -5368,7 +5321,7 @@
       "application_period": {
         "start": "2026-11-01",
         "end": "2026-12-15",
-        "d_day": "D-17"
+        "d_day": "D-16"
       },
       "target": [
         "청소년",
@@ -5405,23 +5358,23 @@
       "attachments": [
         {
           "name": "[공고] 2026년도 스타트업 및 중소기업 성장전략 세미나 참가기업 모집.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1bUjAgPk9L6c0fmePhElaTr4KkyZRV4pbsz5bRlZy31ti8A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1L4DSLeMvgNU0jdaMr8b8mgYdWWvLE4TQEkrD1lX7-MHm4A"
         },
         {
           "name": "[참가 신청서] 2026년도 스타트업 및 중소기업 성장전략 세미나 참가기업 모집.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Lo--Y55VtW6HVW5BpEW1ZiOyolGGTE2jnfkrxN8fZLXIGg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1HRnjHYUXv5wYgqgANqWgiCHZ5jYXW1LSuNWa1GiRlmvXsg"
         },
         {
           "name": "[개인정보동의서]2026년도 스타트업 및 중소기업 성장전략 세미나 참가기업 모집.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1iur2oQlB4EJ3mpR-L0WFzD8Biwt0UF5DfOQZScEaXuU_SA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ys50t4zQU3MakTaUBUPUyD9rxGFRvWQ1anikQep4ua9JpA"
         },
         {
           "name": "[포스터] 2026년도 스타트업 및 중소기업 성장전략 세미나 참가기업 모집.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1i0_5s3MqqEiOehe7YGf_EqnGpuk2dW82TtBEGO14UnQr7A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1tUvHbI2wEMKw8JayLHSBjKpwvgs3gJd3yK4s1bXKv6ZIqQ"
         },
         {
           "name": "[문구] 2026년도 스타트업 및 중소기업 성장전략 세미나 참가기업 모집.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ggZCRjKgxAVr0b6PFCd0Bhmkv5S1ffBGaLTnQsNYHe4cNg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ukrCCWH_Tln6lfyqIX1HVDfC55H8exndQ2C6SCJd12tmgw"
         }
       ]
     },
@@ -5435,7 +5388,7 @@
       "application_period": {
         "start": "2026-09-17",
         "end": "2026-12-15",
-        "d_day": "D-17"
+        "d_day": "D-16"
       },
       "target": [
         "대학생",
@@ -5474,7 +5427,7 @@
       "application_period": {
         "start": "2026-03-03",
         "end": "2026-12-15",
-        "d_day": "D-17"
+        "d_day": "D-16"
       },
       "target": [
         "일반기업"
@@ -5499,15 +5452,15 @@
       "attachments": [
         {
           "name": "2026년_벤처나라_'벤처창업기업제품'_기관추천_공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1HB4fDiI0zfKxhBTeun09l44sI20miiGfDUCw8fSaP0rPCA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Ty5nOqM6JHsH5pnDGkQPM4s9H595H9DRvzr0yK4rSplaCQ"
         },
         {
           "name": "2026년_벤처나라_'벤처창업기업제품'_기관추천_신청서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v13T5YBf1gP1T3Qq4s4TZayTpYZIOWMZWdhewaxzcnlE8p9w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1n2jAkKZgqEJsioAyG2X5yq_4jVE4oeFexmduYlc2srbE2g"
         },
         {
           "name": "2026년_벤처나라_벤처나라제품_지정신청_변경_공고.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v13rlb7k-rrvkPhcbXPMAOXD4o9wwFW61srq3HZyl5-0PjBQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v13R1NB5RCjlgk-UPnfgE4KCfO_S1McCk7srpDqyLSvxayYA"
         }
       ]
     },
@@ -5521,7 +5474,7 @@
       "application_period": {
         "start": "2026-11-17",
         "end": "2026-12-16",
-        "d_day": "D-18"
+        "d_day": "D-17"
       },
       "target": [
         "청소년",
@@ -5558,11 +5511,11 @@
       "attachments": [
         {
           "name": "소버린 AX 얼라이언스 참여 스타트업 모집.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1LCjID_i5XXZDTkt5LTAovUqchWkmMa8hYgs1Jzn4GKu1Lw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1pFqZ283hWBL7C4uqRtlHt2OiglVA9MfhVutqdAZM3G1ucQ"
         },
         {
           "name": "소버린 AX 얼라이언스 참여 스타트업 모집.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1GSRiuJJmS15Hl6XonHzjN8jLyCd4ZTjD3lduLwwQ30JHOA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1kN89S7E4wE_fJ-Ma7gARYm1fccS4CcWhkCzqnUgE_MwsKQ"
         }
       ]
     },
@@ -5576,7 +5529,7 @@
       "application_period": {
         "start": "2026-11-16",
         "end": "2026-12-18",
-        "d_day": "D-20"
+        "d_day": "D-19"
       },
       "target": [
         "일반기업"
@@ -5601,7 +5554,7 @@
       "attachments": [
         {
           "name": "(붙임2) KDB NextONE 대구 1기 스타트업 모집공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1MJLJ6H5RobdJDRRGuVgF6iD73q-k_wapK0it481z5L00Cg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1e1il6cSVsc_m1cy-5Qec_2fZQ9y1_jtSvGE2Nr6doCQ1GA"
         }
       ]
     },
@@ -5615,7 +5568,7 @@
       "application_period": {
         "start": "2026-11-16",
         "end": "2026-12-18",
-        "d_day": "D-20"
+        "d_day": "D-19"
       },
       "target": [
         "일반기업"
@@ -5640,7 +5593,7 @@
       "attachments": [
         {
           "name": "(붙임2) KDB NextONE 14기 스타트업 모집공고문PDF.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Z01mHAF1VKGi6UHI7yE2E_ltWsbccOKykucad6tfJSsLKw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1TMeA-IUachHDonZ8ywZC_HvFhHnsYKAqIh3wEgkTgMEOww"
         }
       ]
     },
@@ -5654,7 +5607,7 @@
       "application_period": {
         "start": "2026-11-16",
         "end": "2026-12-18",
-        "d_day": "D-20"
+        "d_day": "D-19"
       },
       "target": [
         "청소년",
@@ -5688,15 +5641,15 @@
       "attachments": [
         {
           "name": "KDB NextONE 부산 6기 스타트업 모집공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v12jyW3TQVuFKV-mS6wWMCBqm1IYLszUbhi3htMJZWVVpQoQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v110iydXv4JJkRA3aLEvNoEqTLF1fEku0hFaPIn11VlmHZZQ"
         },
         {
           "name": "KDB NextONE 부산 6기 홍보모집포스터.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1vFR_lUe9MSLyV5cZONC1AmtrVSZLz3pPCdxUzOri01yQTw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v16ArNuWSFtCSxFrqq0ZO3307tRmd8FugCLyIq9MM6muf2gQ"
         },
         {
           "name": "KDB NextONE 부산 6기 홍보모집포스터.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1xyAztmhvC4ER5Ke6ZvuRpawYxvFInipBFRW25D0-Ik4OVw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1asRrBI2JFlB6YZFZztwPweQps3-gc63qIOoMg-QUpgLajQ"
         }
       ]
     },
@@ -5710,7 +5663,7 @@
       "application_period": {
         "start": "2026-09-15",
         "end": "2026-12-21",
-        "d_day": "D-23"
+        "d_day": "D-22"
       },
       "target": [
         "청소년",
@@ -5747,11 +5700,11 @@
       "attachments": [
         {
           "name": "ICT 규제샌드박스 AI 기반 규제확인 서비스 이용 안내.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v15mjY4SBGpKrVvjdhLWeZLygScgVT0uExS_iLZTFch2wdQQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1nkdK3WIj7lgxdhdzAg5IebzsMPylaHv6bw69uGm38LnpiQ"
         },
         {
           "name": "ICT 규제샌드박스 AI 기반 규제확인 서비스 이용 안내.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ih_qDEv5mKBNZtO9mKCtXB82YNGsgUVMg-knJEf_1YmuCA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1wOObJZGkaFeUycJYILZclE3eK6aIhwhEnglSImhBjG0rVw"
         }
       ]
     },
@@ -5765,7 +5718,7 @@
       "application_period": {
         "start": "2026-11-25",
         "end": "2026-12-28",
-        "d_day": "D-30"
+        "d_day": "D-29"
       },
       "target": [
         "연구기관",
@@ -5797,19 +5750,19 @@
       "attachments": [
         {
           "name": "1. (공고문) 2027년 글로벌 액셀러레이팅 지원사업 주관기관 모집 공고.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1yy7qE2DkKuqzcMZGdYhp_T5FgfiJPvvRieG85UOAWfr_6A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1T_0KK-zXU9mLQzFWHijUa8-fMvLyTyLDw0gdgQtRPf8AFA"
         },
         {
           "name": "1. (공고문) 2027년 글로벌 액셀러레이팅 지원사업 주관기관 모집 공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1cOUzyMpegoEVQX05t9wHyQDglLu7FrhhnZVXNggv4I2tNA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1qq43dNzdjcITSovlLWtBg3YDTozUwPS1Kb94tmmm5eEkdw"
         },
         {
           "name": "2. (사업계획서) 2027년 글로벌 액셀러레이팅 지원사업 주관기관 사업계획서 양식.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1LmcXulJwqEu51WFvapYphzU_ERl-9s2FIe22UGd9jvnMtg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1a1QJfCeVj7En3d3fT8g9ANPb3FvhHRKilXSZfrFlKLVu6A"
         },
         {
           "name": "3. (증빙양식) 2027년 글로벌 액셀러레이팅 지원사업 주관기관 증빙 양식.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v11cepAWUdEUpoYOjm0mVrL3e4pKDfauJELJ5rAB_qleWGdg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1CE3JRCUXi-x_aomq90qid0FGDbPzFoIlvVlcXV6RspgWvw"
         }
       ]
     },
@@ -5823,7 +5776,7 @@
       "application_period": {
         "start": "2026-07-07",
         "end": "2026-12-30",
-        "d_day": "D-32"
+        "d_day": "D-31"
       },
       "target": [
         "대학생",
@@ -5855,15 +5808,15 @@
       "attachments": [
         {
           "name": "[공고] 2026년 영산대 그린창업보육센터 창업자 및 예비창업자 모집 안내.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v10EVIDQSNISLJnQ56wCbv98N98-hjOwscomoTRyk-9CYEYA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1izaFOhOP738xXmwLX3IUjKcYnrZHodFvc14NzAOzs-bKRA"
         },
         {
           "name": "붙임1.영산대학교 그린창업보육센터 입주공간 내부사진.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1JC2750EICrimXHgCkbauNGFfelF3epT4eo5_z_rjD1IjuA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1xKaufPdaGzuicv4TuL8mzvwfCoVJQfRw4HdKFMcSjeQAEg"
         },
         {
           "name": "붙임2.그린창업보육센터 평면도(4~6층).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1MMC-GPjYS1lnOGs-wSlCzfBlum6fHq8xEd7Ly8NKdezPIQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1iOSkIopf9LwnHR95wfJCSJyfcn3ib2QFsA1fBJIFvkwV4w"
         }
       ]
     },
@@ -5877,7 +5830,7 @@
       "application_period": {
         "start": "2026-11-23",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학생",
@@ -5909,19 +5862,19 @@
       "attachments": [
         {
           "name": "안양대학교 창업보육센터 입주신청서(2026).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1jP1GKtDiUlYPlD09p1VHSGyt-eyHSei4-dNiKWA-If3ldA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1f6Oh1lQ1o76VFGiKvk6-ITjkEd_bQwytYTS7qJBjYPTeGQ"
         },
         {
           "name": "안양대학교 창업보육센터 개인정보 이용동의서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1O8o2YzDZigKcb7yIEbMcodCPALccWK_7Tc_5YlExL2kREQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v10x7MDmNSxwonKoQlr8gqoHnSOlXCrkAW_pbxVZUPMTQj1w"
         },
         {
           "name": "안양대학교 창업보육센터 입주공간 사진(1506호).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1isMxZQ4bYVESbxKhrd6B6nrzPLQ23R2CU7WM2J4hJmq9NQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1LZX_VueM6kNddKD7ybRrIRR-ikyJgznROhePEkgtQSRCag"
         },
         {
           "name": "안양대학교 창업보육센터 입주공간 사진(1507호).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1s41cF7TXtkJ8OC0uoQmAGS_2JY2-SJk_RwDz8Mj6SCtpYw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1fsEu5_Q7hZWCOwMwmrfeep229i1MAzY85-Y1R3rpX4YY9g"
         }
       ]
     },
@@ -5935,7 +5888,7 @@
       "application_period": {
         "start": "2026-11-20",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -5972,11 +5925,11 @@
       "attachments": [
         {
           "name": "포스터_취약분야 상시 컨설팅_2026년.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v18sNIeoUDUL2xzbnbXdkYhdMJiZc2Yf78ZK4HqO5CsAhPjQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Rg-8rMjh0MlCsBz_UPjXeGiXaVktxJ10nzPEHYhNfHBIaw"
         },
         {
           "name": "포스터_취약분야 상시 컨설팅_2026년.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1DRcUCTFiaGCNJRb0Js5dt_EH8dRXPnAIkOtfqsMUajRJmQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v15DckEmc0MYgd4_LuQRxnAc0TMEtEcuZvyitjoERh_KW2qQ"
         }
       ]
     },
@@ -5990,7 +5943,7 @@
       "application_period": {
         "start": "2026-11-04",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "일반인",
@@ -6025,35 +5978,35 @@
       "attachments": [
         {
           "name": "2026년 청주미래누리터 입주기업 모집공고_261103.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1njsL6luVs2tZ7AudIxr0UZXvZ8Do0bp8RGROLOuT4WDisA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1LFQZkyLCDtYdSZbOAz2igMr0Gjz-b-29V82aeZ-zujLQIA"
         },
         {
           "name": "(양식)_청주지식산업센터_입주신청서 등.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1wjQpz89YM4SdiXHmNQbrcsxPk9Y9W2NlGFfr5D8vm9NVIw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1YT6-z29jmWBqxWnkn0MKY7Q_Pw5tqHu62exKUb7vS5LRUA"
         },
         {
           "name": "101호.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1PHsyTo_DaBRIDfCMN8E4DMjARwTmP5G1Kgx8xRXzXrGAZg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1MuhtTjTqflX6T2kxhJFI-CFWBOEZ4Tsk0TpohPj7FM1pKw"
         },
         {
           "name": "101.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rt_FIlRoODvMmeT_DZS6buTS2JOdL52Lcdeg_KKptRcX9g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v18b6LsEAvdjv0sl0EAaI65fU0D46UeCkB4gX1bX5Mh8Z8fw"
         },
         {
           "name": "102호.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1AcImytuap_L3zgxiHNIZqszoyByEfb31SjwZBPy1eRodFg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ruZf5RYSyNpbS-84tVc_t-dR6X887gYEhuODEtwb3ZiGkA"
         },
         {
           "name": "102.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1fr3GeGbQEO1HiZULOyLF8qTWG87tcJgrxGb5L4qFLKQkmw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1jaJrlUzsRGZF2ZEltkbqAgCQbR5P0pwaIIrHK8js62bIUg"
         },
         {
           "name": "103호.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1UI9b0bxYG5Avntb-xxFaDV6TyyYpCfGO6-7_I2XRQkj8LA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1MBJ9OBv-OMY_hJNvP6XjBPajLfbPfzhjhPCmgrid1MhHiw"
         },
         {
           "name": "103.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1YE3RPH-FRacrmw1eT6kPtApfrw-GC30xfpuuh7sShSl29Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v10aNf7mZVScX27a1RAI0AuF8KzFX6JOUFs0gCHmv5ACV9Ug"
         }
       ]
     },
@@ -6067,7 +6020,7 @@
       "application_period": {
         "start": "2026-11-01",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -6104,11 +6057,11 @@
       "attachments": [
         {
           "name": "딥테크혁신성장플랫폼_공공기술_11월~12월.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1UJzQYGI0JLhTK1dntYErYmZA_P4qn3DgnTdWa_gUQV3rag"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1W9kuIiAup9CMeU9s5gbW1WkVmY8-PzDnNeabQQP7PmQowA"
         },
         {
           "name": "[붙임1] 기술수요조사서_양식.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1mdBQq4-4oN-QYTnOZzowAZUNza2XwJIQN5vMpVC9nsJZow"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1zfb6nAog8fqPXsyz8sa5SiMXkPqYHKJpAiV_TcZ3JTkLfA"
         }
       ]
     },
@@ -6122,7 +6075,7 @@
       "application_period": {
         "start": "2026-10-26",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학생",
@@ -6166,7 +6119,7 @@
       "application_period": {
         "start": "2026-09-14",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학생",
@@ -6199,7 +6152,7 @@
       "attachments": [
         {
           "name": "포스터_BAN 포럼 지원_260914(QR 수정).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1UVn7Pv3MEI7VL1dGuyUWSt17bnXbVHEz3h1ZAajkmoUK5g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1pZub1qYaPB6xZnO_bfpd-pbqj5yzjNHpq7O6ZpUnLf7umQ"
         }
       ]
     },
@@ -6213,7 +6166,7 @@
       "application_period": {
         "start": "2026-09-01",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학생",
@@ -6249,23 +6202,23 @@
       "attachments": [
         {
           "name": "판교 제2TV G1-1BL 공유형 공간 신규 입주기업 모집 공고.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v12ur1ZZa8boGt5Qqu6_pDDd63h7z52kLOYnz_9iDqNQTepA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1oarbKD1PCR0SdMJJEcQyt4Tw5lddsDLL8SVYquQzlOLxnA"
         },
         {
           "name": "WEROUND 입주공간 소개자료(260831).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1KL6WL0nEWZX2nlQQcqUbtbFJb9_fpwa46XasBiRs5DclzQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1iAQ6UfYwiyLhTI_DSCVMy7Jg0hEgnIPjfdRL6RRGopR3Fw"
         },
         {
           "name": "유치업종코드.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1bBHpAYTtOSNcoZRSSKiYXP3J8uIlCfuoKoSftPmpVhH_eA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1tabFxq9phW0JDglGIZ8zlAstbhkZXrMKcKJIEPz9Pt1-6g"
         },
         {
           "name": "2026 WEROUND 공유형 공간 신규 입주기업 상시 모집.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1VpdG9gEnDmHtku4K4FhAMMnN07Cghd_r0Q7XetGkNPKgrg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1PyTFTUIvSQTngnCzDgOxoASCQg2IL14L5eDFi0l9ANxS8w"
         },
         {
           "name": "2026 WEROUND 공유형 공간 신규 입주기업 상시 모집.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v17ug-WUwcfYuV6lSP0Kg9CG9PLIbq6xMvVkjVzCt9UMwFGA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1TYxkO1t-eUh-aA1cCPgkkO9gSqX4HHRgu2MsH0GgIAhfFw"
         }
       ]
     },
@@ -6279,7 +6232,7 @@
       "application_period": {
         "start": "2026-08-26",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -6316,11 +6269,11 @@
       "attachments": [
         {
           "name": "e-news25 언론홍보지원.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1oSbLmsaXhcM5UhCGga6a2t0_HBWdvVNCureTQtAxxgWCDA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1RZWSxgvf-_JO0AJvEiMrQiKVFF1IEe14ZaTQ4D3vCvPF_Q"
         },
         {
           "name": "e-news25 언론홍보지원.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1JlGZUO_dHaTS-qTymrHUoNoCcIMEZKgI0bxWylaqgpdJHw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1cvJuf5Zsf7Yq_QGBiUEZlw9NHJaxmaUpOGM8HcbGDYnWkQ"
         }
       ]
     },
@@ -6334,7 +6287,7 @@
       "application_period": {
         "start": "2026-08-10",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -6371,11 +6324,11 @@
       "attachments": [
         {
           "name": "한동알럼나이파운더스(a2).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1tneTtI_tjCE3q_wutPDIkolNThy10oQ2X46PmOn1ERNddg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ZVq3lFDHLyTlNm36InwinjbqWZDD878q0i_hAf8270q2wQ"
         },
         {
           "name": "한동알럼나이파운더스(a2)_링크추가.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Lew8HzjDJpnRYkjMBNp94W4oKjCfnohXi2ViMtW7_FcFDQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1QCGok8_bx5gxaqCQpepSb6lufrOGzaIfpYPYe9JIOrAaPQ"
         }
       ]
     },
@@ -6389,7 +6342,7 @@
       "application_period": {
         "start": "2026-08-07",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학생",
@@ -6424,23 +6377,23 @@
       "attachments": [
         {
           "name": "1. [공고문] 명지전문대학 창업보육센터 입주기업 모집(2026)_최종.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1OeIbsMfwncb6QDQf_9FU9mxBghwt1vFIhlalUuLPOVDChg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1BM-95vPKCFg69k-QRT9UdiNhsxC8CnOshz5Hzv9h1fOUnw"
         },
         {
           "name": "2. [명지전문대학] 창업보육센터_입주_신청서 및 사업계획서 양식 1부.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1KPdU5AnVlB2zUVjTzx6evOxJhEd5ZCL6ietwa9lEkoWUYQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1prx6l8lPonOIMymtnc1knz5nc-XfEPpg7o0sypFH0WZNNw"
         },
         {
           "name": "(포스터) 명지전문대학 창업보육센터 입주기업 상시모집.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v16ojND0631wnCPOE2bKyBciV4xT3nG_Lq9GnNsZl6S0tz1g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v14RqsOOYtukGeM3YTjQ4Jd7UmSe3IBM01tv3NlyP9_6R4fg"
         },
         {
           "name": "(포스터)명지전문대학 창업보육센터 입주기업 상시모집_텍스트.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1qq-VT00pswFjFxxEyBm6vU4HCusOIqCuJgF_ShF4cMCPBQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1imG7gEwwGudRjvkdD8Y-Y0WS9xu3FQjhonA4Bd9ug8-i0A"
         },
         {
           "name": "창업센터 공간사진.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1l5t_Me1WYjTcFl6tn8C-4HJ6uH1FphNOHvYBBvSVpcry-g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v14F78-_vmB7hPp9XguD3UjAi0Q2lBAruwVnJLXxYhjtNw1A"
         }
       ]
     },
@@ -6454,7 +6407,7 @@
       "application_period": {
         "start": "2026-10-15",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학생",
@@ -6486,19 +6439,19 @@
       "attachments": [
         {
           "name": "안양대학교 창업보육센터 입주신청서(2026).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1XA-WM6VtEq_eBJxUvLSTHbL86h9xMluqC3yHvLuWue-gwQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1zqemNJjEyrWocD50_2-A6Jrex6hUZkx4jsSWe4oGCk308A"
         },
         {
           "name": "안양대학교 창업보육센터 개인정보 이용동의서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1r0VB5nXmWphtWIzcGHkkIPOrmn0HhvOHi-jNhD7AUKfVeQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-Sxqq-JWkk_zUHxwXkgzVJUYjmIR6d4sY22nfq3nmJM6_w"
         },
         {
           "name": "안양대학교 창업보육센터 입주공간 사진(1506호).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1qkpkpL1cquYTkiUj9ySwCpslkJNTk9ONCeYCPsw5caxspQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_d0yoWNifI1607b0cMRj0go9tA7lZvYxYx8P9SbjyKafTg"
         },
         {
           "name": "안양대학교 창업보육센터 입주공간 사진(1507호).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1hiuORDNtvi4f4G3m0rHD0IpGUjEDFKYoopBvWlvPP2H9wA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1eItwKYWcJCAEjF_vKiUi4JHJEUIQvUXOkO3s-jqfXJ17AA"
         }
       ]
     },
@@ -6512,7 +6465,7 @@
       "application_period": {
         "start": "2026-07-01",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "연구기관",
@@ -6544,11 +6497,11 @@
       "attachments": [
         {
           "name": "[붙임] (포스터) 상시매칭 오픈이노베이션 플랫폼_최종.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1V9JcRgDQWg9NnbRfBdFy60jrzpc_wYYFHOQRXig0sw8rCw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_FCFmaN9DE5LlQY1sFjksTfItX0VGDq2sIRCgU1oAgC2dQ"
         },
         {
           "name": "[붙임] (포스터) 상시매칭 오픈이노베이션 플랫폼_최종.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1GWcUw8e66Z7RkwcEeF-7rSi2sfoCFZfFsfLm0-Jw7BankQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1z3TikKH_2VpZ1gFKItxJAuXIakcbdkrxMTUV6YmludCTEQ"
         }
       ]
     },
@@ -6562,7 +6515,7 @@
       "application_period": {
         "start": "2026-07-07",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학생",
@@ -6596,15 +6549,15 @@
       "attachments": [
         {
           "name": "1. 2026 서울기후테크산업지원센터 경영 및 기술컨설팅(멘토링) 안내문.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1iFJ8-Yv68Etp14UHbQL5V3fddOLe9TzAj5zI6_lXZ9Uwzw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1nmzGQjZmZBYGsXq8EQymL7Sie4Xo7x56-ZJbRdciC7Q5_w"
         },
         {
           "name": "2. 멘토링_신청서_(기업명)_(멘토성명)_(차수)_(신청일자26.mm.dd).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1jVQHXd_WcavCBRlOVRfqlqtGAHTwASGjJ4vshjHn1qkvAg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1MXbajFBnL_AbQOesDxVXVQgfSxHG7RxQiCoT4BCZBHPPGw"
         },
         {
           "name": "3. 시스템_정보활용_동의서(멘티).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1zgMsjRhZ8X51zlI9g3RBASC04tlFSRIBsC2U1-EXeheNWw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1snHsou-1rK3HC5EaUlyRx283cEJGGOn_-VA9uiscWi5v0g"
         }
       ]
     },
@@ -6618,7 +6571,7 @@
       "application_period": {
         "start": "2026-06-27",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "일반기업",
@@ -6648,11 +6601,11 @@
       "attachments": [
         {
           "name": "[공고문] (주)미래서비스 1인 창조기업 지원센터 모집공고문_260625.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_1rlmdYzCJSOfl0EU6wItKfbg5B-lNxvkG5hIrgSJx9suQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v123txq2-3oYWJkM-1aVcVoO-pcG5U0Uq76rQWh2bYprgRjw"
         },
         {
           "name": "[붙임] 입주신청서 등 서류.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v18z4yV5aviLdCYxefaZrxzt-Qr-owrJPS0GRz-zFyvFT0zA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1FE50hTG2m3NxH2bygVgMQEBHFDbCelfWOESoPop3urYXFw"
         }
       ]
     },
@@ -6666,7 +6619,7 @@
       "application_period": {
         "start": "2026-10-20",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -6700,15 +6653,15 @@
       "attachments": [
         {
           "name": "2026년도 한국폴리텍Ⅱ대학 창업보육센터 입주기업 모집공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1GaTGAsIUyoXvMP3IloskQtPCNuL99106VG2DO88Xryjxuw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1qHrLdQmCr9BeBBKfKiZtG-afPy19Tps6KtPiT6K1EH6bTg"
         },
         {
           "name": "한국폴리텍Ⅱ대학 창업보육센터 신규입주신청서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1cZCRkDkJSoqVIdjVPunBZgGv-E0aYLf9U3qjba51xbqEVQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1YKlOGAQxysiThNylMLQOSSkPR03IiUgxVA_hn4hLBAj6vQ"
         },
         {
           "name": "한국폴리텍Ⅱ대학 창업보육센터 내ㆍ외부 사진.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1owa2G2fyRV8Y1q42JSZV7sIX4M8oQjW41e4w3QtfyGOxDw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1CHcKpo5nBCuwXaVhz6zbAyW8n1A5gZ5aQfkv3_qfZGohHA"
         }
       ]
     },
@@ -6722,7 +6675,7 @@
       "application_period": {
         "start": "2026-06-11",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "일반기업",
@@ -6753,7 +6706,7 @@
       "attachments": [
         {
           "name": "2026 스타트업플러스 투자밋업 이용 매뉴얼.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1u4Deh4ibvFeQfmrVXgZ3AzWXHpJyFGRNNfLNkVShmR8Sew"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1YCOSHIVn9tPwkIMmsMAX-ixV3FyghSc9KXKHK51vdhnIiA"
         }
       ]
     },
@@ -6767,7 +6720,7 @@
       "application_period": {
         "start": "2026-06-08",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "일반기업",
@@ -6797,7 +6750,7 @@
       "attachments": [
         {
           "name": "[정부지원] 2026년 중소기업 AI 역량 강화 및 실무 자동화 교육생 모집 (인재키움 프리미엄).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1mms-Z5mqCMnVwwxS0UXIRA8UZlYIF3NsOpLS3KxvrbjLbQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1myw4N5maMKPrwt2Blb1AChhWj_TWCRUPb7_HXm48eaKIbg"
         }
       ]
     },
@@ -6811,7 +6764,7 @@
       "application_period": {
         "start": "2026-06-08",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학",
@@ -6844,19 +6797,19 @@
       "attachments": [
         {
           "name": "모집공고문_2026년 경기 스타트업 아카데미 민간협력 프로그램 「링크업」 운영 제안 모집공고.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1KddpoFeosrhgL9I_7hVOf92HpmagDAs-Z_dwWhQntQfgKA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-Zop20osm4oQoGAh7O17SMQ_wA62r3XiU8JozaqL9MPc5Q"
         },
         {
           "name": "모집공고문_2026년 경기 스타트업 아카데미 민간협력 프로그램 「링크업」 운영 제안 모집공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Az20oFO8UlEdo15vR7NxCDKSADmm8Yu4fsCnG97zG5l6jQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1gCTeNPRhMEvNnmxvZJnojtZQDaccqPiI2EoHc9jICw6qOg"
         },
         {
           "name": "링크업 홍보물 최종.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v19AdxDCJttYVOXVn-6dIPQOXoSsIXhKOX2gAdBzGxiADiug"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1tenupNgj1pOWH-CM1RdjXdkNS4wie_IBJeQJpi4r3pGVnQ"
         },
         {
           "name": "링크업 홍보물 최종.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1iMLzJQGUdrXjF_8i9b15a68odWRcxqiGsaN-QMZ_f2G9hw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Up4z9t1L8IsZ6ByYXjQpCJSB2iq1cF_ysWYRtyPATz57Ig"
         }
       ]
     },
@@ -6870,7 +6823,7 @@
       "application_period": {
         "start": "2026-06-05",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "일반인",
@@ -6904,27 +6857,27 @@
       "attachments": [
         {
           "name": "붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_임대공급_수의계약_정정공고문(정착·창업형).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1__tWUoQdUZtQpH2NkLeFRCG-Y0pUL-qaNaJ2TI5SOMKJ8Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Qyrbd5lKywtyiplPb-VRM03I5i9S89H_Ys5IbfjIyGf-sQ"
         },
         {
           "name": "붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_임대공급_수의계약_정정공고문(정착·창업형).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1BLmU5zogC2UgBEWH9ccLwnILw0G6UmJuJmeEKZy2a1ELNQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1YYm4ZG3AWwsO9CepO9tu5snzG8dfDuG9Pz7ytnepk3aHVg"
         },
         {
           "name": "붙임2_개인정보제공동의서_양식(정착·창업형).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v15vVRFZEgnGRhTT1WKH8I68F8Ljwu7c6q82U_6k7rciZ0Kg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1FKHMcolBonyyRmBus3e-my7xnNsXhvE69hbz9Jj9EnssvA"
         },
         {
           "name": "붙임2_사업계획서_양식(정착·창업형).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1oSU0zcahDb3YAc5cWnKeaNh4udM7oo0IZEONOt1t5IPFRQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1LxzmOuQMoXigWeVa4EVpbbqB1JYqzjRtXtJQRy2axG0OjQ"
         },
         {
           "name": "붙임2_입점신청서_양식(정착·창업형).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1R8gU5gJubx8OyCvUeScvE4oYbnhx1fNomq6Q15x75wuzDw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1G4ri_EB7dcXZWmMiUjCNlFES701pFMkeg7w8M1od0Sw9qg"
         },
         {
           "name": "동탄2_인큐베이팅센터_상가_리플렛.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1xOri-4GyTbbVDjZZYD9iJ4y0PDMxUYEgnhVvfl-4o2ZGug"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1KdjSTPac5h-JbJlyHq9YPceJx6DN5aRsaveOITGLCTqR8A"
         }
       ]
     },
@@ -6938,7 +6891,7 @@
       "application_period": {
         "start": "2026-06-05",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학생",
@@ -6973,27 +6926,27 @@
       "attachments": [
         {
           "name": "붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_수의계약_정정공고문(일반형).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v11jBmKtl76KvgLKOYm5F-GFwj9p6i4ZFNBDB8j01qye-Kzw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v19R2UlC-OeF2DZoxQXEoMof0WKKc0vxg8SpH8L_vJUrQspg"
         },
         {
           "name": "붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_수의계약_정정공고문(일반형).hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1HGx2nzCtWwUeaWp1E9pfL1sEupD8iNKlZGwIsaa67x0HNw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1dXM_gXNvtKcxJUOCvsVVhgrvvEDZ01D52H7cHV2h_LGMNA"
         },
         {
           "name": "붙임2_입점신청서_양식(일반형).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1LV1D4S0eW90EpOa207wn7LQmBUeE0qO5lupJTQyaJma_NQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1DwSsO8ExGWXsQDa2OuJZ45pJXmHt_8YcDNV0hwA-TJru_Q"
         },
         {
           "name": "붙임2_개인정보제공동의서_양식(일반형).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1dDU2lgB2u_9yTM7qgada8QinzqOmtibsbfKanGUx6B4sYg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1oesuHU0pi2DnBqLpFvexfqxpuCHuvswl5wFTfQP_XK3UhQ"
         },
         {
           "name": "동탄2_인큐베이팅센터_상가_리플렛.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1GwOzCu11I50WX73cDf3_fToOPCNhcCDflO4qmbW-MfuX1w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1XtDAYsQHTc30rbzN_45ltoy3W2Xf5c3vXo1nVRQ-R_Zk0Q"
         },
         {
           "name": "동탄2_스마트주차장_팜플렛.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1gEwIil_alg2W8lTwwbFvFl_36thUQGH5UOgyTui9uTijUg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1pgs3pSHsTFF5pU-B1xe-QQQpXQl0QMqEZDazwLVMzX7Igg"
         }
       ]
     },
@@ -7007,7 +6960,7 @@
       "application_period": {
         "start": "2026-05-22",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -7044,15 +6997,15 @@
       "attachments": [
         {
           "name": "2026년_생애_최초_경영안정화_교육지원_모집공고_및_신청서식_ver3.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Lx2mpEixD2BsDXzdrA3LM6TTlxc1D0zvlHkTlzs03fJbvQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v16VhpOYKJMY9KRIXPLx-sH9D-Hesbpu8HdDxTCUg32QpEqA"
         },
         {
           "name": "[경기도 중장년 최초 창업 지원] 생애 최초 경영안정화 교육지원 인포그래픽.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ZnxlGQuh5FMG_kZNlmx5XbIV10tvZpGbXESeMG1lb3OPGw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1XAGmQizxiuoPGmm4Re7Z8FJ5EtWqojXsksEWCQ8oaaWl3g"
         },
         {
           "name": "[경기도 중장년 최초 창업 지원] 생애 최초 경영안정화 교육지원 대체 텍스트.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1p-OATSR87-TwE8Ga7Qy2GkiEGWkcvF93VlBY_5i2AKwr4w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1V-B2NjNJjZKGZ3nd4xZHfmxxp5VDwnlnxToMZIaDU4kL1Q"
         }
       ]
     },
@@ -7066,7 +7019,7 @@
       "application_period": {
         "start": "2026-04-21",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "일반인",
@@ -7095,27 +7048,27 @@
       "attachments": [
         {
           "name": "붙임1_인큐베이팅센터_업무시설_입점기업_수의계약_공고문(정정).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1KFbGeZZbdOt3gt34IavOL91_ti68y6DnHW4Nv9Nvhyh9SQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1FbTIgPEJ9fXpbFeCx_9WxidDmcLaH0uiFS3TbnruisbfVw"
         },
         {
           "name": "붙임2_인큐베이팅센터_업무시설_상세_임대조건(26.6월).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v16xEyk9gcKq5Z381SpuvwMxFD8BNmoKNYkLSUo7pXWb4Ecg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1NpLoHQySgcedAfjhCoXD1ht--G6xMEpYwM_eaL4Ral2dUw"
         },
         {
           "name": "붙임3_임대신청서_서식_(기업부설연구소,연구개발전담부서용).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1pBWpDiy6a0mLLf7WnanrxkhcYWVtX3srfrG9xSju_cvCWA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1SBC7ruX5R7jgtDGTq33ByLrZUuGyRxxJpIKuNMOMy0E3oA"
         },
         {
           "name": "붙임3_임대신청서_서식_(창업기업용).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1DAr2-45SI_MakIB-Wj6aYS6nQmGXaGQLCmvoIuPd_Wf9vA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1cV7uw6oAYuLRwCjDVMtoKMVsR5dGls1ggQOVTSsWIsPeWA"
         },
         {
           "name": "붙임3_개인정보_수집_및_이용_동의서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1x1VOLXMxKpLxbwBd6T62pT2a-iIOFYf4NmpxO4rp0f84Bw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v17VizD_JlBcsoWM4Bg9bjlFdpO_bXBIdNnjyRTJISLFLYkQ"
         },
         {
           "name": "동탄인큐베이팅센터_업무시설_팜플렛.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1mveWed2-vpdEuijltnnwENQXzaXsUQOaItd6sPDMNL8yUA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_uukKZSSusE2MgAx0BgG3Ynda5IcDBIwDglVuDUHg-uANQ"
         }
       ]
     },
@@ -7129,7 +7082,7 @@
       "application_period": {
         "start": "2026-05-26",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학생",
@@ -7164,19 +7117,19 @@
       "attachments": [
         {
           "name": "한동대학교 제네시스랩 스타트업 입주 모집 공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1oEh2L6NKRsMiu1WmhoY3yCHj3cGu9pJXX0XoDGo8_Cr8LQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1YmkSB6NsVrX6Y2QUOWXH87yWLhFAbUUaX-haiHoDeb5vZQ"
         },
         {
           "name": "한동대학교 제네시스랩 스타트업 입주 모집 공고.docx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1RusqfbAkpeQNm8ZlqxsKbu2yyFjvVOVr6WpCmYoZfR4KXw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Xq5xkjUtPRmiWrzklSsha2TO4Jza_8_BxgIZVizSjiMEQA"
         },
         {
           "name": "한동대학교 제네시스랩 입주신청서 (양식) (2).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1UEo9dwRfyEJZ5mlQy0m-sPn-1ObAz2-nrppkn4dfOfNR7A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rAfDaDZDPqlMAReTq3Aej99ssRCpDO9pPES-m4rXfRjFsw"
         },
         {
           "name": "제네시스랩 층별 주요 시설 안내.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1qDCZLyXdPBnI2n11QqYS-nfyp63Jk_aMG9t4EYVFSIDMDw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1onzxpNq4Eeq2FX-mqphvSU6XxkBxH7cpKrt8Jn72Hi8UJQ"
         }
       ]
     },
@@ -7190,7 +7143,7 @@
       "application_period": {
         "start": "2026-07-19",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "연구기관",
@@ -7221,7 +7174,7 @@
       "attachments": [
         {
           "name": "공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Bx6Dq3p1Ghy6B4lP59S0Q2PELdON_bV25apExQoyfsEFuQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1uy9OhMn2A2Q1Kxn_qLjI4PPyfW2W4PKFTJK3jWB2rKyePQ"
         }
       ]
     },
@@ -7235,7 +7188,7 @@
       "application_period": {
         "start": "2026-04-27",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학생",
@@ -7268,19 +7221,19 @@
       "attachments": [
         {
           "name": "첨부1 입주신청서(기창업자용).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1jqZXLMrKAcP_5yDvfPrDTSkbxFgwuXen_69di3pLGkjxTA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1xI86hAtrqw1KCSkV-xBZOAQPcbliT7ZhrsEZItLY59QP1w"
         },
         {
           "name": "첨부2 입주신청서(예비창업자용).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1TUVU81XMIffQntYhmhfg0SqDNrjFPVq5Qe5_uglQ8kvaow"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Hqc3v_L1CLnhcFbSj-IdgbrPaJexfZfY0zvXMvQW_be38Q"
         },
         {
           "name": "첨부3 창업보육센터 입주기업 모집공고.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ICikTdIyAp_Ulpq1SBvlDl2rCYrszrNwmp_SsRCdh5HrQQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v17a3zIUsk75KmoIRkBR6ewdM-dVwqpo7WG-DJxJ-UAgvooA"
         },
         {
           "name": "[사진] 남서울대학교 창업보육센터 보육실.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1fYrhUFZpjTmJaGoZdzbhSXJWN9AKbcy5srMNU87xEKMJFA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1RBa668u82Oy7cM1txyBb_e9btrINLXpJJHtnnnB7uQhKEQ"
         }
       ]
     },
@@ -7294,7 +7247,7 @@
       "application_period": {
         "start": "2026-04-22",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -7331,11 +7284,11 @@
       "attachments": [
         {
           "name": "2026년 스타트업 원스톱 지원센터 공고문.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1kLA-F9dIOPzQfhMzirWVDzh35VGujrhbQKaAL7hkX69yIQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rNDJ-_og-AXqlFfMM4PHw60c94benkU77gI3sbsaMsVAHQ"
         },
         {
           "name": "2026년 스타트업 원스톱 지원센터 공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1sNaLU9_PByhVClVclFCkWAhsO9-xBxM7jw-Se2E5CEndAA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1hK43D8cTH0s_laJeYC_SRps2chcrs9XqsowXB-KW5vgekQ"
         }
       ]
     },
@@ -7349,7 +7302,7 @@
       "application_period": {
         "start": "2026-04-17",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -7386,11 +7339,11 @@
       "attachments": [
         {
           "name": "붙임. 모집공고문(충주 바이오헬스산업 협의체 회원 모집 공고).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1xOELaQCVL-BFx84DbBxdorxbvtJFHKF-K7XCvDHmMm8RzQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1qKf6e2AswqMB7yhUqyEUl6FOLGyqaZZk-a7vRlgYVfl7sw"
         },
         {
           "name": "붙임. 모집공고문(충주 바이오헬스산업 협의체 회원 모집 공고).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ju4DG0sQyxcS-4xiyoSu09HTwedqUlSIP1z2hmQ01rOs1Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1C8I0ivTB2529ZccQ0PCJ7yyxtKKtzRbl9jO9t4LrHP-XAQ"
         }
       ]
     },
@@ -7404,7 +7357,7 @@
       "application_period": {
         "start": "2026-04-06",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학생",
@@ -7440,7 +7393,7 @@
       "attachments": [
         {
           "name": "보건의료빅데이터 창업 인큐베이팅 랩_리플릿.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Ufib_3bfk9kcAP2h09l4UC8-YXkidAVdDWpCIF5D1Vk2kA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1wNkwdxHA8LOPMxxAUA80SZVuh4JJiCJ2JH3g1QIGN0kJQw"
         }
       ]
     },
@@ -7454,7 +7407,7 @@
       "application_period": {
         "start": "2026-04-03",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -7491,15 +7444,15 @@
       "attachments": [
         {
           "name": "2026 노동아카데미 모집안내.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Nc0rb5N9tNuUVLSkLMawD29KmUFgHs16x_ih-v0xW50jxw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1WE8QLYnO4clmBccWBuhEm450SEi7LRhImmn_HD1OzdUJug"
         },
         {
           "name": "2026 노동아카데미 모집안내.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1gYRHl919astB1WRmjpZQNFDIJATuKZI0B6o6wgCeaEfiEA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1BPWZbTuRkQs1Rcgo0VGrKFTkOLsSoSULdVDwjssTpz3cHQ"
         },
         {
           "name": "2026 노동아카데미 신청서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1hGyS6jHQRPPT3xzl8ozQFcNOtLsrVs4y3gLjXPdxcjj7sg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1aSNM6EGsDqto2fSyXTxUccXxd-nKVZSaQalmzDWCag2yTA"
         }
       ]
     },
@@ -7513,7 +7466,7 @@
       "application_period": {
         "start": "2026-03-18",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -7549,11 +7502,11 @@
       "attachments": [
         {
           "name": "2026년 창창 창업 멘토단 운영사업 모집공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ngvKsycttHCY0cRqx8y0VA1Z3Xn7lWopiMywJdax_qO2wg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1sspPJ8MfFuWWBNEZdQQicCAlpgzW9QIO09eqWCDLv_N9_g"
         },
         {
           "name": "신청서_창창 창업 멘토단 운영사업.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1w_SfX1BuqCxI-9hVP_asSc6jTHFbTkgwsjihadl58SHZ4Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1aEzt4PXwUChf0asj2I-0Q2vGXMoF7_1LYBiUHQRL3i9OJw"
         }
       ]
     },
@@ -7567,7 +7520,7 @@
       "application_period": {
         "start": "2026-03-17",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "일반기업"
@@ -7595,15 +7548,15 @@
       "attachments": [
         {
           "name": "[공고문] 부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1bhDRgleRd00fAlHTgPUUbhO9IHqQ29T3bDLh9cB2xANhLg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1zgCi49srqoKd_kpId80dZrApqOXePjniOyiHBh9AfSf_lw"
         },
         {
           "name": "부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업 포스터.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1CW1Ft6UrgZAaqrTQvdIxwDHikXuYrfPnXMtGh7SXSEJrcQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Hccp5Kj1pV36pNRGofTRBdzc1tZX3VEB94s99kxEs6WamA"
         },
         {
           "name": "부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업 포스터.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1OVkO9HoUXOy55qyi4K3r8tdqT_ANdrlP2OVCy-wA83edhw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1EueO7mnLUFRuj9aLMCPrJpRbf5Zkf75XRhXfI5fKzX6c-Q"
         }
       ]
     },
@@ -7617,7 +7570,7 @@
       "application_period": {
         "start": "2026-03-30",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "일반기업"
@@ -7647,11 +7600,11 @@
       "attachments": [
         {
           "name": "(공고문) 찾아가는 노무서비스 지원.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1GQrIgY4iCGi9EkSunyQ0sTsAtt-MHfJrzco9hR1eJR7QGA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1uI2Tad5LmTECp3jT0DWuZBZp4EQ6Bq6Pfeq9TngbOwgN1w"
         },
         {
           "name": "(서식) 찾아가는 노무서비스 지원.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v11sglLsXPNzQulvRlQ2183sYszlChi6ky2W5QSKaq2yrjWw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v16t1kVHz8x5t4RZ65QdH0RfP47ZTdv4Sl--VFdEJA0POf0Q"
         }
       ]
     },
@@ -7665,7 +7618,7 @@
       "application_period": {
         "start": "2026-03-27",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -7700,15 +7653,15 @@
       "attachments": [
         {
           "name": "[별첨] 2026년 립스(LIPS) 운영사 현황.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_E8rRCAS1Q9M0F4p_fa-bLVAx3iijS5lzLxc9OEcIyswRQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1e4QXFk_fRoX-PecR9W-rou-W2p9aafM_X6YIdoJ75-s6jQ"
         },
         {
           "name": "2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v100oSNPCSjsWA0RDwjuGj4l3ts2JEP_KLpySAekIRgEVx-w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1h7GV-WFqn6xZsg6rm15SOF_G6h_ofec9VdGyBUuCtkuO4g"
         },
         {
           "name": "[서식] LIPS 프로그램 운영사 투자제안서 및 사업계획서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1aNZU0ylNeS6zyogmEvukk0usN83KhMkwIvCqHsj76fCWow"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1W_Ue1O8L12Rs5ugjnXaci9mhrICh5uIpjVRW5ERQByXbYA"
         }
       ]
     },
@@ -7722,7 +7675,7 @@
       "application_period": {
         "start": "2026-03-27",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -7759,11 +7712,11 @@
       "attachments": [
         {
           "name": "2026년 스타트업 법률지원사업 참여기업 모집 공고(수정).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-JV5aBAzVC7Yj-2NDiOkpjgOL-j4PXLoI0ZnIyT9dlSEMQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ZTI718YDRkRvWsScOlujHCophZ9prRfWMx7s_DOEFM3xFQ"
         },
         {
           "name": "2026년 스타트업 법률지원사업 참여기업 모집 공고(수정).hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1b4Kv6eEJMT2BOX5810o_19VlzMYyrJSesGYvb89gY6oNUw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1vEHV_EtohmEMj1CpyqWW9wS81X4IcF-qHURszwyXsnlZ5A"
         }
       ]
     },
@@ -7777,7 +7730,7 @@
       "application_period": {
         "start": "2026-03-24",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "일반기업"
@@ -7806,15 +7759,15 @@
       "attachments": [
         {
           "name": "[웹포스터] 종로여성인력개발센터 청년일자리도약장려금.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_IqB-6teJ4K478pgtrTa597Fj9DNxfafkVFSupxwwTAIow"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1I5Vw56IFJgIwYTN26GVC4JVmfGOliXIrUQLeIKnS_Ii6Aw"
         },
         {
           "name": "[웹포스터] 종로여성인력개발센터 청년일자리도약장려금.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ZEoXKh-ET55JcFZHxvJoj0oIdONWvyQrNM9JkNEfq5Ndtw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1KwG1nGP-Oj1sl87oPHStpIXCji2QOZibGuswDK4u9Gk04A"
         },
         {
           "name": "[첨부] 청년일자리도약장려금 사업 참여 신청 안내문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1PkpYTRLfO7P80VNTvBd9jpiY1SfgCSvegPpIH5uFWHoV_w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v15846xiFYNN-W1w_GK-gDgX-eLtKAX1PIFeTZIeJKQIRd5Q"
         }
       ]
     },
@@ -7828,7 +7781,7 @@
       "application_period": {
         "start": "2026-03-18",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학생",
@@ -7861,23 +7814,23 @@
       "attachments": [
         {
           "name": "1. 판교테크노밸리 임대보증금 지원사업 공고문(2026).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1nUlfAjqfipk6Mt05AnTwuSL_U5puAjrRB7YIR-IP_eEzVg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1H5zp7WCwOc76uoEalobZJmiOdabDdC93joO6bxgXsRkhhQ"
         },
         {
           "name": "2. 판교테크노밸리 임대보증금 지원사업 협약서(2026).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1dQNqPjgVnk5JIAKiq5ip8Rj6ODdIGUqDrs97XoXLZd6Cqg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1XxHC26FYIyghVWHv98Ckh8H6WxZKwjJDdqYMJwDiIqq0bQ"
         },
         {
           "name": "3. 판교테크노밸리 임대보증금 지원사업 신청서 및 동의서(2026).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v18zmgU8eK3EvKIanjF8WNEyirAQ1uRjWV50LDLr9wTw-iVA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1A1vCrQmg4H-P4WeBCY1yAtQDjkcdP_a2hc51B8jzVIHPOg"
         },
         {
           "name": "[크기변환]판교테크노밸리 임대보증금 지원사업 포스터(2026).jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1R5MNDoPetcMeJORSLVHTLAeiXO3zPVHJ8nFxUgS40CJmxw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1EhHAJkphKOsHQBrkcmhVBs4E2p27A-OGrYJyCnEYa1B6QQ"
         },
         {
           "name": "2026년 판교테크노밸리 입주기업 임대보증금 지원사업.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1tjWqjdZp5RUnTHfdmzJdwndo1dKlqxoHPuZy4DmUATU6Vg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1SFIzAnGpqOMikfXBIzJk0hDsJpjacfj0gKUTXXx3ubSIJg"
         }
       ]
     },
@@ -7891,7 +7844,7 @@
       "application_period": {
         "start": "2026-03-20",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "일반기업"
@@ -7921,11 +7874,11 @@
       "attachments": [
         {
           "name": "1. 매칭&피칭데이 참여기업 모집공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1JpNvxEJdWWqj_fovWT_O19GudphocGYAEThil0Q_BHWRVQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-hQtJn-NhNnv2BOD8xLCdlm-Zce5teU_YFULlhUaBro9wQ"
         },
         {
           "name": "붙임. 참가신청서 양식(매칭&피칭데이).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v15Aou3xGRNohdrHdZIyZNojSshq6EoONr1K1xRis6flE8RQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1rgYF4Sy0XDMKI1pfq91sF2MEZVA4gzIgSVMnaxQrMSGU7Q"
         }
       ]
     },
@@ -7939,7 +7892,7 @@
       "application_period": {
         "start": "2026-03-16",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -7970,7 +7923,7 @@
       "attachments": [
         {
           "name": "2026년 서울 스타트업 Tech trade-on 기술컨설팅 지원사업 공고문.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1DFbucFomCuoK1yK2Yp-8ztNHqA16jWPTvrK-cY6j7ixP1Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1b4Ndj4mmWgOgMXn_XaBCReLjuEym5LzMTqCH2fPEIF2j-g"
         }
       ]
     },
@@ -7984,7 +7937,7 @@
       "application_period": {
         "start": "2026-03-16",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -8015,7 +7968,7 @@
       "attachments": [
         {
           "name": "2026년 서울 스타트업 Tech trade-on 기술이전 지원사업 공고문.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1jN4-YT3iumuqe3BbMvu4uScSK1AGnSO_tNA7wYEE9Sk6Qw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v10Ab6USiS8vYVXH6426XJOcZ7I7nYUjVp6fJr_RE57gZ8ZQ"
         }
       ]
     },
@@ -8029,7 +7982,7 @@
       "application_period": {
         "start": "2026-06-26",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "일반기업",
@@ -8060,15 +8013,15 @@
       "attachments": [
         {
           "name": "한남대캠퍼스혁신파크상시모집공고문.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1bCn9HfY-UBlaJ8w1SzzjwHDLC82ph0DgQ0sfX3dWM5667w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1YEKk0jksFysjVBcA_1oWcAblQs-S4w74T0hJHzHSKFDhPA"
         },
         {
           "name": "(제출서류)임대신청서및사업계획서 (1).hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Q2mclUFyMKdx-zwPQUf3HbA_HDJDTImAPqbu18eELmudow"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1JYeSyCfFVZL0joGWVAgxLYTT8FCt38GfaKoC5Y7L97_wfA"
         },
         {
           "name": "공급호실세부내역(총28실).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1siGlG32z6j5N_Lw0YQmKTRIOyT3zLhG8CseoV7gLqWsntg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v18n9r6Kev2-iLs4OS6L0TS9uNuTw9z6JbclwxAYKK6HroUQ"
         }
       ]
     },
@@ -8082,7 +8035,7 @@
       "application_period": {
         "start": "2026-03-06",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학",
@@ -8116,15 +8069,15 @@
       "attachments": [
         {
           "name": "[모집공고] 고성능 컴퓨터(HPC) 이용 지원사업.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1P1fUIBdTRQp9uIx9vRyPGb54n-uiOnDEQQK_d7HMpT8iCw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1XqR5Q3A7Et6n5d95R9j3zNgXXrN3iIeOxDEfmGiYmjVBjw"
         },
         {
           "name": "[포스터] 고성능 컴퓨터 이용 지원사업.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1c0TqDcLDjL1WUCp8F5etW4_VsheB3DC03Jc3PYcg11qq-g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Vi1Yj5sXG9FQjRT29vTe_U0rGSkBvEj48Ye00T3aVZrK-A"
         },
         {
           "name": "[포스터] 고성능 컴퓨터 이용 지원사업.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Kzhj9hMQLLu9TgG6PtTgJ2ec191dhBC_p5iQ1saNLqWIvg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1TQhUsq39kWIrYrXoXm0vVXTj55UpgseiejE4EfL1J9U2CQ"
         }
       ]
     },
@@ -8138,7 +8091,7 @@
       "application_period": {
         "start": "2026-07-15",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -8174,11 +8127,11 @@
       "attachments": [
         {
           "name": "『글로벌교류투자유치지원사업』 자율형 프로그램 참가기업 모집 공고 및 신청서식(안)_26년 정정 (1).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1bwifx3ziB9zfxTr_s9bsMroyvmUQeajxT16gbMTuUnHBsg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v19Yt3tdglJGvBLrWGbMuaZHGMRw6Ya2vUvPYV3w5TorAgbA"
         },
         {
           "name": "『글로벌교류투자유치지원사업』 자율형 프로그램 참가기업 모집 공고 및 신청서식(안)_26년 정정 (1).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1PARdkfBXRIpde4vv6Cp-Prj_YOs3L2A7wZtwiBVrV0O4lQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Q3LzlnIcUFqaAM9N_JWGREJMy5ygbvmH9F9u9cRH_qW_lg"
         }
       ]
     },
@@ -8192,7 +8145,7 @@
       "application_period": {
         "start": "2026-01-01",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학생",
@@ -8227,7 +8180,7 @@
       "attachments": [
         {
           "name": "[공고문] '26년 3D-FAB3D프린팅 전문기술 활용지원 기업 모집 공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v10O1YC1ChLs9mXuwjphMu4id4VR-TKNNbcFuZheqmZCnBcg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v12WuIk_ouAn3orNjZ3v17UgZdqVyYhUGyDD-ckFVtJqpdpg"
         }
       ]
     },
@@ -8241,7 +8194,7 @@
       "application_period": {
         "start": "2026-02-06",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -8277,7 +8230,7 @@
       "attachments": [
         {
           "name": "1.2026년 청년일자리도약장려금 사업 안내(기업 배부용).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1wKqQe65QOjUEyzcDKuA3SFzFHRrJ9qo-iuQ9ICf1jZ_dHQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v12_hJItwCqW_lPCw1VFUuFeU5fdxSG_lOOP2slpAK-sTy6A"
         }
       ]
     },
@@ -8291,7 +8244,7 @@
       "application_period": {
         "start": "2026-01-01",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학생",
@@ -8325,11 +8278,11 @@
       "attachments": [
         {
           "name": "2026년 기업인력애로센터 활용 취업 지원 사업 구인기업 및 구직자 모집 공고_수정.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v16LI4wQZvIlq1B1K80yNO3BQkBKcntqss-OkevCUW8VUmug"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1f0xpkUp8tORtY6-zL2PH9Rehi8ANvnkgccezQAnl8ArXaQ"
         },
         {
           "name": "2026년 기업인력애로센터 활용 취업 지원 사업 구인기업 및 구직자 모집 공고_수정.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1QfH8FxGRHfmZ2wS1Y_TQSFrdfojFBI9PgRemok7GXopHPQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1zbvDw9l81fTFPRmv3Ps70Tf-NtsEyni0dmZ-LsnUEpoxNA"
         }
       ]
     },
@@ -8343,7 +8296,7 @@
       "application_period": {
         "start": "2026-03-19",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -8380,27 +8333,27 @@
       "attachments": [
         {
           "name": "2026년 팁스 창업기업 지원계획 수정 공고.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1S5p0EkeDkrFqnipQcd7Adc5GjzeLNCjJdjctDoKMG5GG7w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1augN5uo1ptSM5A6bGigN7RCqpwU7KTrpSw5Wkx0wB7-6Dg"
         },
         {
           "name": "2026년 팁스 창업기업 지원계획 수정 공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Py-FVuJN5CsSH6T0QfX7ZX7F9NaZku48asiO3IrkOk92Og"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-2e70HxjNo1hr_OB7sJ0Q5vyomDQxSjoJ2X6_22yCNtfpQ"
         },
         {
           "name": "[붙임1] 팁스 운영사 현황.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1JH5ubV_CU1Lvc4MZSrrbvOCKEwuGrVZHeZo34avLsGLI7w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1uEHtXAbvLQcQLVITf8l0-Ts0dWldY0UPFi31zyP9vtS54g"
         },
         {
           "name": "[붙임2] 창업기업 확인에 관한 유의사항.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ezvqqe3bPLozD6yS6_kYx3ZAHpYLebUGKDCwkt-i4bp8PQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1X36h3oUcyR5WzBFtWt49qhVuej_XZpMUBxtMAhdfKjF3KA"
         },
         {
           "name": "[붙임3] 팁스 신청방법, 신청제한 및 유의사항.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1YFYaHYw_ArFzCGkAGZ_Rw5MchRk8i7uIPKhySpK7ihpD1w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1jWqcWV_rZmLt-2BpJMF4Q_j6B7-mPpTMi2Pr9vqd8zQOgw"
         },
         {
           "name": "[붙임4] 팁스 비R&D 연계사업(창업사업화·해외마케팅) 관련 안내.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1fNBYnTtOAgETUFurKOPq1q-7IUmsRaL89-Q2Rp4gKRqpjw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1w0518GyEVPMYFZa6klb9YrdOmDNkscd5XED6vel6XCR4Jw"
         }
       ]
     },
@@ -8414,7 +8367,7 @@
       "application_period": {
         "start": "2026-01-05",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "1인 창조기업"
@@ -8445,11 +8398,11 @@
       "attachments": [
         {
           "name": "대구 동성로 1인 창조기업 지원센터 입주모집 공고문.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_2MUhmdN6M3SPotUTvhwbJ89qpab_3EPK6ZTxUzyTguvQQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1iytDVQg-M2YUorD6k8WkAR4O3U5B2LJRp20Zl24S0W7uVA"
         },
         {
           "name": "대구 동성로 1인 창조기업 지원센터 입주신청서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1bNrncw7rlTXHvcphiI1zvOSGORZ446JdWR0cC7HvDHd-uA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1UgQ3NbKNhUb61XHfqXFFyP7Vs9fUg12Dw89QEdkUJl70zg"
         }
       ]
     },
@@ -8463,7 +8416,7 @@
       "application_period": {
         "start": "2025-12-19",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -8500,15 +8453,15 @@
       "attachments": [
         {
           "name": "★(공고문) 2026년도 중앙부처 및 지자체 창업지원사업 통합공고문(제2025-648호, 2025.12.19.).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1lkTa8KO_eGE8JWPvPFaO3zWXYz1chIYUgvwDKeRk4E6xxg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1oPcFxg1zZUQ13ki-TUEeCziRI6L--a6ja4VeZCk4TZbUZw"
         },
         {
           "name": "★(공고문) 2026년도 중앙부처 및 지자체 창업지원사업 통합공고문(제2025-648호, 2025.12.19.).hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1dk4qPbo8TCI8tilC83Jju2c5yESC8znhdXZAAZSnH5mh8A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1vEzXPOHE91Mxy_FUS_pfex6LqlWxCoOn3iyfH4Xs-vUdEw"
         },
         {
           "name": "(안내책자) 2026년도 중앙부처 및 지자체 창업지원사업 통합공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ljNeVjOXQjYsXjPeWvNzV_D2U9vSY_F5l5Vm4_usWAOgVg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1DXg-Av_0jQhjyvp5v68LOgXQY-RoQFO76ebUu02HWkMm5g"
         }
       ]
     },
@@ -8522,7 +8475,7 @@
       "application_period": {
         "start": "2025-10-27",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "대학생",
@@ -8554,19 +8507,19 @@
       "attachments": [
         {
           "name": "2025년 SK하이닉스청년창업파크 입주기업 모집 공고문(첨부).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1czyFJYIyKNBaWfmHG8CoBFdSi26YHbGoIxi-nsPk18DHpA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1dkNpvNHFspVR0kMpT1cyhFZcvsJkOp4e6I0sjxLRT6B7RQ"
         },
         {
           "name": "[별지 제2호 서식] 사업계획서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v16twPNV5zbh6nZfd4Y5s5Ye6wo1SzcvE7-OuZzMs1SFiR4w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1LspwH3gXM1juxSPCGzGDAckFVsX0g-tao7mzfbPs3vzEaA"
         },
         {
           "name": "[별지 제4호 서식] 개인정보 수집·이용 및 제3자 제공동의서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1cXorRBgRXbQPQ0KpP7hBJdguVfHYeZyvLN-aRsbVEY3cIQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1eQIpgKSa7Mrjo4p4RpQg_7DSKn5h44Rnd5oDT0rEXWu4kQ"
         },
         {
           "name": "[별지 제1호 서식] 입주신청서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ARYwARUgQXGiFc-f3YRoeUeywzbPux52Rp_qRdqHv8TnQA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1W3ci8na7-v6RE7dW3PavXL-HCjcMZvNg4G4OQCTzJKPhJw"
         }
       ]
     },
@@ -8580,7 +8533,7 @@
       "application_period": {
         "start": "2025-05-23",
         "end": "2026-12-31",
-        "d_day": "D-33"
+        "d_day": "D-32"
       },
       "target": [
         "청소년",
@@ -8617,19 +8570,19 @@
       "attachments": [
         {
           "name": "바이오링크스타트업허브_메일용.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1w1I0-j4VXvHAwbgcryBoaRbIJ02z7GLHDHJMZPMhlYLg-A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v15rhGd6PjoWS_W_eugrv6q0nfW5kPVVip-dPctc41m2J0sg"
         },
         {
           "name": "바이오링크스타트업허브_메일용.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1JfXIpPjIm-oiLSa54EgPOi37h_C7X88pDD4wBEd5UAm8-w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1794KZoZybGwkfZowW0kEWlnH-fYhoZ0819ImxSjADj5OgA"
         },
         {
           "name": "K-Startup 안내문.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1R5Ze_rNctQIWPL2maPlFVEX7dscfT5qggxIShNp56z7JGg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v10tORCMfKn2Ry6i4A8ds6BdlzdWaW8gBtUfG49H_gzQA94Q"
         },
         {
           "name": "k-starup 안내문.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v147DBRYdvH9M_WObGDVFdzJMx9suertzoGJYT1LfctSk7rQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1T3YHu6FA2inDrxsrOqAgpWXH5vkEkyFDF0jsDfgXQgcboA"
         }
       ]
     },
@@ -8643,7 +8596,7 @@
       "application_period": {
         "start": "2026-11-30",
         "end": "2027-01-12",
-        "d_day": "D-45"
+        "d_day": "D-44"
       },
       "target": [
         "일반기업"
@@ -8673,11 +8626,11 @@
       "attachments": [
         {
           "name": "('26년 하반기 소규모 Jump-up)참여기업 모집 공고 및 첨부서류양식(공고용).hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1z_XfXIdFs61iqnEZKu8mQ8niNFAQtAy-6dTRlcu9k2c9vw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1fFdvwmfRzHmySuK1wG1su6DTrZD72gOTpweAZFuC_4RRIg"
         },
         {
           "name": "('26년 하반기 소규모 Jump-up)포스터(공고용).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1WcQsxg2i9GVytADAiCVZ7ACYtXW9PKtyxUH_W6TZQ5_nnA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Y6OWs9gIAe7T6sqIMJoFzZWhnI_rinGotZHabEaQUNbaNw"
         }
       ]
     },
@@ -8691,7 +8644,7 @@
       "application_period": {
         "start": "2026-11-30",
         "end": "2027-01-12",
-        "d_day": "D-45"
+        "d_day": "D-44"
       },
       "target": [
         "일반기업"
@@ -8721,11 +8674,11 @@
       "attachments": [
         {
           "name": "(’26년하반기 포스텍 장기ISP) 참여기업 모집 공고 및 첨부서류양식(공고용).hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v19b73O9CBXXrNCi6TQH-30jtJ144mR9nRjTZKFWNgJ62ZVQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1AdarOM3j6pgAZOCzwKIOSUYyhqrmWjZDEuXOlJswvu1l6Q"
         },
         {
           "name": "(’26년하반기 포스텍 하반기 장기ISP) 포스터(공고용).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1qZwUH-qt97msDChd0yUtD-C6f8F-3CklRkZK_bXHjdgfJQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Gd8C-Lk5_eUv_Sl-g2DTD61H0zakPRsTDITYaq5hmuctmg"
         }
       ]
     },
@@ -8739,7 +8692,7 @@
       "application_period": {
         "start": "2026-10-21",
         "end": "2027-01-31",
-        "d_day": "D-64"
+        "d_day": "D-63"
       },
       "target": [
         "청소년",
@@ -8776,11 +8729,11 @@
       "attachments": [
         {
           "name": "2026 충청남도 로컬창업 특화교육.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_DYMRPeMfr9pHZR1NLhJUzVls_xNFC4_T4ShF9Wom1GYtA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1TF7-tRMmbEPDIpq_j5Hq_BtNnnDEjBeRjSLKu0Hhy4LNnw"
         },
         {
           "name": "2026 충청남도 로컬창업 특화교육.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1mAQwrfoHWFvScEmGhs9zo66C9qB3OueW_1hpGN9zueb0fw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v12x4b_RdHZBqrw0GMUjEHGMVk6Wi-JSkT3jEbOqMzUKtDwg"
         }
       ]
     },
@@ -8794,7 +8747,7 @@
       "application_period": {
         "start": "2026-04-09",
         "end": "2027-01-31",
-        "d_day": "D-64"
+        "d_day": "D-63"
       },
       "target": [
         "대학생",
@@ -8829,7 +8782,7 @@
       "attachments": [
         {
           "name": "[G-Space@TIPS] 2026 G-Demoday&G-Mentoring day 포스터.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1eNBaBXcMDRf8azIHSR0F62saXYJjq-SLo1D2eHlni6B3YQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v16GnghTcV_INJWEcPuCrsmCfBNwRO11GZjIcO8Jb2mHthaA"
         }
       ]
     },
@@ -8843,7 +8796,7 @@
       "application_period": {
         "start": "2026-02-01",
         "end": "2027-01-31",
-        "d_day": "D-64"
+        "d_day": "D-63"
       },
       "target": [
         "청소년",
@@ -8889,7 +8842,7 @@
       "application_period": {
         "start": "2026-02-08",
         "end": "2027-02-07",
-        "d_day": "D-71"
+        "d_day": "D-70"
       },
       "target": [
         "청소년",
@@ -8926,7 +8879,7 @@
       "attachments": [
         {
           "name": "위커밋_2026년통합공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1kE9rNzthXIjzQflqZX9SJbqClM98TRSL6Mhxj-PhPHZCGw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Zma-pCIL9uL1P08eMjAupyFxdLpGn46wQnoy286McUihCg"
         }
       ]
     },
@@ -8940,7 +8893,7 @@
       "application_period": {
         "start": "2026-10-28",
         "end": "2027-02-28",
-        "d_day": "D-92"
+        "d_day": "D-91"
       },
       "target": [
         "청소년",
@@ -8976,7 +8929,7 @@
       "attachments": [
         {
           "name": "(붙임1) 2026년 웰컴 스테이 지원사업 참여기업 모집 재공고.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1u4W5QAXmbOadvukKSk31RHIgBx1vlg9vR6ZzsWdyE8dwiQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Qa3cQsVGSSrK8pUOX1Uk2xrBVMl90IvYsHbHIzAnz0bYew"
         }
       ]
     },
@@ -8990,7 +8943,7 @@
       "application_period": {
         "start": "2026-11-02",
         "end": "2027-03-31",
-        "d_day": "D-123"
+        "d_day": "D-122"
       },
       "target": [
         "일반인"
@@ -9013,23 +8966,23 @@
       "attachments": [
         {
           "name": "1. 청년농산업 창업지원센터 지원신청서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1vwWzWCTSoi5fASVIk9Bc0oEx0zmHnvWAJlpWo1sU44Tjkw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1dyrgs6rND7qiDaOE33sK6DBfISaI7jXesr3XRmRexu6fhg"
         },
         {
           "name": "2. 개인정보동의서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1YGiXp1-87Gh240MR_Xj5cE-St4s3XhrJDGIo1gLo8cU79w"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1B4-5uj1_M_x1fki49o0alJXmy0eDNRTpP9oqRlBuutuw3w"
         },
         {
           "name": "청년농산업 예비창업자 모집 공고문.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1PYA3iqS4s1TgbKf0D9OvDQdC_uMV1Dkym9LUEOfnkTxd4A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1obZ52Ymaum0hLY8Myk_lXim5skBEa79jvFbnNC0NSB3WmQ"
         },
         {
           "name": "경북대(상주)청년농산업창업지원센터 모집공고 포스터.jpg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1JixuQ6eOxUoO18NcBC8IGc_815FgTNuhD3_Si58z8S0WiA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1bGukJdGrCQ2bfdNyfPqXLzOD5meOhHm-bTdabycJVOTtjg"
         },
         {
           "name": "경북대(상주)청년농산업창업지원센터 모집공고 포스터.txt",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1eliZaflZLcwwkLYTb2NoQvVLLNUbVkH5a-FeV6gYtj5_jA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1LXqZyezBvTbAI7Lvij_I0lFMr8_H0KnUycPxa8yM_8yF8w"
         }
       ]
     },
@@ -9043,7 +8996,7 @@
       "application_period": {
         "start": "2026-10-20",
         "end": "2027-04-30",
-        "d_day": "D-153"
+        "d_day": "D-152"
       },
       "target": [
         "대학생",
@@ -9078,15 +9031,15 @@
       "attachments": [
         {
           "name": "붙임2.판교기업지원허브_업무지원시설(지상1층_115호실)_임대공급_공고문.hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1oOrMe-Dnaw7AyvKvhNOjbrzG8ojaVBAITmOe1P13Du0Sew"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v10dqMkPi0kJOvQb25vV4BoSOO3Ny2Rs6q8KOvKl--bDIQgg"
         },
         {
           "name": "붙임3.임대공급신청서등_양식(판교_기업지원허브_업무지원시설).hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v15EzpQ5uj3TLrc8vohYHWgAuvM24IUuC1cl-wWBPqv1A-cw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1X51bQBSbY8ry9NGGFRdTZSfTGpAWxpNDqN75CK3pBiIcIA"
         },
         {
           "name": "붙임4.도면_및_임대조건.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Ha6WYIJ9rRe1mnU6PHGOwS8Q5r9kXEWYyH3JnjWDUtlohA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1dheC8de8kB-7mecsv4kaPKuCtHjvZnMDaEdmCFFqOQ6puw"
         }
       ]
     },
@@ -9100,7 +9053,7 @@
       "application_period": {
         "start": "2026-06-02",
         "end": "2027-05-29",
-        "d_day": "D-182"
+        "d_day": "D-181"
       },
       "target": [
         "일반인",
@@ -9135,27 +9088,27 @@
       "attachments": [
         {
           "name": "붙임1. 판교기업지원허브_업무지원시설_임대공급_수의계약_공고문.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1OSml_NccZgsOhj_7eMQIFmQkH5Ubq0-DAXCTB7g2mVrW-A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1xh3km2i1ZGSdpGHoV6cj7YEqIX7M5Hp0UDXPN3xuhBSc5w"
         },
         {
           "name": "붙임2_판교기업지원허브_업무지원시설_임대공급신청서(양식).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1eiRpN2aGtor7-eZ0wp2WGB0mKgJ-g1VY54dD4EKYl6l0Xw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v19f5G7jOZW4aJTnCeftzeIJ0iClz5iTfKahWFoAc28c5qDg"
         },
         {
           "name": "붙임2_개인정보_수집_및_이용_동의서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1_KO5SI47--4WAm5_9YVfczE5S3aDoTy9jQKUHCRapQIhhQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1ut_DZ2FTyetpESvW9LYwWtELP_nRsTtig5WzbexgUz6rPA"
         },
         {
           "name": "2605_판교기업지원허브_업무지원시설_팜플렛.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1usgYCYOXwKDKzFBJ_gDLUp88tICI7JoPaob--fkwkFH6dw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1S54nqnc8DnStpYNBJ0DuIKf01BN7DDGHS-KPPKyZqIwHuQ"
         },
         {
           "name": "판교기업지원허브_업무지원시설_165호.jpeg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1CcgoAZZSZKiSCcgtzJ5-kXvzhKrnqZZPlmzpuIs9OkJ1cg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1-Cg-f9SiU8anW8oqin_kcEU1jsql2rWNBePT7i7-9_iCIQ"
         },
         {
           "name": "판교기업지원허브_업무지원시설_166호.jpeg",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1aFNbbDvjSnh-rc9gAIec09EZbkSnURAhza7Y5bRabX8p6Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1h4FvSL-BC9vSeILrxHcdwswW4V7mCSBk7jSGMXDpHMKoeQ"
         }
       ]
     },
@@ -9169,7 +9122,7 @@
       "application_period": {
         "start": "2026-10-12",
         "end": "2027-05-31",
-        "d_day": "D-184"
+        "d_day": "D-183"
       },
       "target": [
         "대학생",
@@ -9201,11 +9154,11 @@
       "attachments": [
         {
           "name": "27년 창업지원사업대비 IR피칭 역량강화 무료특강(비대면 줌).png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1fK8JTWJ4gEB3K2xjRpApk1coMujN5HbBwvQbhRLBs4jCLQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v12MMrR-KHnKqcgnmdniXw9Q-YUhQ18UFTpgLJbsK_-pgZ0Q"
         },
         {
           "name": "27년 창업지원사업대비 IR피칭 역량강화 무료특강(비대면 줌).hwpx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1UlWcyjyvNKgtaQ2_i7X5HVvkWCg15pzcum6pGoe909X5QA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1WbcfUqsOoqAcU2kom7-wMXqgHNFKA6fKHTe-gAK7Wqa1rQ"
         }
       ]
     },
@@ -9219,7 +9172,7 @@
       "application_period": {
         "start": "2026-05-04",
         "end": "2027-12-31",
-        "d_day": "D-398"
+        "d_day": "D-397"
       },
       "target": [
         "청소년",
@@ -9255,15 +9208,15 @@
       "attachments": [
         {
           "name": "ICT혁신센터 전경.png",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1WfsuV7fZ4EgGQJI36OowK1fJ7RCMSGbksM2AUN_IlIhGpg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1emJldnOesoOjsVNK5Ltse8LjSBm8Awwr1aQ17Ucg0iWbPg"
         },
         {
           "name": "붙임 1. (공고문) ICT혁신센터 입주공고문(상시).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1RkALlRzAyAFAtMUvAnmZHnH8hMMz8SygtRvy9r86yau--g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Hy20FRH4-ZE87l-qv-JS4IGUu6N_gJSqzzZcTkeby6PqxQ"
         },
         {
           "name": "붙임 2. (신청서) ICT혁신센터 입주기업 신청서류(상시).hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v17JEGgS14SONo9Yw6Q5SNXAwTTP6P2mvsvTQREGDnsW-vVw"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1FDvATiy96QtN_6umHqBHUecHng7CLV0lSfMtgdQqgPpNzA"
         }
       ]
     },
@@ -9277,7 +9230,7 @@
       "application_period": {
         "start": "2026-02-11",
         "end": "2027-12-31",
-        "d_day": "D-398"
+        "d_day": "D-397"
       },
       "target": [
         "청소년",
@@ -9314,15 +9267,15 @@
       "attachments": [
         {
           "name": "민간기업 분야 우수인재 특별귀화 추천 신청 모집공고.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1pvm3n4in4rw4K1JJ4WfF6RwnR6OFpJmEAht60vht54LMDQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1Skpr-ZNUUS5FyrA_ixU5ijtiGJnCFgHNCIIAdB240Ds6Eg"
         },
         {
           "name": "Notice_Call_for_Applications_Special_Naturalization_Recommendation.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1J1xfWZsSojjRZuqWx-TGYWeLL2cuH6J-TPxVLIdXQleSMg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v17q-sAv_z-ivbQvYDH613I4BL3OsVkMyu6Nl2Om4baEgoVA"
         },
         {
           "name": "(제출 양식, Submission Form) 특별귀화 추천 신청, Application for Recommendation for Special Naturalization.docx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v14jSFvRmHoZ-dzvCCH8JNa_Bv5NTTI24EE8YbUSNJC1HmHg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v15-FHxTplQOUo0wrRYGNJquanzFBZhjB7e1mbBYKgQyBEkg"
         }
       ]
     },
@@ -9336,7 +9289,7 @@
       "application_period": {
         "start": "2024-12-03",
         "end": "2027-12-31",
-        "d_day": "D-398"
+        "d_day": "D-397"
       },
       "target": [
         "청소년",
@@ -9373,23 +9326,23 @@
       "attachments": [
         {
           "name": "241203 스타트업 코리아 특별비자 추천 수시 신청 공고문(국문).pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1yjXSI-PMgg3eQLCofxBeTQMS_KEbqZ3BLcKOb5fMNDzUfg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v18x3_q6zKLUUIPTtUwqXJ05PY4mzR3-2tMCJwT4Hhhup0cg"
         },
         {
           "name": "Announcement on Application for Recommendations for the “Startup Korea Special Visa”.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1wNSPtLMWR32jZrF1pF6BtzQvmTkL4MiJv1qmNSe56H3hLQ"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1iOiw9L6v2EWIq5_ZU4jl1ovQQtAWFRNqC3IszLD9uuJnRA"
         },
         {
           "name": "Recommendation application form.docx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1XER0n6E-_-hyRq6i2zreKrorBcc6bmvUxIQSRpgBwl5W0A"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1AjFpVzARN7ucXCMFL_qBHSiH0yi2IsxEKzAqM47vAnZhfQ"
         },
         {
           "name": "Business Plan.docx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1O59sNMM6xqaYGs0k1Bm0Tlup6p3PT8PQaq0DNEPpw1JPaA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v17dBZ8LmRGdP8ofzFSi7KM9yKmk988n1B8LB45gP34Yp5eg"
         },
         {
           "name": "Consent to provision, use and collection of personal information.docx",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1XNkQ43jWA5autz3LOPjDkjuJ0Nwxd44sZ5Eq2-f3cgMirg"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1VVWiFBwlSGsgbpW9WeNJTLzfWbs4q7GdRWKLVZVbBKZmPA"
         }
       ]
     },
@@ -9403,7 +9356,7 @@
       "application_period": {
         "start": "2026-04-20",
         "end": "2028-04-30",
-        "d_day": "D-519"
+        "d_day": "D-518"
       },
       "target": [
         "대학",
@@ -9436,23 +9389,23 @@
       "attachments": [
         {
           "name": "[공고문] 부산글로벌테크비즈센터(B-TBC) 입주 공고문(신청 안내자료)_수시모집.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1qqBrjefIg-Mekr6qqF1zJ9VTnKFBIR5R7FFXTsQcYGVq8g"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1WhveLi0fWqa72h5lzO7w3lh6uJgFNsVmfF8OlBXRGw40oA"
         },
         {
           "name": "붙임1. 입주신청서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v196FyAwSYV8-Qt4q2Mm_41sF-q9w5kz01-tUm8uylBgsvIA"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1D9ii98kErsT0fsR9cHHPSgICtt2h06mVui8Y3YrAstfJzg"
         },
         {
           "name": "붙임2-1. 비제조업 사업계획서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1deZa62lhRzd-iEQ4DkUyujN9GsG__aPPrTJtsfKw2lNk6Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v199UrIxH6hPxdg1_YgXKPDwsDdXjEysCk98qx72qFsWNKqQ"
         },
         {
           "name": "붙임2-2. 제조업 사업계획서.hwp",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1KZlthhj0n9lCpY3bjFjmCLPOj_dYM2D7nDnlIB7_qBIong"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v19zj9SlbWESGCxb9VD9FBVcnhhUaDsviWN71OQ5UVZ_Aqug"
         },
         {
           "name": "붙임3. 부산특구 R&D(미음일반산업단지) 허용업종 분류표.pdf",
-          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1dSNfjPQItRSnrpT8kL2-ezrvBKN09RWYH_qPLcD08BZn2Q"
+          "url": "https://www.k-startup.go.kr/afile/fileDownload/v1fQx0wAOKTRJ_5xH_GQ1G1jgEXz0EKaOrx_Ue_uZmGb-Grw"
         }
       ]
     }
