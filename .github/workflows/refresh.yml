@@ -4,6 +4,9 @@ on:
   schedule:
     # 매일 KST 02:00 = UTC 17:00 (전날)
     - cron: '0 17 * * *'
+    # 예비 실행: KST 10:23 = UTC 01:23. 위 실행이 실패한 날만 다시 수집한다.
+    # (cron 값을 바꾸면 아래 '최근 갱신 여부 확인'의 if 조건도 같이 바꿀 것)
+    - cron: '23 1 * * *'
   workflow_dispatch: # 수동 트리거 허용
 
 permissions:
@@ -20,22 +23,41 @@ jobs:
     timeout-minutes: 30
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+        with:
+          ref: main # 앞 실행을 기다렸다 시작해도 최신 결과를 보도록
+
+      - name: 최근 갱신 여부 확인 (예비 실행만)
+        id: recent
+        if: github.event.schedule == '23 1 * * *'
+        run: |
+          last=$(jq -er .fetched_at grants.json) || last='1970-01-01T00:00:00Z'
+          hours=$(( ($(date -u +%s) - $(date -u -d "$last" +%s)) / 3600 ))
+          if (( hours < 12 )); then
+            echo "${hours}시간 전에 갱신됨 — 건너뜀"
+            echo 'skip=true' >> "$GITHUB_OUTPUT"
+          else
+            echo "마지막 갱신이 ${hours}시간 전 — 다시 수집"
+          fi
 
       - name: Setup uv
-        uses: astral-sh/setup-uv@v6
+        if: steps.recent.outputs.skip != 'true'
+        uses: astral-sh/setup-uv@v7
         with:
           enable-cache: true
 
       - name: Install Python and deps
+        if: steps.recent.outputs.skip != 'true'
         run: uv sync --frozen
 
       - name: Generate grants.md / grants.json
+        if: steps.recent.outputs.skip != 'true'
         env:
           KSTARTUP_API_KEY: ${{ secrets.KSTARTUP_API_KEY }}
         run: uv run python scripts/generate.py
 
       - name: Commit and push if changed
+        if: steps.recent.outputs.skip != 'true'
         run: |
           if [[ -z "$(git status --porcelain grants.md grants.json)" ]]; then
             echo "변경 없음 — 스킵"
