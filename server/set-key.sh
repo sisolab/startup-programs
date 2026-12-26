@@ -8,3 +8,7 @@ export KSTARTUP_API_KEY="$key" PYTHONDONTWRITEBYTECODE=1
 export PYTHONPATH="$BASE/app/lib:$BASE/app/scripts"
 umask 077
 python3 -X utf8 "$BASE/app/server/set_key.py" "$BASE/keys/api.env"
+# 바로 한 번 수집을 시작한다 (예약은 매일 KST 02:00)
+sudo systemctl reset-failed grants.service 2>/dev/null || true
+sudo systemctl start --no-block grants.service
+echo '첫 수집을 시작했습니다. 이 창은 닫아도 됩니다.'
