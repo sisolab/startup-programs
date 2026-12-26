@@ -1,8 +1,8 @@
 ---
 title: K-Startup 모집중 공고
 total: 112
-fetched_at: 2026-12-24T21:54:00.067761+00:00
-fetched_at_kst: "2026-12-25 06:54 KST"
+fetched_at: 2026-12-26T07:33:04.258409+00:00
+fetched_at_kst: "2026-12-26 16:33 KST"
 detail_fetch_success: 112
 detail_fetch_failed: 0
 source: https://www.data.go.kr/data/15125364/openapi.do
@@ -23,7 +23,7 @@ refresh: 매일 KST 02:00
 
 - **기관**: 서울시립대학교 창업지원단(캠퍼스타운)
 - 주관 교육기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 서울
-- **접수**: 2026-12-21 ~ 2026-12-27 (D-2)
+- **접수**: 2026-12-21 ~ 2026-12-27 (D-1)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하
@@ -186,17 +186,17 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2027년 서울시립대학교 캠퍼스타운 입주기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1NUjqL-jKdH8E-LFKPVpEPboA9kO9u9a8EbG0kWw0ax2Zmw)
-- [붙임. 2027년 서울시립대학교 캠퍼스타운 입주기업 신청서 및 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1NZ_A3ckVmJYRReExL8bp0IaumbubmNZNOtuGqf89U2x4fA)
-- [2027년 서울시립대학교 캠퍼스타운 입주기업 모집 공고.png](https://www.k-startup.go.kr/afile/fileDownload/v1EURG3S9cdvGY3T2K8i6MExTlR3bZoGhaIiuV2raowUzIbg)
-- [2027년 서울시립대학교 캠퍼스타운 입주기업 모집 공고.txt](https://www.k-startup.go.kr/afile/fileDownload/v1sdfYjg9vkaEiHnB69832rSv6WEUr1AbyzESrxwVOXiqwHA)
-- [서울시립대학교 캠퍼스타운 SEOUL IMPACT 창업지원시설 입주공간_Leaflet -.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1u0kwzPtcxB8LZneXxwfFgS6jDzaLt4MHSIr9XWbux_QpeA)
+- [2027년 서울시립대학교 캠퍼스타운 입주기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1meTlFHGOrxz9opZyZPJJsY_U0u7KZqueSf_uMAtlG7tj0w)
+- [붙임. 2027년 서울시립대학교 캠퍼스타운 입주기업 신청서 및 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1l_xk81lJurYxO29dZym78Qlh1tDKrUHCqTXdPNZQKEWeFw)
+- [2027년 서울시립대학교 캠퍼스타운 입주기업 모집 공고.png](https://www.k-startup.go.kr/afile/fileDownload/v1AIky3CDgSw16DKvCAASVBSUioU_ySLy3hBTyABtfGsTYFw)
+- [2027년 서울시립대학교 캠퍼스타운 입주기업 모집 공고.txt](https://www.k-startup.go.kr/afile/fileDownload/v1xqfDS1NyICXMVGJtBvzbeXKNO3AYG4IPJognSbStpQFtmw)
+- [서울시립대학교 캠퍼스타운 SEOUL IMPACT 창업지원시설 입주공간_Leaflet -.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1jizn7jf07Ku6_enrA_TlI2oPNBPg_CzTislN2hFGwJLtbg)
 
 ## 2. [2026 예비창업패키지 INU 창업준비 아카데미(2기) 교육생 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179935)
 
 - **기관**: 국립대학법인 인천대학교
 - 주관 공공기관 · 분야 사업화 · 지역 인천
-- **접수**: 2026-12-08 ~ 2026-12-27 (D-2)
+- **접수**: 2026-12-08 ~ 2026-12-27 (D-1)
 - **신청 대상**: 청소년, 대학생, 일반인
 - **창업 기간**: 예비창업자
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -298,16 +298,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임 1. 2026년 예비창업패키지 INU 창업준비 아카데미(2기) 공고문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1AUgDni1ywvL_36w9OI_O3piELG54TQXd9Ya_aAGtgE3_sg)
-- [붙임 1. 2026년 예비창업패키지 INU 창업준비 아카데미(2기) 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v151ZPwHYBrkWY2OgGRSxabzQupKTaTn6mFd6Ahe-S0utJ7Q)
-- [붙임 2. 2026년 예비창업패키지 INU 창업준비 아카데미(2기) 신청서 및 제출서류 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1bTVGXverg6cwAql-W1ueOmxsKt3R1j8k8HDvfbCOPKYx8g)
-- [붙임 3. 2026년 예비창업패키지 INU 창업준비 아카데미(2기) 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v18dw3u0HOM2R_e8ZyJqB1QyXPQ28fz9UT9WxxTaCoaaydmg)
+- [붙임 1. 2026년 예비창업패키지 INU 창업준비 아카데미(2기) 공고문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1WW-5FMmehoDMrkROXa9tPSSVD-HVJSc1DtMt5JSNyRYu5g)
+- [붙임 1. 2026년 예비창업패키지 INU 창업준비 아카데미(2기) 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1-neQXEYQ3fO7zukjs24BabxZbqMPldFDfoceScxhS2x0Sg)
+- [붙임 2. 2026년 예비창업패키지 INU 창업준비 아카데미(2기) 신청서 및 제출서류 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1V7YYLerrmTt_1_u1x3bCuJ5IC9LeExAvfgPwoRfZF2E-Vw)
+- [붙임 3. 2026년 예비창업패키지 INU 창업준비 아카데미(2기) 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1qf_qPY0IpQjebrK8tTt9WquSNaGN3gIju360uYIadxX8Mw)
 
 ## 3. [소담스퀘어 당산 트렌드 코리아 2027 공동 저자 초청 소상공인 무료 온라인 특강](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180024)
 
 - **기관**: (주)오픈놀
 - 주관 민간 · 분야 창업교육 · 지역 전국
-- **접수**: 2026-12-23 ~ 2026-12-28 (D-3)
+- **접수**: 2026-12-23 ~ 2026-12-28 (D-2)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -399,14 +399,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [소담스퀘어 당산 소상공인 온라인 특강.png](https://www.k-startup.go.kr/afile/fileDownload/v1jYpg4idPZ7K06_oN_Oa3xaf5TrM3sR2HhJdh8FSbvy8_5A)
-- [소담스퀘어 당산 소상공인 온라인 특강.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1SOoeb5zQS-Ga1Qbra3i3tiRoVq6PNvGfzNhoybLkbAJLSA)
+- [소담스퀘어 당산 소상공인 온라인 특강.png](https://www.k-startup.go.kr/afile/fileDownload/v1fCKaBjlPfxu83_p1wCRZMAQi0OhYtlTXgUlLrAYcJoK_3A)
+- [소담스퀘어 당산 소상공인 온라인 특강.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1IRpsyvCnnsfFQgWpqzxO_CRkgCAEnIEtHferJg7h9yTEWg)
 
 ## 4. [중앙대학교 지역연계 창업역량 강화 프로그램 참가팀 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180002)
 
 - **기관**: 주식회사 킹고스프링
 - 주관 민간 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 서울
-- **접수**: 2026-12-15 ~ 2026-12-28 (D-3)
+- **접수**: 2026-12-15 ~ 2026-12-28 (D-2)
 - **신청 대상**: 대학생, 일반인, 대학, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하
@@ -500,16 +500,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [창업역량강화 프로그램_참가팀 모집 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1thHYDvCbaT0qOLopUXmS9GTOX6DKHHEAw7Su_ABIZBS--Q)
-- [중앙대 창업역량강화 프로그램_사업계획서(지정양식).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1xf1LAmxYF2AVkfkt5DPCSU0JNnQgDCIgcqNilSSkWvhMPQ)
-- [중앙대 창업역량강화 프로그램_개인정보 수집·이용 및 제3자 제공 동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1DeTtCaP4nyd3yj8sowR21gaF3ZLM1mp8BnBmvvpUBvZpuw)
-- [모집포스터_v1.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1bRjIH0IIVB6myJd71fD-C6Ehf-IQpIpbeDf6oyzRXTMEVw)
+- [창업역량강화 프로그램_참가팀 모집 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1zZe_sb3D4yp89F7Fzr3YQMgA4Dk8b55UOtASrHpsIfsnEw)
+- [중앙대 창업역량강화 프로그램_사업계획서(지정양식).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1_D3hzsENPZ1KMYvqgsB-KXaM5TY9rU5MGx5Why6RPIJybg)
+- [중앙대 창업역량강화 프로그램_개인정보 수집·이용 및 제3자 제공 동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1SXO6ZR9B6QTPT9-hz-ykfokPk1SteeMWgyod_0OUL9epwQ)
+- [모집포스터_v1.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1nbEVgv-CFWwKrHG8IWNr5t2wo3fBZefgOzzdKqSNaqAL-w)
 
 ## 5. [글로벌진출 82 On Stage: The Road to 82 Startup Week 2027 참가기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179995)
 
 - **기관**: 주식회사 유나이티드코리안파운더스
 - 주관 민간 · 분야 글로벌 · 지역 전국
-- **접수**: 2026-12-11 ~ 2026-12-28 (D-3)
+- **접수**: 2026-12-11 ~ 2026-12-28 (D-2)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -637,14 +637,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[포스터]82 On Stage The Road to 82 Startup Week 2027.png](https://www.k-startup.go.kr/afile/fileDownload/v1JjuSDpFu9W1gT0bnjGwy0mC_hc6INJmOwjsXK2G4F7ZVAg)
-- [[포스터]82 On Stage The Road to 82 Startup Week 2027.txt](https://www.k-startup.go.kr/afile/fileDownload/v1JQqc1_Qoms0-Bd4zG05uT3u-s0KHb2qO0PvL4sXwQ_yodA)
+- [[포스터]82 On Stage The Road to 82 Startup Week 2027.png](https://www.k-startup.go.kr/afile/fileDownload/v1H9iiID-w7WlaGVZkGxoBqdXCHrqbFqfDVdwMiFS1fWbbNg)
+- [[포스터]82 On Stage The Road to 82 Startup Week 2027.txt](https://www.k-startup.go.kr/afile/fileDownload/v14JSiyQ5eb2Y1XUkLWgy-_q9ek40-4Hqz19rxEOnro2tVew)
 
 ## 6. [2027. 야탑유스센터 청년성장지원『이룸』카페 초기창업팀 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179991)
 
 - **기관**: 야탑유스센터
 - 주관 공공기관 · 분야 사업화 · 지역 경기
-- **접수**: 2026-12-14 ~ 2026-12-28 (D-3)
+- **접수**: 2026-12-14 ~ 2026-12-28 (D-2)
 - **신청 대상**: 대학생, 일반인
 - **창업 기간**: 예비창업자
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하
@@ -753,16 +753,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2027. 청년성장지원 『이룸』 카페 초기창업팀 신청서.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1rKnnVWo2hlcq604LUzaa17N52bEtqrP1MO4Y1ZoZeANZtw)
-- [2027. 청년성장지원 『이룸』 카페 초기창업팀 모집 공고문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v17OektD1jom7i94XKsLY7jFtjwK1rTsvZgV8vhFnRPMdiaQ)
-- [2027. 청년성장지원 『이룸』 카페 초기창업팀 모집 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1JkciOVaus1IKmHKiWiq9Eadrwj2PLREBfGffv4IVSXszbg)
-- [2027. 청년성장지원 『이룸』 카페 초기창업팀 모집 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1Bge1w0vPBYt5JIcoZvDR2C7fW-PSAEG9Wjy2LjixSoh86w)
+- [2027. 청년성장지원 『이룸』 카페 초기창업팀 신청서.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1aKMGIMlBmsmvxJ3rjqa5VHM7oiJMS0WkNcDdwsZv2VsFdQ)
+- [2027. 청년성장지원 『이룸』 카페 초기창업팀 모집 공고문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1CZq1S6RDWNOR5zKvsx2v1Hi0EPL8nvL_bkc5Sv8HPWRaow)
+- [2027. 청년성장지원 『이룸』 카페 초기창업팀 모집 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1cCL3yOFsNdEqaR-tmtvsy_BNW3n9dXvZ0koTYL6EXNXwiQ)
+- [2027. 청년성장지원 『이룸』 카페 초기창업팀 모집 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1l3pnFyjS8NzX7W343VD6evPBo7fYwrRxFn67Ou1poltpRg)
 
 ## 7. [2027년 1월 KICXUP 서울 입주기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179977)
 
 - **기관**: 한국산업단지공단,씨엔티테크
 - 주관 민간 · 분야 시설ㆍ공간ㆍ보육 · 지역 서울
-- **접수**: 2026-12-09 ~ 2026-12-28 (D-3)
+- **접수**: 2026-12-09 ~ 2026-12-28 (D-2)
 - **신청 대상**: 일반기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -870,13 +870,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2027 1월 KICXUP_서울_입주기업_모집공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v18fsy85HayY1et5IYyvNezSfqQ3XQiBv7mtTnm63s8GjLGg)
+- [2027 1월 KICXUP_서울_입주기업_모집공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1uE4HuDr3Fcp4oQPuzrGese-evvKpn_V_HvCH166i8lm9_Q)
 
 ## 8. [2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887)
 
 - **기관**: 중소벤처기업부 장관
 - 주관 공공기관 · 분야 글로벌 · 지역 전국
-- **접수**: 2026-11-25 ~ 2026-12-28 (D-3)
+- **접수**: 2026-11-25 ~ 2026-12-28 (D-2)
 - **신청 대상**: 연구기관, 일반기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -961,16 +961,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1. (공고문) 2027년 글로벌 액셀러레이팅 지원사업 주관기관 모집 공고.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1wzjVrqmZEM9hLFC1dJa_mLV-YG7Ef8hiwWKTDnV4nTJ8hQ)
-- [1. (공고문) 2027년 글로벌 액셀러레이팅 지원사업 주관기관 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v10y0moDrBQ4aiNpQZ224Mp28wY3uT27SCybfqzYeZFfbN8w)
-- [2. (사업계획서) 2027년 글로벌 액셀러레이팅 지원사업 주관기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1skVAtXXedaHB4AdUadXPt7pRQlQoCcKbRrbLSE6GSNFmkg)
-- [3. (증빙양식) 2027년 글로벌 액셀러레이팅 지원사업 주관기관 증빙 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1HwMldWzNPpziZh_rsAoIXNsv5O9kmEnRxVbHLvWVOZSjDw)
+- [1. (공고문) 2027년 글로벌 액셀러레이팅 지원사업 주관기관 모집 공고.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1yW10BBpo5tRWeEoMp7ZG2f3IKZMhXxx5QOngThDQHW5wSA)
+- [1. (공고문) 2027년 글로벌 액셀러레이팅 지원사업 주관기관 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1oL8TBiW7J3eemkI0dNggbSF27FBOpxdIAKYNuBu1lWPNYA)
+- [2. (사업계획서) 2027년 글로벌 액셀러레이팅 지원사업 주관기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1AsIwNwYeHy8zFigbmd7I6-KVxgCHxaii5WSBM8kT9rj35g)
+- [3. (증빙양식) 2027년 글로벌 액셀러레이팅 지원사업 주관기관 증빙 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1-ec9CcxJZ8olFl6XiOQhkulTMAoaBp4cAIG-5zlXdTsnIQ)
 
 ## 9. [「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000)
 
 - **기관**: 창업진흥원장
 - 주관 공공기관 · 분야 사업화 · 지역 전국
-- **접수**: 2026-12-16 ~ 2026-12-29 (D-4)
+- **접수**: 2026-12-16 ~ 2026-12-29 (D-3)
 - **신청 대상**: 일반기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -1051,16 +1051,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2027년 초격차 스타트업 프로젝트 민간검증 트랙 대중견기업 추천 공고문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1bZ1hae0zIacFWR5CkrA7F3M8RIiMi_R66rXmJen2N-fa8w)
-- [2027년 초격차 스타트업 프로젝트 민간검증 트랙 대중견기업 추천 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v14180ZXofIF-iHcce3Ogt_e8Tu_5JUNUlKV9bKDmhCD5a3A)
-- [민간검증트랙 스타트업 추천서.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1TlEY60wmFY4kgXgpjH1J2qo5_AuCFrlOzAD5L7wWV6Wc2g)
-- [민간검증트랙 스타트업 추천서.docx](https://www.k-startup.go.kr/afile/fileDownload/v1DThtVk6T1wIGX3x2RO5967MvO3XdbG1C80ZRd3O7_hmhwg)
+- [2027년 초격차 스타트업 프로젝트 민간검증 트랙 대중견기업 추천 공고문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1Iu87ogDF-pLYfB_IgXeWELMOcVAd4eveL_AP40mS8_bRnw)
+- [2027년 초격차 스타트업 프로젝트 민간검증 트랙 대중견기업 추천 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v15CwMlfqSVs40IFbtfH8hnx3DnnvVu4BuC-lRgqbXlD9Wng)
+- [민간검증트랙 스타트업 추천서.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1EW0FmLlLMz_R3mDRrC0Mye-MFUQK__Gf7wWGgYpUGK087A)
+- [민간검증트랙 스타트업 추천서.docx](https://www.k-startup.go.kr/afile/fileDownload/v12xSZnJhBAnt2BtZtVv1FOv0vt968W6NBw69ks1WtD05kng)
 
 ## 10. [CES 2027 실전 웨비나 | 부스 미팅을 다음 미팅으로](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179994)
 
 - **기관**: The Bridge Circle (TBC)
 - 주관 민간 · 분야 판로ㆍ해외진출 · 지역 전국
-- **접수**: 2026-12-07 ~ 2026-12-29 (D-4)
+- **접수**: 2026-12-07 ~ 2026-12-29 (D-3)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -1141,14 +1141,14 @@ TBC_CES2027_Webinar.png
 목록
 
 **첨부파일**:
-- [TBC_CES2027_Alt_Text.txt](https://www.k-startup.go.kr/afile/fileDownload/v1oA8Nr3LvnYsPlZp8o9tCG0WY6iTuAyyRMXVgF_lpD8J0ow)
-- [TBC_CES2027_Webinar.png](https://www.k-startup.go.kr/afile/fileDownload/v1r2nLtA2dCy2-otaLskQzEwXo4zRuyu8DaOlXPbntArs93w)
+- [TBC_CES2027_Alt_Text.txt](https://www.k-startup.go.kr/afile/fileDownload/v1ewcbZ7NDCKYoJfmPdfeCYdM5s0hqOt2MlEqmxuNI3K_COw)
+- [TBC_CES2027_Webinar.png](https://www.k-startup.go.kr/afile/fileDownload/v1kbNHGsGE-IZglZoOjPKCDKtydsBIjbhtVIJthrgtAO40Mg)
 
 ## 11. [동국대학교 창업보육센터(서울) 신규 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179910)
 
 - **기관**: 동국대학교 창업보육센터
 - 주관 교육기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 서울
-- **접수**: 2026-11-27 ~ 2026-12-29 (D-4)
+- **접수**: 2026-11-27 ~ 2026-12-29 (D-3)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 7년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -1271,17 +1271,17 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2-1. (양식) 동국대학교 창업보육센터 입주 신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v120DwgpoWrf9hnMkCwupTVKkEfc4Ca1adx5f4e7PaFono7w)
-- [2-2. (양식) 산학협력과제 수행 희망서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1oviDS0Wx-VHqE21piNBhdqTUU6sJzn5Lnvas0tipu_el1w)
-- [2-3. (양식) 개인(기업) 정보 수집 및 이용(제3자 제공) 동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v11lfKgWZIp-Bj4PchQIj4k_J2vpSul_Gqf8ik6ShUi2_K0w)
-- [4. [동국대학교 창업보육센터] 2026 신규 모집 호실.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1AptExmWJk0tetYe7zefoZBd9ltalS35fY3FK88sMfSVRJQ)
-- [1. [동국대학교 창업보육센터] 2026 동국대학교 창업보육센터 신규 입주기업 모집 공고(수정).pdf](https://www.k-startup.go.kr/afile/fileDownload/v18wTluWqenFXYCRniDu2dLgOEj6R2hGoUz11I7eA3ix5a-w)
+- [2-1. (양식) 동국대학교 창업보육센터 입주 신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1I510qN9lnlC1Oq8hSDv12lI-ethoU1I6yQjpaMKhZWvFNQ)
+- [2-2. (양식) 산학협력과제 수행 희망서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1FhOe0KTXpmhjRDwHuAmDiT8KcFrzQUJlPrftxIFMiwYdCg)
+- [2-3. (양식) 개인(기업) 정보 수집 및 이용(제3자 제공) 동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1QNoxdk6RoLdnReQdXbLtJ8e9_eXFC4Mdad5v7ZvhG6DoXw)
+- [4. [동국대학교 창업보육센터] 2026 신규 모집 호실.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1VipzUbEQpBuKGAZKYA_FRd0Q83gq-6KrlZBwTnkHkzfhbQ)
+- [1. [동국대학교 창업보육센터] 2026 동국대학교 창업보육센터 신규 입주기업 모집 공고(수정).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1FR20uK4Aqip0QoJBP7r3huCcUOZ9FZD5HHTzO8o7zdCVhg)
 
 ## 12. [「제1회 한-요르단 기술융합포럼(UJTCF 2027)」한국 스타트업 참가 공모](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180027)
 
 - **기관**: 한국생산성본부
 - 주관 교육기관 · 분야 글로벌 · 지역 전국
-- **접수**: 2026-12-24 ~ 2026-12-30 (D-5)
+- **접수**: 2026-12-24 ~ 2026-12-30 (D-4)
 - **신청 대상**: 일반인, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 7년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -1396,16 +1396,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [01_공고문_UJTCF2027_한국스타트업_참가공모.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1vG7VE515VT98UPvsnJkcHSUaVkbUyOjmSCtydzdt3EHLiA)
-- [02_양식1_참가신청서.docx](https://www.k-startup.go.kr/afile/fileDownload/v1IoSb5LInOQQGgBdC_ikARmCbHz_PL9Wz9s1ER08Xlid2dQ)
-- [03_양식2_요르단진출_사업계획서.docx](https://www.k-startup.go.kr/afile/fileDownload/v1FVoPqxGBV-iDudQZSnjJBfIzntyPaw5P1fcp9PSuMes1_g)
-- [04_양식3_개인정보_수집이용_동의서.docx](https://www.k-startup.go.kr/afile/fileDownload/v1Xz0usrtvgtKAFUTp84ce9b20C_fmMzJs2AYYnVZbjP7x1A)
+- [01_공고문_UJTCF2027_한국스타트업_참가공모.pdf](https://www.k-startup.go.kr/afile/fileDownload/v186wh3P7xH7wrhOufHGWa2gFVIlA9uD2OT_-DtBNrSnMVng)
+- [02_양식1_참가신청서.docx](https://www.k-startup.go.kr/afile/fileDownload/v11F0oIZcOakfrVyDgQAZR_eoJt0LERjMtzC1VuVCkBg3QVw)
+- [03_양식2_요르단진출_사업계획서.docx](https://www.k-startup.go.kr/afile/fileDownload/v1BvigWFBv1maO8c6evHhu11ykCw8MKNMTXmVaJoSkd7ur3Q)
+- [04_양식3_개인정보_수집이용_동의서.docx](https://www.k-startup.go.kr/afile/fileDownload/v1cIvg0yhww8jWelgwYZ-wjhmWxQY5TJ5zxL_Jwaw1JiLxKQ)
 
 ## 13. [동작구 청석창업지원센터 공유오피스 입주기업(창업자 및 예비창업자) 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179997)
 
 - **기관**: 동작구청
 - 주관 지자체 · 분야 시설ㆍ공간ㆍ보육 · 지역 전국
-- **접수**: 2026-12-14 ~ 2026-12-30 (D-5)
+- **접수**: 2026-12-14 ~ 2026-12-30 (D-4)
 - **신청 대상**: 대학생, 일반인, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -1562,14 +1562,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(붙임) 동작구 청석창업지원센터 공유오피스 입주기업 모집 공고문(안).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1OMlyCjxWYt6c0wbGeroZPr-tt7UD_QDiBcK6ERIgDcCBTw)
-- [(붙임) 신청서식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1nyrsg5VkPjzUJ4UZiGDuIRex0Xbe2_h_2wmKMgvgf2k3-g)
+- [(붙임) 동작구 청석창업지원센터 공유오피스 입주기업 모집 공고문(안).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1sDB-d0z6EHDgQBjnGo-1W6cEu_8xZx87gbwQdN9RUBRZCQ)
+- [(붙임) 신청서식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1hFRB_AUDpbA19_P9Mpqh7ZF7amtdELrS7FnmqEgooqUoRA)
 
 ## 14. [KEA 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179984)
 
 - **기관**: 한국전자정보통신산업진흥회
 - 주관 민간 · 분야 사업화 · 지역 전국
-- **접수**: 2026-12-10 ~ 2026-12-30 (D-5)
+- **접수**: 2026-12-10 ~ 2026-12-30 (D-4)
 - **신청 대상**: 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -1654,13 +1654,13 @@ IoT가전개발및 데이터분석 수요기업 모집.pdf
 목록
 
 **첨부파일**:
-- [IoT가전개발및 데이터분석 수요기업 모집.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1iD2MGkEEsmN9hlqKPuCmAg25MgT8WRtgTosW2-3nFd8lWQ)
+- [IoT가전개발및 데이터분석 수요기업 모집.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1IuIS1yo1m86s-p0N76gWbr-vTJVYIfrHXMWFSddTBzI0PQ)
 
 ## 15. [영산대학교 창업보육센터 2026년 신규입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178453)
 
 - **기관**: 영산대학교 그린창업보육센터
 - 주관 민간 · 분야 시설ㆍ공간ㆍ보육 · 지역 경남
-- **접수**: 2026-07-07 ~ 2026-12-30 (D-5)
+- **접수**: 2026-07-07 ~ 2026-12-30 (D-4)
 - **신청 대상**: 대학생, 일반인, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -1780,15 +1780,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[공고] 2026년 영산대 그린창업보육센터 창업자 및 예비창업자 모집 안내.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1gWZ5310iWAhfrEkQvOqkzcAhXjHs2qY_zlkM9db9KJV10A)
-- [붙임1.영산대학교 그린창업보육센터 입주공간 내부사진.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1xoDMC4__VUXgZJlgDy-4EFsOnIoiPr2SMYlRfWN5ouxcCQ)
-- [붙임2.그린창업보육센터 평면도(4~6층).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1FYnUIECYqvhgZF2o626DarRydIxhr0rUf636ogzMAOr7VQ)
+- [[공고] 2026년 영산대 그린창업보육센터 창업자 및 예비창업자 모집 안내.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1RCjz_HEr2XIg7OrHhoxq0NKxkkarrCS7ZW5NxDyvd9PgaA)
+- [붙임1.영산대학교 그린창업보육센터 입주공간 내부사진.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1q4opFlWNs2JfphgWww-cYuyWQbm5HwVtyJ-Tw29OiYrcaw)
+- [붙임2.그린창업보육센터 평면도(4~6층).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1749uKzLoXRg4OU6JY1iK-8eB6Zjrq2ZpsJ-syhpLccNGOw)
 
 ## 16. [테스티파이 「2026 벤처브릿지 오픈이노베이션」 2회차 '아산의 기술에 더 큰 세상을 연결하다' 참가 기업 모집의 건](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180023)
 
 - **기관**: 알파브라더스
 - 주관 민간 · 분야 행사ㆍ네트워크 · 지역 전국
-- **접수**: 2026-12-22 ~ 2026-12-31 (D-6)
+- **접수**: 2026-12-22 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -1888,14 +1888,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026 벤처브릿지 오픈이노베이션 2회차 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1BkFTGRKB_5hcdneKwoKztnnGlJVrlFsnimUpqjc_ZqUAMQ)
-- [2026 벤처브릿지 오픈이노베이션 2회차 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1wEcGeCX6uoifhIFk0dNDe09arY5iFS4Pkt1D9cO16GrFGw)
+- [2026 벤처브릿지 오픈이노베이션 2회차 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v178hOfFE20Ca70zIjiqLelR8F0TdKL-G5MNx6u2tO-98Q5g)
+- [2026 벤처브릿지 오픈이노베이션 2회차 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v16H2bJLsNSxYR6Yw6fvlYzKRVQh-ZiZ8EJiap1nY9nSxkDg)
 
 ## 17. [26년 12월 스타트업 언론 홍보 지원사업 참가사 모집 공고(2차)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180020)
 
 - **기관**: 스타트업 데일리
 - 주관 민간 · 분야 사업화 · 지역 전국
-- **접수**: 2026-12-21 ~ 2026-12-31 (D-6)
+- **접수**: 2026-12-21 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -1990,14 +1990,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [언론 홍보 지원사업 안내문 및 보도문안 양식_온라인 접수_2026년.docx](https://www.k-startup.go.kr/afile/fileDownload/v1FnD-GVlTdlY-gJEFGuc_q4hRzAUAhkICYKLXyuv3c-wcVA)
-- [언론 홍보 지원사업 안내문 및 보도문안 양식_온라인 접수_2026년.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1M0Efzycnpjxo2kT3QYvFgaWtBxF82E29wJNOomRMf2Lozg)
+- [언론 홍보 지원사업 안내문 및 보도문안 양식_온라인 접수_2026년.docx](https://www.k-startup.go.kr/afile/fileDownload/v1NMFt3EezQXsOuXB2KvvPkTq-UMK9pEj-qat8j76_F8dgfA)
+- [언론 홍보 지원사업 안내문 및 보도문안 양식_온라인 접수_2026년.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1WoFgut4_EyqqkJxg2OtbLAbQvz8O7g40pndovOYCO1qCFg)
 
 ## 18. [스파크랩 에이전틱 AI 시대, 1인·소규모 팀 창업가를 위한 프로그램 SparkClaw 2기 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180016)
 
 - **기관**: (주)스파크랩
 - 주관 민간 · 분야 사업화 · 지역 전국
-- **접수**: 2026-12-07 ~ 2026-12-31 (D-6)
+- **접수**: 2026-12-07 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -2095,14 +2095,14 @@ K-Startup_스파크클로2기_포스터_대체텍스트.txt
 목록
 
 **첨부파일**:
-- [K-Startup_스파크클로2기_포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1VbjmO2H1mgguX0jdqYmEk0uIwR13m2RIBBl3yztsktPf5A)
-- [K-Startup_스파크클로2기_포스터_대체텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v1KaMduMjiIH1AyWpGNPY-ZM46lmMw_g0IDpkvKaObq5vm1A)
+- [K-Startup_스파크클로2기_포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1gjnxudFNdGTKk4KHr2-9v_e77NfggEB5lYHtgZGlnFQL9w)
+- [K-Startup_스파크클로2기_포스터_대체텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v1BKZqCN608IK64-sR7jVvyXD8lBU_PUKRA4I9O9gP_Lhx5A)
 
 ## 19. [2026 스타트업 언론홍보·미디어 콘텐츠 확산 지원사업 12월 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180010)
 
 - **기관**: 주식회사 다임
 - 주관 민간 · 분야 사업화 · 지역 전국
-- **접수**: 2026-12-17 ~ 2026-12-31 (D-6)
+- **접수**: 2026-12-17 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 7년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -2191,13 +2191,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026 스타트업 언론홍보·미디어 콘텐츠 확산 지원사업 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1uLG4IRGNZX0ThNYLHIWyqcmAOjqcw3rYFfklNQ7JoIInbw)
+- [2026 스타트업 언론홍보·미디어 콘텐츠 확산 지원사업 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Oif4zULy62Te6WaymVtqIAsY-I9yOUFtd7df4YOe1C3U7A)
 
 ## 20. [2027년 창원시 1인창조기업지원센터 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180003)
 
 - **기관**: (재)창원산업진흥원
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 경남
-- **접수**: 2026-12-15 ~ 2026-12-31 (D-6)
+- **접수**: 2026-12-15 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -2301,17 +2301,17 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임 4. 창업보육센터 운영 및 지원사업 통합관리지침(발췌, 제15조).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1c4CTyutwLmcxXzdbINGH_0i0-Rh7Rqc3dCfvqE0g8b2QFQ)
-- [붙임 3. 창업보육센터 운영요령(중소벤처기업부고시)(발췌본).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1qy8PxoWs-0LM_n-n9B9bCQu8q-FlpJbvTHcwflBdapHsKw)
-- [붙임 2. 센터 입주기업 선정평가표.hwp](https://www.k-startup.go.kr/afile/fileDownload/v19rCBBtFTVwqWcg4Y65UMl4A29iKPUxVAqSyq7GL2nOEMdQ)
-- [붙임 1. (예비)창업기업 센터 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1zn4uukn0CYgIojU4BjIpSV-Z4FrP8vyv3TtxDUr6yBTeCA)
-- [2027년 창원시 1인 창조기업 지원센터 운영 신규 입주자 모집.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1BhhOULvbh3xi3wRmrBugRxqm0-lFn8Z8gq86NmpyYAk4FA)
+- [붙임 4. 창업보육센터 운영 및 지원사업 통합관리지침(발췌, 제15조).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1NL_jIg6oncpw4sYOYqFDlCL2VTIQG5zPsVpLcxsVFiP9cw)
+- [붙임 3. 창업보육센터 운영요령(중소벤처기업부고시)(발췌본).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1uz18s7_Q-hQkcTsNlFcIzqcK7KQCieGtGNpsTgdAhcuwCA)
+- [붙임 2. 센터 입주기업 선정평가표.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1R5dt6NgJ5yfS5QAtijFjBbKbglIhdnEWO2JCU_kEkAuGDw)
+- [붙임 1. (예비)창업기업 센터 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1UtWHcz1oR1s0VdKCzGwwMw3NFZw7QlyEbqkIdwrYOFdG6Q)
+- [2027년 창원시 1인 창조기업 지원센터 운영 신규 입주자 모집.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1c4pL0AgxxaRgGK5hXDphyqhzjJAcXk97VGpPYaLlmvQYWg)
 
 ## 21. [2026년 특허출원·등록 비용 바우처 지원사업 19차(하반기 12차)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179996)
 
 - **기관**: (사)한국중소기업발전협회
 - 주관 민간 · 분야 사업화 · 지역 전국
-- **접수**: 2026-12-16 ~ 2026-12-31 (D-6)
+- **접수**: 2026-12-16 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -2396,15 +2396,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 19차 특허출원등록비용 지원사업 시행계획 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v13aDbNSIfVaHjDWZRMzUzJfEyvvvW01oyCXyhxVzJULbazQ)
-- [1. 2026년 특허출원·등록 비용 바우처 지원사업 참가신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v18CxU37q1SqhIfFLvurSb-Bo5QvUXM47UXDeVPHihTPRgUQ)
-- [2. 2026년 특허출원·등록 비용 바우처 지원사업 신청서_개인정보동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1OoJCwqbOWldkNc635f7Mk05edu7cppqYSx-Pe3j8_jJQmw)
+- [2026년 19차 특허출원등록비용 지원사업 시행계획 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1M13Y-at5WKPo1ETpjfmAXO0bschjYTQzvpQD1CezS80ZQQ)
+- [1. 2026년 특허출원·등록 비용 바우처 지원사업 참가신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1CdfyZzK5Mi4I6NCXxz8iF5p7h4nehzBH2rqebudqyzgODA)
+- [2. 2026년 특허출원·등록 비용 바우처 지원사업 신청서_개인정보동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1TB26VstycuPscjxm7cHxkQbCIL1XFTp41O2NOo4gGOXcxQ)
 
 ## 22. [(상시) 한전KDN 서울본부 창업지원공간 'KDN 이음밸리' 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179976)
 
 - **기관**: 한전KDN
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 전국
-- **접수**: 2026-12-09 ~ 2026-12-31 (D-6)
+- **접수**: 2026-12-09 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -2596,15 +2596,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1. 입주기업 상시 모집 공고(안).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1Q0Ik93oiCdjnHVBPCDetRj4WHi1quouSKuP86ez2Y6OZGw)
-- [입주기업 상시 모집 공고 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1h_i1gaNajEQVlIvWaJRfyzNJRyfN5xWOA-pYsjQNw6GbNw)
-- [입주기업 상시 모집 공고 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1qDaTnZhYLjPyuHdkEDicHbvdEFnK8wAxn4piyeSiiB0n5A)
+- [1. 입주기업 상시 모집 공고(안).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1o7dNuBy9Dq1aOpMphdq0vHqvySDc-8KfDp3vtMUMOPxrBw)
+- [입주기업 상시 모집 공고 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1J67PSvU1ugaG8NB0wSa4ltCiG_IAmf8aBv0inWuvdNFF8g)
+- [입주기업 상시 모집 공고 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1qq6kZ2NJ8Dx__-ZnFLJ4M-EB5qsJFdegbkZWU5Cr9ieIwQ)
 
 ## 23. [2027년 서울창업성장센터 운영사업 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179969)
 
 - **기관**: 키스트이노베이션
 - 주관 민간 · 분야 시설ㆍ공간ㆍ보육 · 지역 서울
-- **접수**: 2026-12-07 ~ 2026-12-31 (D-6)
+- **접수**: 2026-12-07 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 7년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -2741,18 +2741,18 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2027년 서울창업성장센터 운영사업 입주기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1nTSTsoSPb5ocjfsaIECAF0PkrKLFgLkteJN6pLQ8c7GWgA)
-- [첨부1. 개인 및 기업정보 수집‧이용‧제공 동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v19lzWHAJQ4GoYETrmaCOtbRZJmKoEPEeygRiNk-WCzIT-Sw)
-- [첨부2. 입주자격 요건 확인서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v16X4LbkMW6vU0lMTVS1k6Tlhqbs1Mf4_8BpHVG3x-Ma0l7w)
-- [첨부3. 기업 현황 및 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1z2HKy6iuhpyx4l_yAe5j6L0hN_TIowouFKgpLB38hPDIgQ)
-- [첨부4. 사업계획서(2027년 서울창업성장센터 운영사업)_참고용.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1CJf6hMZwY9utnQVB-P-OZP-kCExPqqS7UsrqyNYRctlX5g)
-- [첨부5. 입주공간 사진_참고용.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1TH_NqSFpUgdopa-WTF0Dsz9zelnxLA9VhK79cKXwE9FwTw)
+- [2027년 서울창업성장센터 운영사업 입주기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1B2QhbhHIMC0ZEUNJ9B3yYVWRPMEeYpnIlzZ_2wLWrPYgeA)
+- [첨부1. 개인 및 기업정보 수집‧이용‧제공 동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1KCSvQYHhy4fGT1uhkNV0NZUqesNWNPs6tmX4xbruKHvrMA)
+- [첨부2. 입주자격 요건 확인서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Mz9eA5QBcnoRfMTPB1uEdhSkt-9GwXrbzloCyRpzePDm9A)
+- [첨부3. 기업 현황 및 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1R7gNNibCldoFz0ijmPYVUKtPzd1cp5r1Z81Ukm5SBeKT3Q)
+- [첨부4. 사업계획서(2027년 서울창업성장센터 운영사업)_참고용.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1RRf4SwiZMBmqzZClWcO5-6QcdbmYKbhm3N-8flNfSGdarQ)
+- [첨부5. 입주공간 사진_참고용.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1swb9eCccKGtdnDqYULn43lYT486-VRBpXKlRRZ25tqOiyQ)
 
 ## 24. [2026년 한라대학교 창업보육센터 12월 신규입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179938)
 
 - **기관**: 한라대학교 창업보육센터
 - 주관 교육기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 강원
-- **접수**: 2026-12-01 ~ 2026-12-31 (D-6)
+- **접수**: 2026-12-01 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 일반기업, 1인 창조기업
 - **창업 기간**: 7년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -2859,13 +2859,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [한라대학교창업보육센터 입주신청서_202612.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1oTTRBkWTz674xlPWyiJNzIhZBkpxkus8t9YI1FXIxN7gBw)
+- [한라대학교창업보육센터 입주신청서_202612.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1ZHHUik-hIKp1J6gi3Z449ULDEf5dXAatHL0y55cwOztyzA)
 
 ## 25. [기술기반 성장유망기업 발굴 및 정부지원사업 연계 참여기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179937)
 
 - **기관**: (주)엠비즈플래닛 산하 혁신기술경영인증지원센터
 - 주관 민간 · 분야 사업화 · 지역 전국
-- **접수**: 2026-12-03 ~ 2026-12-31 (D-6)
+- **접수**: 2026-12-03 ~ 2026-12-31 (D-5)
 - **신청 대상**: 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -2976,14 +2976,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [기술기반 성장유망기업 발굴 및 정부지원사업 연계 참여기업 모집 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1EFvDnKCOJnIzOoXvd4GtD7uV6DX0UcijKXYRw15zjhGOjg)
-- [기술기반 성장유망기업 발굴 및 정부지원사업 연계 참여기업 모집.txt](https://www.k-startup.go.kr/afile/fileDownload/v1LqM_NfdVFtiNUpsGu6MhBN5P4Mein8_j7O1ksRFq5LXtzQ)
+- [기술기반 성장유망기업 발굴 및 정부지원사업 연계 참여기업 모집 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1CpZtPLL2UiL-_wnXxjYIfnT9RItI6NhO-eTGx7hBA8dBAg)
+- [기술기반 성장유망기업 발굴 및 정부지원사업 연계 참여기업 모집.txt](https://www.k-startup.go.kr/afile/fileDownload/v1kXTbwfcIj0Z1kuc4zXBti3urN_uN9met7G9sYfUF1B6kpA)
 
 ## 26. [2026년 12월 초기 창업기업 대상 벤처기업 인증 행정자문&전략 수립 기업모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179933)
 
 - **기관**: 박준범행정사사무소
 - 주관 민간 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
-- **접수**: 2026-12-01 ~ 2026-12-31 (D-6)
+- **접수**: 2026-12-01 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -3097,16 +3097,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v13nPTya554opo00v0kNIpqB9jk81XoGTcw_CKTwRuemMB_w)
-- [포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1QZTVAGRe0UBJZrf0TYZ3J-3fRWC6zH4bxh2aGe22CqmaEA)
-- [포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1E4LfvpT3oPIYF-oM_zWK-il1rvZFZ7OmcTCvotkqvdWPLQ)
-- [개인정보 수집‧이용 제공 동의서.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1qeyQ0g899VE4E5t1TBobwA6pHR1oBcUSYvE8cOXSypiO9w)
+- [공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1rWs5VZKc_b7zeUhH6ySiaqzC5vSCMwJcMT-Wku-EZ48fGg)
+- [포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1ojK3qPRp1qxQFekuWO7IooAYBsQbU4h0AYluHht77qTI0A)
+- [포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v10kkbENvAhc816V3hqUsHr27QugYabm_OTjTd6S9WMSOeWg)
+- [개인정보 수집‧이용 제공 동의서.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1FuirIwhBS1-0amp87uOYgetjmEHh6CIjM6IxzrUuwhVVYA)
 
 ## 27. [충북대학교 『글로벌(G)테크벤처센터(BI) 』 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179930)
 
 - **기관**: 충북대학교 글로벌(G)테크벤처센터
 - 주관 교육기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 충북
-- **접수**: 2026-12-01 ~ 2026-12-31 (D-6)
+- **접수**: 2026-12-01 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -3245,15 +3245,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1.(제출필수)_글로벌 G테크벤처센터 입주기업 요약서.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1W4KOPDBOxuY5y8oFmEBq4Z61gJaCKVhvbyL97qod_76jmw)
-- [2.(제출필수)_글로벌 G테크벤처센터 입주신청서(사업계획서 포함).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1PtQXTRLCHAM2sIQm7yGrvczExhnKn4YtGeR5_lXsrAtQXA)
-- [충북대학교 G테크벤처센터 입주기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1GZpyMFuxzeh5AopAe6MJTuMwUewvd_bJ5VrcczSXHtO2Tg)
+- [1.(제출필수)_글로벌 G테크벤처센터 입주기업 요약서.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1yRM4cpVPZYb4LpYGT4tO17oZqNcn-y_mo6wAT8xCMshvKQ)
+- [2.(제출필수)_글로벌 G테크벤처센터 입주신청서(사업계획서 포함).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1-6tvFUp-RCbRZKaSazwc96X6TTUjQE8DmqWcowg4xOL05w)
+- [충북대학교 G테크벤처센터 입주기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1ii7E479a6q6eg29kldnOMGUVwC-GcudlKZ3ZmfI0bmuLVw)
 
 ## 28. [2026 벤처확인 인증준비기업 맞춤형 무료 진단 지원사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179925)
 
 - **기관**: (주)엠비즈플래닛 산하 혁신기술경영인증지원센터
 - 주관 민간 · 분야 사업화 · 지역 전국
-- **접수**: 2026-12-01 ~ 2026-12-31 (D-6)
+- **접수**: 2026-12-01 ~ 2026-12-31 (D-5)
 - **신청 대상**: 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -3356,14 +3356,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026 벤처확인 인증준비기업 맞춤형 무료 진단 지원사업.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1DlTV0_0ZXR--KAzdYiJN7V-qwbBnBQXtssXDuogMiooB-w)
-- [2026 벤처확인 인증준비기업 맞춤형 무료 진단 지원사업.txt](https://www.k-startup.go.kr/afile/fileDownload/v1zxUvnol-YHnfvUZCn_NDJ5kAA3b6hRGWDVPN9T3rTmXiAw)
+- [2026 벤처확인 인증준비기업 맞춤형 무료 진단 지원사업.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1eJJbjz76keH7dlt54NpTCsaJG_z1ZFBxoxEHv2U2bfXuAQ)
+- [2026 벤처확인 인증준비기업 맞춤형 무료 진단 지원사업.txt](https://www.k-startup.go.kr/afile/fileDownload/v183T49t0sU9FuIJ4JcHp5YQwXVlrpide96qUA7_YCAxbwiQ)
 
 ## 29. [2026년「스마트제조창업 팩토리관」입주기업 추가 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179921)
 
 - **기관**: 충북테크노파크
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 충북
-- **접수**: 2026-12-01 ~ 2026-12-31 (D-6)
+- **접수**: 2026-12-01 ~ 2026-12-31 (D-5)
 - **신청 대상**: 일반기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -3460,14 +3460,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임 1. 2026년「스마트제조창업 팩토리관」입주기업 추가 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1gK_34GoHNmFWXz2UgtJCu2KbdPcoV5aKh_CljewonBwJsQ)
-- [붙임 2. 2026년「스마트제조창업 팩토리관」입주기업 추가 모집 공고_서식.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1wa2p2GKDaAcWDsLA0IVtG4hVTfBHjlgOSqGDw43zsrE5Pw)
+- [붙임 1. 2026년「스마트제조창업 팩토리관」입주기업 추가 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1_joafSrk_294OSGBp9yAVilGtZRmVT9hOFhwvyHdptFgVQ)
+- [붙임 2. 2026년「스마트제조창업 팩토리관」입주기업 추가 모집 공고_서식.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1el_crq8sswsPbBbGoA3Kc5-3Yvt2jfA9U0LRfBskZB55Ww)
 
 ## 30. [안양대학교 창업보육센터 2026년 하반기 신규 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179866)
 
 - **기관**: 안양대학교 창업보육센터
 - 주관 교육기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 경기
-- **접수**: 2026-11-23 ~ 2026-12-31 (D-6)
+- **접수**: 2026-11-23 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -3602,16 +3602,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [안양대학교 창업보육센터 입주신청서(2026).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1zbNA_WEhqrGZxSZsioqzDD46kNWi7psaqRbDYcMUSY4sPA)
-- [안양대학교 창업보육센터 개인정보 이용동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v15OzEXmm9c86auShr1gXJSscBYYq8r8cYOHBzN3qQ90mIHQ)
-- [안양대학교 창업보육센터 입주공간 사진(1506호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v18gCPXDlD9z2KrzyceQ3XMa3SWvLzcg1lLSlM3vlsmjhQew)
-- [안양대학교 창업보육센터 입주공간 사진(1507호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1g2rCWxM6nW1fDUso8xSMh9fbSi6Q3KehLSYBRFdrUb990A)
+- [안양대학교 창업보육센터 입주신청서(2026).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1sZhUN15UqRY5hhdHAMxYYJ-rKyo7DLgGjjwQ2x15UtVfdg)
+- [안양대학교 창업보육센터 개인정보 이용동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1zWvq5SyS_-Q9Q3XDwakxO3Nj3CaEeUeMRKvKVMhxq4YNpw)
+- [안양대학교 창업보육센터 입주공간 사진(1506호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1jHV_6m1ZaNS942DZsiEoAfs3KtUMWeGAqZ8VhB7cnbHJyQ)
+- [안양대학교 창업보육센터 입주공간 사진(1507호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1IwhElK5WjqvwWFn6LrMUNoHmziHZ8unkZJF7nCX1JMx0vg)
 
 ## 31. [강동구 청년해냄센터 취약분야 상시 컨설팅 12월 참가자 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179853)
 
 - **기관**: 강동구 청년해냄센터
 - 주관 공공기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
-- **접수**: 2026-11-20 ~ 2026-12-31 (D-6)
+- **접수**: 2026-11-20 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -3705,14 +3705,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [포스터_취약분야 상시 컨설팅_2026년.png](https://www.k-startup.go.kr/afile/fileDownload/v15iBqBfjblPqj1PxAF-K90dhKoECYmtHsNuDHVWNHF0ZFtw)
-- [포스터_취약분야 상시 컨설팅_2026년.txt](https://www.k-startup.go.kr/afile/fileDownload/v1qhsIJKFirezisb1U7VGQJXRSZGPnSipP3chNi-xko0mvgg)
+- [포스터_취약분야 상시 컨설팅_2026년.png](https://www.k-startup.go.kr/afile/fileDownload/v1hhQrDwHc_2lY-J4qyt3engi73UCYbZZvbZ8Kv4ZIcA92gQ)
+- [포스터_취약분야 상시 컨설팅_2026년.txt](https://www.k-startup.go.kr/afile/fileDownload/v1XKgRouzSrWBr5VdUg5J5TF6IJAU28_kkq68fLndLd3nV6A)
 
 ## 32. [2026년 청주미래누리터(공공지식산업센터) 입주기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179704)
 
 - **기관**: (사)한국산업진흥협회
 - 주관 민간 · 분야 시설ㆍ공간ㆍ보육 · 지역 충북
-- **접수**: 2026-11-04 ~ 2026-12-31 (D-6)
+- **접수**: 2026-11-04 ~ 2026-12-31 (D-5)
 - **신청 대상**: 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -3822,20 +3822,20 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 청주미래누리터 입주기업 모집공고_261103.pdf](https://www.k-startup.go.kr/afile/fileDownload/v18MufoAlfHffOCwrPCcRkjnFaeCkBZutkckcSS_9kXn1zpw)
-- [(양식)_청주지식산업센터_입주신청서 등.hwp](https://www.k-startup.go.kr/afile/fileDownload/v159DtZB5zGl0CywbMjKKgtMcNBOqqw2AXwrTnAS7cwnp5OA)
-- [101호.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1GdQeqAnCZ6xoHRCeUc7fG98NpCZfQ0sd8zin8KP7g8MfJQ)
-- [101.txt](https://www.k-startup.go.kr/afile/fileDownload/v1bCtFTN_Ug-9-5wVvgUE4RX3ijZ7y9wSrj5oGk5NqSk2-BA)
-- [102호.jpg](https://www.k-startup.go.kr/afile/fileDownload/v11BEie2mPv3DztKNWYox_NN3tARtwddwgJP4PzYQo33Knvw)
-- [102.txt](https://www.k-startup.go.kr/afile/fileDownload/v1Ef-Z9mPtTjQbg0XlkaUl4PgGCWK8H0bP_m3PxQqkxH8zAg)
-- [103호.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1WiUPJXitfOCbai7jGpiErtysm088j1NgQ7XC0LcmPGuXaQ)
-- [103.txt](https://www.k-startup.go.kr/afile/fileDownload/v1DQymWCqbW6oaSh_O-xbGzAbTkSDxzTUGDAI2c2ebU06R1w)
+- [2026년 청주미래누리터 입주기업 모집공고_261103.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1oTUSWU_BRDsSkOiKkkI0npcfkPYQtjLYYWIhVXZYIV0fbA)
+- [(양식)_청주지식산업센터_입주신청서 등.hwp](https://www.k-startup.go.kr/afile/fileDownload/v19R1ZMkkUXzOnx1wx-N8osYbJmexrfJh-am23GEqJ0ryATg)
+- [101호.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1BhI1F1eMESQ2_oBRB0UomdUC5eFZXs_eMsdYDp-8fITjwQ)
+- [101.txt](https://www.k-startup.go.kr/afile/fileDownload/v1jjv36ug55r9ICUkMnQtmL4JKCCSXWCXb5IE0jvlzs4B-Qw)
+- [102호.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1nb52jfOTSoO5Ic47zsVCWrWYIAx_9CckLM2xK6C3YM7tYA)
+- [102.txt](https://www.k-startup.go.kr/afile/fileDownload/v18JwD-UJaEKdNAWNc7-tsQuOhu_EyYwL42gs4mlgJGtLAZA)
+- [103호.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1ftg0X1usMCCMXuXNPc_Sk6vgGz_h3rD4o4yGN5zjDZejQw)
+- [103.txt](https://www.k-startup.go.kr/afile/fileDownload/v1UalfUkJCCL5YOzsaMTY_bYrjlDe01xkq4t2K0XQJrq3fnw)
 
 ## 33. [2026 대덕특구 딥테크 혁신성장 플랫폼(전략기술 발굴 및 매칭) (11/1 ~ 12/31)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179675)
 
 - **기관**: 연구개발특구진흥재단
 - 주관 공공기관 · 분야 사업화 · 지역 전국
-- **접수**: 2026-11-01 ~ 2026-12-31 (D-6)
+- **접수**: 2026-11-01 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -3919,14 +3919,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [딥테크혁신성장플랫폼_공공기술_11월~12월.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Ygpsj24fexndVHep-eLYydtPLCGdZpkDiEFx9rix4fAd7g)
-- [[붙임1] 기술수요조사서_양식.hwp](https://www.k-startup.go.kr/afile/fileDownload/v165SvGQobdkfu5BAMOl33mhyNDl5s5JvtxSNB_dMn-qmM0Q)
+- [딥테크혁신성장플랫폼_공공기술_11월~12월.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1GdZWdrPivgQ1Svr13SFA7voDqWTomzJ0vLENF4FeXF_UGg)
+- [[붙임1] 기술수요조사서_양식.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1wXDW-7sdGTFjHHiy8JjleyUwUHSg0ZwNc7Te_FGNsPeraw)
 
 ## 34. [글로벌 행사 운영 지원을 위한「아네스노트」컨퍼런스·강의 통역 이용권 지원(11월)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179618)
 
 - **기관**: 주식회사 팀제로코드
 - 주관 민간 · 분야 사업화 · 지역 전국
-- **접수**: 2026-10-26 ~ 2026-12-31 (D-6)
+- **접수**: 2026-10-26 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -4008,7 +4008,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 
 - **기관**: 와이앤아처 주식회사
 - 주관 민간 · 분야 판로ㆍ해외진출 · 지역 전국
-- **접수**: 2026-09-14 ~ 2026-12-31 (D-6)
+- **접수**: 2026-09-14 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -4105,13 +4105,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [포스터_BAN 포럼 지원_260914(QR 수정).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1mIDvPKNmIHKeMY5qF4BvesxlPIwVX5tZsOUiWezRhGCfCQ)
+- [포스터_BAN 포럼 지원_260914(QR 수정).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1a5-5pk0G7VOCrCaARx1KYvu-0a1aIclEZ2SvRx1f43NC5g)
 
 ## 36. [2026 하반기 스타트업·소상공인 언론홍보 무료 기사 배포 지원사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178990)
 
 - **기관**: (주)한국법률데이터
 - 주관 민간 · 분야 사업화 · 지역 전국
-- **접수**: 2026-08-26 ~ 2026-12-31 (D-6)
+- **접수**: 2026-08-26 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -4228,14 +4228,14 @@ e-news25 언론홍보지원.txt
 목록
 
 **첨부파일**:
-- [e-news25 언론홍보지원.png](https://www.k-startup.go.kr/afile/fileDownload/v1GMfKVBWmttZWlJ3KN3BWpSaWsDimCW-fXbA5HUHYmuCRcQ)
-- [e-news25 언론홍보지원.txt](https://www.k-startup.go.kr/afile/fileDownload/v1HdXRFki3QoM9pGC8m4FM43TfBva5l8-EKpcJY535s8iFtQ)
+- [e-news25 언론홍보지원.png](https://www.k-startup.go.kr/afile/fileDownload/v1iMdjd4C0Yhd6SwWiYOTtu17JP4ZcI-A0RsTr95xUIqvq-g)
+- [e-news25 언론홍보지원.txt](https://www.k-startup.go.kr/afile/fileDownload/v1Nc7SZJC7tSwo2uLxKulPyuUaY80wQ9DwaH3_tmRrjR52RA)
 
 ## 37. [한동 알럼나이 파운더스 - 한동대 출신 창업가를 찾습니다!](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178850)
 
 - **기관**: 포항연합기술지주 
 - 주관 민간 · 분야 행사ㆍ네트워크 · 지역 전국
-- **접수**: 2026-08-10 ~ 2026-12-31 (D-6)
+- **접수**: 2026-08-10 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -4324,14 +4324,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [한동알럼나이파운더스(a2).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Ra2HaPeLqhfmbSG5_k7GIY4ytBY2_vxaEeFIKAneShgTUA)
-- [한동알럼나이파운더스(a2)_링크추가.txt](https://www.k-startup.go.kr/afile/fileDownload/v1Pi8hR_DxkX6WejqQRi9cu6QoYEugCkizgrP1AIG9snzVJg)
+- [한동알럼나이파운더스(a2).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1CLu-3Lot2mqh1NSW3wXlGG0K4jcolYazG2NJD5Wwmimn0w)
+- [한동알럼나이파운더스(a2)_링크추가.txt](https://www.k-startup.go.kr/afile/fileDownload/v1Vcy3C5EGlEAYDdegrIuh2UsX4xyAUZf54QFuPVNeSS32dg)
 
 ## 38. [2026 명지전문대학 MJC 창업보육(Ⅰ)센터 신규 입주기업 상시모집 안내](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178835)
 
 - **기관**: 명지전문대학
 - 주관 교육기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 서울
-- **접수**: 2026-08-07 ~ 2026-12-31 (D-6)
+- **접수**: 2026-08-07 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -4462,17 +4462,17 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1. [공고문] 명지전문대학 창업보육센터 입주기업 모집(2026)_최종.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1roNZvrwS0EiADmNGiRi7o_DvMuL1o6weFwCUWMO-Fo3OIw)
-- [2. [명지전문대학] 창업보육센터_입주_신청서 및 사업계획서 양식 1부.hwp](https://www.k-startup.go.kr/afile/fileDownload/v162RK7ajSsBzfYRxsJ7mMcsy0AXlgBnKpXcS84nSDKPaarA)
-- [(포스터) 명지전문대학 창업보육센터 입주기업 상시모집.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1Re4f7V_F3o8jU-pnWdnIAvvOrpcnlW9_Q0TsETaSrRvDsQ)
-- [(포스터)명지전문대학 창업보육센터 입주기업 상시모집_텍스트.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1_pKXwkIujcx0J6BdWsJBV4E4atzVkK8wTSOrgYkNlJjf9Q)
-- [창업센터 공간사진.pdf](https://www.k-startup.go.kr/afile/fileDownload/v14v0kmtSYTlBrUf5_K-zMy1dW07i4tXvgWJ1vaHS_uaYFVA)
+- [1. [공고문] 명지전문대학 창업보육센터 입주기업 모집(2026)_최종.hwp](https://www.k-startup.go.kr/afile/fileDownload/v13tzv01p7IzQjB5lRpzbtwNvHueMYa8i5DLJ0J0QoivhrRQ)
+- [2. [명지전문대학] 창업보육센터_입주_신청서 및 사업계획서 양식 1부.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1r1jB9CdzaUgojFcmLhsuBThy7_RiJv6JucGd0r8nkSR3oQ)
+- [(포스터) 명지전문대학 창업보육센터 입주기업 상시모집.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1aQrdWLh6SDA69tkCGB4NjVSbI52p-i9KpzCYaXQOAzrFGQ)
+- [(포스터)명지전문대학 창업보육센터 입주기업 상시모집_텍스트.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1bGAVVxDjBWCtGh_Lr8gi1AGl947Z7Q5vRjIbNZRnfTnguA)
+- [창업센터 공간사진.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1n4vPE2_cegb2Wz-fcVA1D8zbxFlJ3aTsuOWT-sK1w-oN2A)
 
 ## 39. [안양대학교 창업보육센터 2026년 하반기 신규 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178527)
 
 - **기관**: 안양대학교 창업보육센터
 - 주관 교육기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 경기
-- **접수**: 2026-10-15 ~ 2026-12-31 (D-6)
+- **접수**: 2026-10-15 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -4607,16 +4607,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [안양대학교 창업보육센터 입주신청서(2026).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1jbqAQfRf4EpTNTmntJd5UUhfCObOU-iTcnFOGnwNbpvP6Q)
-- [안양대학교 창업보육센터 개인정보 이용동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1jCF_MXcX7Ij-CO_ZJDOqvXSjSDTn0pMt8Mz9jfi8uqkuLw)
-- [안양대학교 창업보육센터 입주공간 사진(1506호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1ccEeTm7C13rPs9aKix3xHNP54at1hGJK_VOr_0Ngmelg3w)
-- [안양대학교 창업보육센터 입주공간 사진(1507호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1d8LSZ9LZtYWcKazUxngXKR_HvOEoQTCN9VgY73CgU4X6tg)
+- [안양대학교 창업보육센터 입주신청서(2026).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1EeI2M6MJqvdL4Cftzr75Z9D1XokJgcl8HmHLm-AWv-zl4w)
+- [안양대학교 창업보육센터 개인정보 이용동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1xpMGrblAOLhA9LZr8rdHz5sYU4_eP_OHLwdV6mtioXuGLw)
+- [안양대학교 창업보육센터 입주공간 사진(1506호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1q-xAfdjFdqJdM0T2-4V6IOlEECCOOstz2QKIsBn9kXQbTw)
+- [안양대학교 창업보육센터 입주공간 사진(1507호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1PCkqczAimtaAUTjrf2t3XKVB_kP_M_AY8gx6gbVXuTxurA)
 
 ## 40. [제주창조경제혁신센터「상시매칭 오픈이노베이션 플랫폼」수요기업 및 스타트업 상시 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178489)
 
 - **기관**: 제주창조경제혁신센터
 - 주관 공공기관 · 분야 사업화 · 지역 전국
-- **접수**: 2026-07-01 ~ 2026-12-31 (D-6)
+- **접수**: 2026-07-01 ~ 2026-12-31 (D-5)
 - **신청 대상**: 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -4698,14 +4698,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[붙임] (포스터) 상시매칭 오픈이노베이션 플랫폼_최종.jpg](https://www.k-startup.go.kr/afile/fileDownload/v11iuCWu1GtrPYgBzPLKBDCQRMfkVHG6FQZGogd17jzpM-xg)
-- [[붙임] (포스터) 상시매칭 오픈이노베이션 플랫폼_최종.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1JOZ70BVTTd0H3f44vroxORmoQSBX9rZ9yWenntwNbQVSWA)
+- [[붙임] (포스터) 상시매칭 오픈이노베이션 플랫폼_최종.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1ZkJMKdb5lR8WBkSCDq_YJ44cm69w3NWFPGbJvEMNJnfpIA)
+- [[붙임] (포스터) 상시매칭 오픈이노베이션 플랫폼_최종.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1_quQlBJJ1WI7FYkJQJBbXgRdKVMGwZAuoU9aritUmpWd1w)
 
 ## 41. [2026년 서울 기후테크 기업 및 예비창업자를 위한 멘토링 지원사업 안내](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178445)
 
 - **기관**: 서울기후테크산업지원센터장
 - 주관 공공기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 서울
-- **접수**: 2026-07-07 ~ 2026-12-31 (D-6)
+- **접수**: 2026-07-07 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -4799,15 +4799,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1. 2026 서울기후테크산업지원센터 경영 및 기술컨설팅(멘토링) 안내문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1f7O5wnsVyeL25WYgqaUaA6ksutIAMo2k81-9I_3Bl4XnAg)
-- [2. 멘토링_신청서_(기업명)_(멘토성명)_(차수)_(신청일자26.mm.dd).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1OFGti0IVL_cuV7cMhH6DVd8hDvbxt4r5kiOQb8nES_gyfA)
-- [3. 시스템_정보활용_동의서(멘티).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1BaPTUxhmWS7xuI7-RFDMXNsf-IEgkiXobjrgvlkzxT-lWw)
+- [1. 2026 서울기후테크산업지원센터 경영 및 기술컨설팅(멘토링) 안내문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1oD3ngy7e2n5tvYWb91zmDzdccppVR7Jzwc5OLUTwIMngBw)
+- [2. 멘토링_신청서_(기업명)_(멘토성명)_(차수)_(신청일자26.mm.dd).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1DRqqLstB-kUnH_f3cJRreKhrRVWsQaLaPNdbOtVndvsqpg)
+- [3. 시스템_정보활용_동의서(멘티).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Lne73-xGuZ1R_X5v8SIyW3tkAh3PKbP5iZkgtAnfFvyy_Q)
 
 ## 42. [한국폴리텍Ⅱ대학 창업보육센터 입주기업 상시 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178214)
 
 - **기관**: 한국폴리텍Ⅱ대학 창업보육센터
 - 주관 교육기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 인천
-- **접수**: 2026-10-20 ~ 2026-12-31 (D-6)
+- **접수**: 2026-10-20 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -4925,15 +4925,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년도 한국폴리텍Ⅱ대학 창업보육센터 입주기업 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1urg-4mlSQW6470MbQauZTNw88FTbtnxaemgxL1VrW-aPVg)
-- [한국폴리텍Ⅱ대학 창업보육센터 신규입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1gQ0obfmkR4pVLk6aSS0pKJzRI3kw3IBl_6HsPH81rYcxHg)
-- [한국폴리텍Ⅱ대학 창업보육센터 내ㆍ외부 사진.pdf](https://www.k-startup.go.kr/afile/fileDownload/v16Pz5U0z0HpPzLPKg4tPM6Ef8MWE0L_6jvWL4Bnlk-EnnOA)
+- [2026년도 한국폴리텍Ⅱ대학 창업보육센터 입주기업 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1IY0It8hFokpdDngIU4Q7D0nTFibBEclZDxZfsAWEhCEHcw)
+- [한국폴리텍Ⅱ대학 창업보육센터 신규입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1WslH3X9vLDOvdyhHe9_svzy8n2ubTPvM2Y9WGLk4aHWvJg)
+- [한국폴리텍Ⅱ대학 창업보육센터 내ㆍ외부 사진.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1RDhfqJqHlOH5gLQMQ6Q7Yuwu98wlwIf2YK9q3ZAJZodIHw)
 
 ## 43. [서울창업허브 스타트업플러스 플랫폼 온라인 투자밋업 참가안내](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178113)
 
 - **기관**: 서울경제진흥원
 - 주관 공공기관 · 분야 사업화 · 지역 전국
-- **접수**: 2026-06-11 ~ 2026-12-31 (D-6)
+- **접수**: 2026-06-11 ~ 2026-12-31 (D-5)
 - **신청 대상**: 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -5019,13 +5019,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026 스타트업플러스 투자밋업 이용 매뉴얼.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1CJHruOzlgSUUmGEqt_Ye6VENt5WrEWy8H0Z42IpJs8Pr0g)
+- [2026 스타트업플러스 투자밋업 이용 매뉴얼.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1_dQQjw14XPw3M2zVlxxeH2lbWo7Ey5YqZ4z2e3NUSOFaow)
 
 ## 44. [정부지원 2026년 중소기업 AI 역량 강화 및 실무 자동화 교육생 모집 (인재키움 프리미엄)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178023)
 
 - **기관**: (주)메타코드에이치
 - 주관 민간 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
-- **접수**: 2026-06-08 ~ 2026-12-31 (D-6)
+- **접수**: 2026-06-08 ~ 2026-12-31 (D-5)
 - **신청 대상**: 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -5110,13 +5110,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[정부지원] 2026년 중소기업 AI 역량 강화 및 실무 자동화 교육생 모집 (인재키움 프리미엄).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1WGYIdyy_fNQgFRw7xK_k4xYMLByMuwDdNAcvKqV1DCIzRg)
+- [[정부지원] 2026년 중소기업 AI 역량 강화 및 실무 자동화 교육생 모집 (인재키움 프리미엄).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1XXhNSRaUx9kT2-ol76WZZ0jKVUUtDEBRCpUwfa6I2bOpow)
 
 ## 45. [2026년 경기 스타트업 아카데미 민간협력 프로그램 「링크업」 운영 제안 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178017)
 
 - **기관**: 경기도·경기도경제과학진흥원
 - 주관 공공기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 경기
-- **접수**: 2026-06-08 ~ 2026-12-31 (D-6)
+- **접수**: 2026-06-08 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학, 연구기관, 일반기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -5223,16 +5223,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [모집공고문_2026년 경기 스타트업 아카데미 민간협력 프로그램 「링크업」 운영 제안 모집공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1bB-9uxHO93RBqTRaZmb9FUVpq8ieaveriFU6hkwt5b0s9w)
-- [모집공고문_2026년 경기 스타트업 아카데미 민간협력 프로그램 「링크업」 운영 제안 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1DZTTiQ69meoiNvCOv6WX9gwOKA6RPGVF4vJyhCxyUTwfDQ)
-- [링크업 홍보물 최종.png](https://www.k-startup.go.kr/afile/fileDownload/v1dUz60u1aRAIO1rL2OMtY5OLIf1hKYcDhCl1bZ3yw15vfWQ)
-- [링크업 홍보물 최종.txt](https://www.k-startup.go.kr/afile/fileDownload/v1EgVZ_iFT7XQdO6786PfLxMX0wHJfB14W_dAjY3OQZDC_ww)
+- [모집공고문_2026년 경기 스타트업 아카데미 민간협력 프로그램 「링크업」 운영 제안 모집공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1bZKeYwyx29iWGOADDRzYcqQ_eDjHwOh53RwThDxpGc5vtA)
+- [모집공고문_2026년 경기 스타트업 아카데미 민간협력 프로그램 「링크업」 운영 제안 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1B6E_v8vbLoCaUZ1N0E848kElzMO420XB4hUSyJvXTMyGgQ)
+- [링크업 홍보물 최종.png](https://www.k-startup.go.kr/afile/fileDownload/v1B7hj53umVs2zviqlhmxELJrOfHPTECevFWC-37TQnpddhQ)
+- [링크업 홍보물 최종.txt](https://www.k-startup.go.kr/afile/fileDownload/v1XG9wDTmIRYrhEidh4ZmHD6KptnI6CTbBcmpsoQ4PvZoBeA)
 
 ## 46. [화성동탄2 인큐베이팅센터 및 스마트주차장 상가 임대공급 선착순 수의계약 공고(정착,창업형)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177970)
 
 - **기관**: 한국토지주택공사
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 경기
-- **접수**: 2026-06-05 ~ 2026-12-31 (D-6)
+- **접수**: 2026-06-05 ~ 2026-12-31 (D-5)
 - **신청 대상**: 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -5411,18 +5411,18 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_임대공급_수의계약_정정공고문(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1c9WNQTCaI_9bw3MGPIUssMi8VIrfUWu0BDD_-2zsKfjsPA)
-- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_임대공급_수의계약_정정공고문(정착·창업형).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1F1NFXGyWa9XkQfTdBwmPhPq-SPO5C4028WklPnEMF7guJA)
-- [붙임2_개인정보제공동의서_양식(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1a_M3WM8sG0iPdrbT3qciUsKhD9EKOgtYtYXxSi6-3oFr-Q)
-- [붙임2_사업계획서_양식(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1jg5Tr5l9FkVUcDRccmNM02qBTUkoyfzEYnDJEiScY6QcoQ)
-- [붙임2_입점신청서_양식(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1LPwH1jXrxktVMNlGaMgI-NEm5fm_MqTFDE9w8GTE27cCRQ)
-- [동탄2_인큐베이팅센터_상가_리플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1FiBMTxrrOHegZq1y_XP1GMTquOwdXSwFEF3J8egGYlY9_g)
+- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_임대공급_수의계약_정정공고문(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1K2GIkZpQoYRrMmEog_0ztzcGolf1KWeRnR1ptdHxbBFx8w)
+- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_임대공급_수의계약_정정공고문(정착·창업형).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1z0Nc_IJrMd59xkv0yMfNDAsQXASxUWxil7aOchhBdgaY9g)
+- [붙임2_개인정보제공동의서_양식(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1C-DOrBsqMfx1RsMeJDg41F0mOWVJWU8GN3AQI3H9o-gxNw)
+- [붙임2_사업계획서_양식(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1p4wkeA2BOx4GJaerIbGTN2ynM87P8Czv8bHfuBEDnvks3Q)
+- [붙임2_입점신청서_양식(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1d5NYnzlpFHrHYim8VaHhx0R6AijKjwE9WxfXeNjlerajKA)
+- [동탄2_인큐베이팅센터_상가_리플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1cinSmibVbm9z2ljDqNs41HNDwiFyTucR7hMrL8jQPAUp0A)
 
 ## 47. [화성동탄2 인큐베이팅센터 및 스마트주차장 상가 임대공급 선착순 수의계약 공고(일반형)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177957)
 
 - **기관**: 한국토지주택공사
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 경기
-- **접수**: 2026-06-05 ~ 2026-12-31 (D-6)
+- **접수**: 2026-06-05 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -5544,18 +5544,18 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_수의계약_정정공고문(일반형).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Zb9mcwz9WCGtLAz7VspAHgwm12JeaHvMTmXB-3uqxMD_9A)
-- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_수의계약_정정공고문(일반형).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1GF1tl4vIuf_j7zjFXD40ScgIDqkv45-P_IFhdaRe2GDPxQ)
-- [붙임2_입점신청서_양식(일반형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Xp0AUxN01054F_DEOppYC1-CDu439InAy4wXjs9jI5mxrw)
-- [붙임2_개인정보제공동의서_양식(일반형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1i77yRZsUaIPS3K9EQ4go6fgzWP0_Id0qlCdaVpj1YD7TXQ)
-- [동탄2_인큐베이팅센터_상가_리플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1gvD0MbE_DXiMJFUkVQSX9Eub-ips_3i2YfSw8XwC0_7_rw)
-- [동탄2_스마트주차장_팜플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1sxZlO9lFI1DvgFap_dene5g3QLw59IxbFw8uZQg8BaVHeQ)
+- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_수의계약_정정공고문(일반형).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Fv6QK7DAuYwR-3ZDOYVFw0gh5BJ5cf5f7pUOXLCP1x-SzQ)
+- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_수의계약_정정공고문(일반형).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1tJ14zCscbj73AW7zuokcv53-YujCL-V9Qfz1eWipwz3ZEA)
+- [붙임2_입점신청서_양식(일반형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v178YLTEjOKe2NMAPm8dPGc849woVzuL-9NedM3oLuMsi8yQ)
+- [붙임2_개인정보제공동의서_양식(일반형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1zxl3thbrF30J41nRSAdkMEO9yCph6VHGeditJCbqJ8k1ug)
+- [동탄2_인큐베이팅센터_상가_리플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1JgmnYKJZDTioRX8UGyzQbBA9FPyWEpVng5dFWQ8uznMPLg)
+- [동탄2_스마트주차장_팜플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1qWSCiRRuiIxXdIi5QJ011t0723Wq0uA1ikTXD_c6RSAcGw)
 
 ## 48. [경기도 중장년 최초 창업 지원 2026년 생애 최초 경영안정화 교육지원 사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177922)
 
 - **기관**: 경기도시장상권진흥원
 - 주관 공공기관 · 분야 창업교육 · 지역 전국
-- **접수**: 2026-05-22 ~ 2026-12-31 (D-6)
+- **접수**: 2026-05-22 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -5647,15 +5647,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년_생애_최초_경영안정화_교육지원_모집공고_및_신청서식_ver3.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1KIPBboR65py-MT3AoYWgS98gpDzFApBe9fQmV9di3L8LEw)
-- [[경기도 중장년 최초 창업 지원] 생애 최초 경영안정화 교육지원 인포그래픽.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1x-uapQH1J8CCiWt8-uTwzzl6PPsespVbmmApyUNI5dxPow)
-- [[경기도 중장년 최초 창업 지원] 생애 최초 경영안정화 교육지원 대체 텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v1uwPO6jO6zAt7iDMpWIvHSjAnqRdAsJFigu-PX6pi1FimBQ)
+- [2026년_생애_최초_경영안정화_교육지원_모집공고_및_신청서식_ver3.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1tKokwbLigjBG2mF-BVDOqGuNHivqXr5JE3MNeBT2nWU5wg)
+- [[경기도 중장년 최초 창업 지원] 생애 최초 경영안정화 교육지원 인포그래픽.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1XknTFSgvWHi53xW8B7uOvXoQ3Z7UUv72hMMqRfHMPot1Gw)
+- [[경기도 중장년 최초 창업 지원] 생애 최초 경영안정화 교육지원 대체 텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v1bWrvheI1RD4ZqqBfFFgyH6lEZk5Dk6nQp0yVbHYj-9fYdg)
 
 ## 49. [LH한국토지주택공사화성동탄2 인큐베이팅센터 업무시설 입점기업 임대공급 선착순 수의계약 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177844)
 
 - **기관**: 한국토지주택공사 경기남부지역본부
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 전국
-- **접수**: 2026-04-21 ~ 2026-12-31 (D-6)
+- **접수**: 2026-04-21 ~ 2026-12-31 (D-5)
 - **신청 대상**: 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 7년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -5766,18 +5766,18 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임1_인큐베이팅센터_업무시설_입점기업_수의계약_공고문(정정).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1YiaZuRiOQOsI3v8sKpRcbTzeUPpIkfnIjPkvUBC46Mnr5g)
-- [붙임2_인큐베이팅센터_업무시설_상세_임대조건(26.6월).pdf](https://www.k-startup.go.kr/afile/fileDownload/v17YwLKAm9Cb247QAI_J2vIRBzdPWjO2-vmFbXpHLBMVqrGQ)
-- [붙임3_임대신청서_서식_(기업부설연구소,연구개발전담부서용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1YDR8c-58X99tN838haakWjXC2_LsQCYkNYfKC7uRwY1b_Q)
-- [붙임3_임대신청서_서식_(창업기업용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v19rrRNMUGANScGeieU_kcEXVjP1rw3uw7TMNpkGHhy5mNgA)
-- [붙임3_개인정보_수집_및_이용_동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1ghF32JcO0nIP0wIprFMoTdf-_676bYPGcU14-qIy4QkM5w)
-- [동탄인큐베이팅센터_업무시설_팜플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1F365bWOLqujfAjOr4ZpDL9M_p6rolkjhzr0_C1qy9jVhww)
+- [붙임1_인큐베이팅센터_업무시설_입점기업_수의계약_공고문(정정).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1gOuWswwHQ_DWk6-mERWYMjObU2WxpvIucYQoNXKDIwH9HA)
+- [붙임2_인큐베이팅센터_업무시설_상세_임대조건(26.6월).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1mZVtqU4z3Pn9_lVfkf3hxEIJQD-CgPYdavzfYicoPjkU5Q)
+- [붙임3_임대신청서_서식_(기업부설연구소,연구개발전담부서용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1qVSW7dZ6kVitGljS6TzXRgUMUeOuAnQVCf_7vQemivHLnQ)
+- [붙임3_임대신청서_서식_(창업기업용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1V6JD7vxc-6ZXfxKioxmPNaVfYuVyp3VY8UWity4TzOryfQ)
+- [붙임3_개인정보_수집_및_이용_동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v14e7Lrjstwrr3MP7v2LcdH7AeyhiPSAIDopoAAze9ElloFA)
+- [동탄인큐베이팅센터_업무시설_팜플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1KemAfXuPTrgu7WNSgQcrl82c4zxFtnLjfTIpMwsLxdcX_Q)
 
 ## 50. [「한동대학교 제네시스랩」 스타트업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177837)
 
 - **기관**: 한동대학교 총장
 - 주관 교육기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 전국
-- **접수**: 2026-05-26 ~ 2026-12-31 (D-6)
+- **접수**: 2026-05-26 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -5927,16 +5927,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [한동대학교 제네시스랩 스타트업 입주 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v15jXGvzMRoA4Z3V4jpu1Ymzcy_5377mJHjjqB09pXqiFnow)
-- [한동대학교 제네시스랩 스타트업 입주 모집 공고.docx](https://www.k-startup.go.kr/afile/fileDownload/v1mE1UKEJSSIm9GmGZvvVEhk8US9CZBau3Ye1oDhkqdbr9rg)
-- [한동대학교 제네시스랩 입주신청서 (양식) (2).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1ebOCD59XlW1BoeYDXoIz__Iy2lN-EuCCKP52XBnPi0jkzA)
-- [제네시스랩 층별 주요 시설 안내.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1nG0-ln64c7yWUf-NBMtkilpDaWGHsScQpBpJkc0qFXNS7Q)
+- [한동대학교 제네시스랩 스타트업 입주 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1p-UvbBF2dcfeMtu6e7yTv7yZIg4WocraJ7GJeUTXXi2pIA)
+- [한동대학교 제네시스랩 스타트업 입주 모집 공고.docx](https://www.k-startup.go.kr/afile/fileDownload/v1Xpcjz0zlNqgkRlycL_uBIQh5GZgacrZwzzvFwzULOWn4SQ)
+- [한동대학교 제네시스랩 입주신청서 (양식) (2).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1csYB8HomiQAaeQCBest7GV2zm_Hxu9imNmWAEjXO6uwtXw)
+- [제네시스랩 층별 주요 시설 안내.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v18XAACThJaXjZZqoiANZp-GBxahqIBlhVCQbHjgW_DQ-POw)
 
 ## 51. [2026년 스타트업-중견/대기업 비즈니스 매칭 및 홍보 지원 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177432)
 
 - **기관**: 룩픽
 - 주관 민간 · 분야 판로ㆍ해외진출 · 지역 전국
-- **접수**: 2026-07-19 ~ 2026-12-31 (D-6)
+- **접수**: 2026-07-19 ~ 2026-12-31 (D-5)
 - **신청 대상**: 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -6024,13 +6024,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1JEFDgpZP6oyock1G0KeFMWDc9Ntyh-_aScZ--YiJ-H9Rkg)
+- [공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1kP4gWzQBnOpFx9x6Yy1USPIffeN9HXOQUF4f3OJ1JqwFxQ)
 
 ## 52. [남서울대학교 창업보육센터 입주기업 모집(천안소재)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177357)
 
 - **기관**: 남서울대학교 창업보육센터
 - 주관 교육기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 충남
-- **접수**: 2026-04-27 ~ 2026-12-31 (D-6)
+- **접수**: 2026-04-27 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -6138,16 +6138,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [첨부1 입주신청서(기창업자용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1sPEdsF7w_7wQf5Vb3sqmKrYuVsxdVz_JmgIui8gzizMRaw)
-- [첨부2 입주신청서(예비창업자용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Mqp9EcwIMvoNz8Kx5EZGx4twNxyn7_0rqWfReLS8OLB_mQ)
-- [첨부3 창업보육센터 입주기업 모집공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Ln5H5wcUh_vFlNDf6vR66w6yVNevHfxPq3_wSw7mcJIHtQ)
-- [[사진] 남서울대학교 창업보육센터 보육실.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1sI4evv2QVDpcxVbjjXMVGL9OP8pY19JDwJudSA7NZFFPLQ)
+- [첨부1 입주신청서(기창업자용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1CGeqyGwKIThYbVZaV5Lx3UwZTHmUnoaY-7ffbOJWa6MxQw)
+- [첨부2 입주신청서(예비창업자용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1NMjgZSu75546VHje3SbS5q84wJgGOu-2xO4nlh4TCkleUA)
+- [첨부3 창업보육센터 입주기업 모집공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Q2hP8-lXIQBLaDym8d0n2ekEFeZahm2EoSIxjdQeKHvX6Q)
+- [[사진] 남서울대학교 창업보육센터 보육실.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1vP9lq7eZoTrR5hZEsF68PnF-QQO0rSne2qPDLP4s65D5jw)
 
 ## 53. [2026년 스타트업  원스톱 지원센터 참여기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177328)
 
 - **기관**: 중소벤처기업부장관
 - 주관 공공기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
-- **접수**: 2026-04-22 ~ 2026-12-31 (D-6)
+- **접수**: 2026-04-22 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -6239,14 +6239,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 스타트업 원스톱 지원센터 공고문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1mGSQfsTe64FVTpWX9ML4svyabBXOf3fhYwYYBE1HBV82QQ)
-- [2026년 스타트업 원스톱 지원센터 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1BbEj9tjIs3dz7wghhRSUMU-NgeLp3EQ4PgbIruOhcQJhBw)
+- [2026년 스타트업 원스톱 지원센터 공고문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1EekW-k33YiAhX_IwsIMEjpp_NbhfEkMiDwkxV7-lf4eQ4g)
+- [2026년 스타트업 원스톱 지원센터 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1o_W89OeJJpyGtvqA5FLCruAJdfpR8XjVKJokkOvAVLAv7Q)
 
 ## 54. [충주 바이오헬스산업 협의체  회원 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177275)
 
 - **기관**: (재)충북과학기술혁신원장
 - 주관 공공기관 · 분야 행사ㆍ네트워크 · 지역 전국
-- **접수**: 2026-04-17 ~ 2026-12-31 (D-6)
+- **접수**: 2026-04-17 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -6327,14 +6327,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임. 모집공고문(충주 바이오헬스산업 협의체 회원 모집 공고).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1p0Plk3iCjdkMH-YxUrrIzCRFY3bhck14AaSbLjJOHksmnA)
-- [붙임. 모집공고문(충주 바이오헬스산업 협의체 회원 모집 공고).pdf](https://www.k-startup.go.kr/afile/fileDownload/v133KR2X9YLN1Lcn9JwbShWqQudsogqvcPoFgmMllfV9f2Ug)
+- [붙임. 모집공고문(충주 바이오헬스산업 협의체 회원 모집 공고).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1LIXLKrtbLumfMMJ0cOvFKvKhGjflfJ-Dgk9uOYog7_gatw)
+- [붙임. 모집공고문(충주 바이오헬스산업 협의체 회원 모집 공고).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1xXaCrqFYsVA7x0Dbi9g8XAd2PYgZ2LTEclRrIvsqhF4UBg)
 
 ## 55. [2026년 보건의료빅데이터 창업 인큐베이팅 랩 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177072)
 
 - **기관**: 건강보험심사평가원
 - 주관 공공기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
-- **접수**: 2026-04-06 ~ 2026-12-31 (D-6)
+- **접수**: 2026-04-06 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -6411,13 +6411,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [보건의료빅데이터 창업 인큐베이팅 랩_리플릿.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1QlPluKLhdHy1JNWyWNOO8vhlzl8MXgIAIPH6K2bMzWxIbA)
+- [보건의료빅데이터 창업 인큐베이팅 랩_리플릿.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1wAYPmWByOQlXhM42WRSg_ShTza2ppQChB9tf8vTN2KtEDQ)
 
 ## 56. [2026년 노동아카데미(무료교육) 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177060)
 
 - **기관**: 대구노동권익센터
 - 주관 민간 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 대구
-- **접수**: 2026-04-03 ~ 2026-12-31 (D-6)
+- **접수**: 2026-04-03 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -6500,15 +6500,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026 노동아카데미 모집안내.png](https://www.k-startup.go.kr/afile/fileDownload/v1f3Gv-wi1fOwU3npYBQG-o0YdsSA5sZjG0CqG_WhE6-_RKw)
-- [2026 노동아카데미 모집안내.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1HI8rGEq_dDaPN0BCejVkAbacxSdt_XGDTkzZi3Akkob5_Q)
-- [2026 노동아카데미 신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1b5bOlth5vTbp8kVtB7ILsg4zHOImXPV4NT0g5NvwbG8wmQ)
+- [2026 노동아카데미 모집안내.png](https://www.k-startup.go.kr/afile/fileDownload/v1s-LqjE09uGXfqbZDJ-ogmaO3JuteWWz4OxUZZHP41TbcTw)
+- [2026 노동아카데미 모집안내.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1R9pjwUGT-BsqyqPzrMc9N9RcrBRvoOLAsoS8MZKZ6IGEKw)
+- [2026 노동아카데미 신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v12U5s5G_sn-T3fuXLsDVvLMn0bFbEWNu_Sf0vamA-_d-l0Q)
 
 ## 57. [2026년 『창창 창업 멘토단 운영사업』 참여 창업가 모집(상시멘토링 모집)  공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176978)
 
 - **기관**: (재)창원산업진흥원
 - 주관 공공기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 경남
-- **접수**: 2026-03-18 ~ 2026-12-31 (D-6)
+- **접수**: 2026-03-18 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -6585,14 +6585,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 창창 창업 멘토단 운영사업 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1OZ88bjuDXvl2V_0Akh0ksCGMDPUeOeN3xPWDhQhVYc85yw)
-- [신청서_창창 창업 멘토단 운영사업.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1BO1iJjRXWoCGdM99-Mw2gpLYHVhNQGWrLiwUl85us-FVdw)
+- [2026년 창창 창업 멘토단 운영사업 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1fdGpIfcaLXDwPO0-F3ZAA-5-KMBxTVgGPWUAb9elMU2Www)
+- [신청서_창창 창업 멘토단 운영사업.hwp](https://www.k-startup.go.kr/afile/fileDownload/v12JdplAayfyXFStZfEaWVyY-4AtqMD8eCNUr4-ffMojpB4w)
 
 ## 58. [부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176953)
 
 - **기관**: (사)부산경영자총협회
 - 주관 민간 · 분야 사업화 · 지역 부산
-- **접수**: 2026-03-17 ~ 2026-12-31 (D-6)
+- **접수**: 2026-03-17 ~ 2026-12-31 (D-5)
 - **신청 대상**: 일반기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하
@@ -6683,15 +6683,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[공고문] 부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1SKvTWAw9S0fGh1XjtEeFRoz7hqbzGoDYUTs9aVTYRDkbmQ)
-- [부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v11vxmWNpA8n5fxWmTxHvNoZZXASStbHml6ohEPsnqSzJG3Q)
-- [부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업 포스터.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1ApnH_gkG0V1KQ8TE5EVR0Y_5-Bf1ZOwF83Acjh6QKxxi5w)
+- [[공고문] 부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1-acYLJXOMq9j4g7tiTHBFdcxX3NPWZRhMssIwJDMnYb2cg)
+- [부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1foGL5OHIh937Xmfi6xU_on5ER4dv5aY2C4fFAzV2t7FiSQ)
+- [부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업 포스터.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v14lpRuIHLqtmtNA-Dz6kXuoAkqxUXHtON30Z-xP1VXIG1Sw)
 
 ## 59. [2026년도 찾아가는 노무서비스 지원(방문) 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176952)
 
 - **기관**: 대구노동권익센터
 - 주관 민간 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 대구
-- **접수**: 2026-03-30 ~ 2026-12-31 (D-6)
+- **접수**: 2026-03-30 ~ 2026-12-31 (D-5)
 - **신청 대상**: 일반기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -6774,14 +6774,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(공고문) 찾아가는 노무서비스 지원.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1BKOmPUmXRgtjfLG_5yzEI1jBCaXS_z8l7xN7NNru3TvHOQ)
-- [(서식) 찾아가는 노무서비스 지원.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1RS_CwIT-gzYd5wZj2sFQl1M3wtYidbX03pQrqxA7pAtlfw)
+- [(공고문) 찾아가는 노무서비스 지원.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1kdhI8vVQC9vaIgB_Rs-YUOzgy2-UDOW8ei6qPI01BsJiBw)
+- [(서식) 찾아가는 노무서비스 지원.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1AjPOUhgvAqw0cxcPjvvNj2UK23DKfVl5rojep-WbQ0jIvg)
 
 ## 60. [2026년 소상공인 투자연계 지원사업 립스 프로그램 참여 소상공인 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176940)
 
 - **기관**: 소상공인시장진흥공단
 - 주관 공공기관 · 분야 사업화 · 지역 전국
-- **접수**: 2026-03-27 ~ 2026-12-31 (D-6)
+- **접수**: 2026-03-27 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -6865,15 +6865,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[별첨] 2026년 립스(LIPS) 운영사 현황.hwp](https://www.k-startup.go.kr/afile/fileDownload/v128r0bnUNZ5qFZXqY9ixssRUAQ8iadPW_Meb7T0YiQBKeyA)
-- [2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1D08npxgJsFf0L6QWWMm7dc5WxU2i5ZDMKrefqw5rTtE3OA)
-- [[서식] LIPS 프로그램 운영사 투자제안서 및 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v19Qg38gZTVTrwteOpZNwfkVz5fyJui7ATTKmZYcqizX2amA)
+- [[별첨] 2026년 립스(LIPS) 운영사 현황.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1qaEh0y5ZS2KrE_p7MqS1_jE8q5OuBvEC14133nC7HwRpmQ)
+- [2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v10xiAQqmHdnXy1GYAAyNIURynVI8R83j0FpJYYpAu-2MeEQ)
+- [[서식] LIPS 프로그램 운영사 투자제안서 및 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v174-h8vlKLrSqy7b0iYR_Xyr5L_Pu_aVLpjmEjfioNcTrvw)
 
 ## 61. [종로여성인력개발센터 2026년 청년일자리도약장려금 참여기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176856)
 
 - **기관**: (사)여성중앙회 종로여성인력개발센터
 - 주관 민간 · 분야 인력 · 지역 서울
-- **접수**: 2026-03-24 ~ 2026-12-31 (D-6)
+- **접수**: 2026-03-24 ~ 2026-12-31 (D-5)
 - **신청 대상**: 일반기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하
@@ -6981,15 +6981,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[웹포스터] 종로여성인력개발센터 청년일자리도약장려금.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1258nesJQTYPmPYVXHX9GiKenoosMppo__wgVSVaqOeEtaQ)
-- [[웹포스터] 종로여성인력개발센터 청년일자리도약장려금.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1f_St6PGasxoli7rugY136qJlj50qhGwDozLPluw_KY7Pqw)
-- [[첨부] 청년일자리도약장려금 사업 참여 신청 안내문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1zDDtvOlp5MRtwHRcBt6i4M_ndI_kQfo1Y9VBqXbG1tbRTg)
+- [[웹포스터] 종로여성인력개발센터 청년일자리도약장려금.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1qCKS18Bo6h-wcNGB08epvF-NICz-E17MGlAm_T1UuIzqrA)
+- [[웹포스터] 종로여성인력개발센터 청년일자리도약장려금.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Xll7CuDTUEf7RT1FNByAmMEd5dNCYFPUBjiNjU-LvN-RTA)
+- [[첨부] 청년일자리도약장려금 사업 참여 신청 안내문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1wD1UJ1iGb3_y1Kxt4Zmld7U4BWDjX2UGvTeUTKL_MXoSPQ)
 
 ## 62. [2026년 판교테크노밸리 입주기업 임대보증금 지원사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176855)
 
 - **기관**: (재)경기도경제과학진흥원
 - 주관 공공기관 · 분야 융자ㆍ보증 · 지역 경기
-- **접수**: 2026-03-18 ~ 2026-12-31 (D-6)
+- **접수**: 2026-03-18 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하
@@ -7099,17 +7099,17 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1. 판교테크노밸리 임대보증금 지원사업 공고문(2026).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Z6gYRqnrfYCQA6xQpLkrZ-F3KxEdBTAlUNsQbSJANCgnGw)
-- [2. 판교테크노밸리 임대보증금 지원사업 협약서(2026).pdf](https://www.k-startup.go.kr/afile/fileDownload/v15WyvazHOXcV_4ciw3FYrTgqow284Ajqx50hW8GGgogKKnQ)
-- [3. 판교테크노밸리 임대보증금 지원사업 신청서 및 동의서(2026).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1wRLdod5cOtkJxs7Pq-C-7bNpwrPuTpFdO5GhqBz0k2h7Eg)
-- [[크기변환]판교테크노밸리 임대보증금 지원사업 포스터(2026).jpg](https://www.k-startup.go.kr/afile/fileDownload/v1jZren3oLXElDZrtk-eveiRhy1w6jq_uas-CZmNoQhQpwAw)
-- [2026년 판교테크노밸리 입주기업 임대보증금 지원사업.txt](https://www.k-startup.go.kr/afile/fileDownload/v1D1-SPoVK_BYq4ODDPx8gThSXb50eGlgkTEqX8XIGZqDn7g)
+- [1. 판교테크노밸리 임대보증금 지원사업 공고문(2026).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1VcDpaNLMxM9AMcsbMf2UFYc60a9nxF3enkEBk9ZR_2pIiQ)
+- [2. 판교테크노밸리 임대보증금 지원사업 협약서(2026).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1_6Muhr8lV-NKQUmE4_cf0aivF1N58enps5oqFGMel8Q61A)
+- [3. 판교테크노밸리 임대보증금 지원사업 신청서 및 동의서(2026).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1EWjf0FZ97vv_J6Ovsqgm-_XZf_k5d_tFiFWdrJdbciuBtg)
+- [[크기변환]판교테크노밸리 임대보증금 지원사업 포스터(2026).jpg](https://www.k-startup.go.kr/afile/fileDownload/v1FlTFyRSQikA0d2e9o0_q5niNE-5Ito8zIQw9i1rHs1itbA)
+- [2026년 판교테크노밸리 입주기업 임대보증금 지원사업.txt](https://www.k-startup.go.kr/afile/fileDownload/v1lLplrQepYSO8dpD_TADHoLgZLg6TsUAkoTpteWZTIG1ATA)
 
 ## 63. [창원시 벤처투자 『매칭&피칭데이』참여기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176810)
 
 - **기관**: (재)창원산업진흥원장
 - 주관 공공기관 · 분야 행사ㆍ네트워크 · 지역 경남
-- **접수**: 2026-03-20 ~ 2026-12-31 (D-6)
+- **접수**: 2026-03-20 ~ 2026-12-31 (D-5)
 - **신청 대상**: 일반기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -7193,14 +7193,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1. 매칭&피칭데이 참여기업 모집공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1pIk_MYHyGMWQw01iz2qErO9L4dcuNWahrr6GPymmSBdxNQ)
-- [붙임. 참가신청서 양식(매칭&피칭데이).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1LTyLadsRZY7agZIxt5K3XWuLlSuCPa6CUF3xg3zxrZDlDQ)
+- [1. 매칭&피칭데이 참여기업 모집공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v10GAQUSOxYuPKlp6gD_5ugD0oOqyQE2uC1aV3MmfG4MkbVA)
+- [붙임. 참가신청서 양식(매칭&피칭데이).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1r2rBA1V6hJcOoX17AJLndrqMc7UEtYSGyDAVQTYKr7y6Xw)
 
 ## 64. [2026년 기술컨설팅 지원사업(서울 스타트업 Tech trade-on 프로그램) 참여기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176741)
 
 - **기관**: 키스트이노베이션
 - 주관 민간 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 서울
-- **접수**: 2026-03-16 ~ 2026-12-31 (D-6)
+- **접수**: 2026-03-16 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 7년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -7284,13 +7284,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 서울 스타트업 Tech trade-on 기술컨설팅 지원사업 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1HuYlLwuNbnEaq25TKPJRPECuXc9Ykp-Cu99VBKkKu3mB0g)
+- [2026년 서울 스타트업 Tech trade-on 기술컨설팅 지원사업 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1SMG0p_-ilWxuiKnGjUSbJsP6_QhWLuBIOalFUOWhl8D30g)
 
 ## 65. [2026년 기술이전 지원사업 (서울 Tech trade-on 프로그램) 참여기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176739)
 
 - **기관**: 키스트이노베이션
 - 주관 민간 · 분야 사업화 · 지역 서울
-- **접수**: 2026-03-16 ~ 2026-12-31 (D-6)
+- **접수**: 2026-03-16 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 7년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -7381,13 +7381,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 서울 스타트업 Tech trade-on 기술이전 지원사업 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1N9VBPj-JvrA6I64sLw4H8uLdPNCd-0yPCxChbqmF6WbSxw)
+- [2026년 서울 스타트업 Tech trade-on 기술이전 지원사업 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v16RUzgRt1F6Bq6fbNFgzhv-E0qRsiPP9LLHaZx3gfnsg7BA)
 
 ## 66. [한남대학교 캠퍼스혁신파크 산학연혁신허브 입점기업 모집 공고(A동 교차지원 허용)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176566)
 
 - **기관**: 한국토지주택공사
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 대전
-- **접수**: 2026-06-26 ~ 2026-12-31 (D-6)
+- **접수**: 2026-06-26 ~ 2026-12-31 (D-5)
 - **신청 대상**: 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -7488,15 +7488,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [한남대캠퍼스혁신파크상시모집공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1BbohwRc4WBGCpyv1_dI8b0_HCDZKBRjn4W57D5i1o5GMag)
-- [(제출서류)임대신청서및사업계획서 (1).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1I04OmyJugnwl-7XjN2femMDqufubAm-GO7YfpdkAv4IVcg)
-- [공급호실세부내역(총28실).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1AKGQHSUPuyV8Qd4Qm9pnYhuu_Qi58MpFjyJaR1AqSlIlyQ)
+- [한남대캠퍼스혁신파크상시모집공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1S9pl9r9SJ1PlWSnzhl9_JqfoAE5GaxImTLLeC0lQ9HZ-tg)
+- [(제출서류)임대신청서및사업계획서 (1).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1Q15ZkWIYzhhESlQOCJm7g-p-M4zNugF6EnXaxxU0zI-ZAQ)
+- [공급호실세부내역(총28실).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1ScGAdWLH_fOKqcgsdybTaXhJpo2EBiGL8pvG6PjSnF0gLA)
 
 ## 67. [2026년 부산AI실증지원센터 고성능  컴퓨터 이용 지원사업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176563)
 
 - **기관**: (재)부산정보산업진흥원
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 부산
-- **접수**: 2026-03-06 ~ 2026-12-31 (D-6)
+- **접수**: 2026-03-06 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -7582,15 +7582,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[모집공고] 고성능 컴퓨터(HPC) 이용 지원사업.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1OT-WVJgYpBujctUoIphnUV1IjlHfpSkISvuf3Kza2NuOfg)
-- [[포스터] 고성능 컴퓨터 이용 지원사업.png](https://www.k-startup.go.kr/afile/fileDownload/v1dx17E_3KN8c-jZv-XbnLvfZVe3SDEm122NrSug5WhbgJyA)
-- [[포스터] 고성능 컴퓨터 이용 지원사업.txt](https://www.k-startup.go.kr/afile/fileDownload/v1mDPdkJX36Y5n8-X221MHWZtn-U-Yu75_XaRbQCIaW_0V1w)
+- [[모집공고] 고성능 컴퓨터(HPC) 이용 지원사업.hwp](https://www.k-startup.go.kr/afile/fileDownload/v15BuB6ZRUr70L4tCyOENczSbDtUVlsUnBUIXL7vdTHoisDg)
+- [[포스터] 고성능 컴퓨터 이용 지원사업.png](https://www.k-startup.go.kr/afile/fileDownload/v1SbTXuxw9NqhjUAzOU031oAdRwiXy8NMtTHZXCUPSXM3W-Q)
+- [[포스터] 고성능 컴퓨터 이용 지원사업.txt](https://www.k-startup.go.kr/afile/fileDownload/v1-Ft6fZsEFuVY-vCSSJ9fFV02RwQEAZ7L0U0dTmKbvvnHuA)
 
 ## 68. [『글로벌 교류·투자유치 지원사업』2026년 자율형 프로그램 참가 기업 모집 정정 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176497)
 
 - **기관**: (재)부산기술창업투자원
 - 주관 공공기관 · 분야 글로벌 · 지역 부산
-- **접수**: 2026-07-15 ~ 2026-12-31 (D-6)
+- **접수**: 2026-07-15 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -7692,14 +7692,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [『글로벌교류투자유치지원사업』 자율형 프로그램 참가기업 모집 공고 및 신청서식(안)_26년 정정 (1).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1KdWhyokn7acauIevioIrU01BKwEwZ4t2O9ty0iVH5rVOkA)
-- [『글로벌교류투자유치지원사업』 자율형 프로그램 참가기업 모집 공고 및 신청서식(안)_26년 정정 (1).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1DmHM4hg_o0Sp4cgplcMVDkrF-6fVq7U-5Rkjs3W6PKOjXQ)
+- [『글로벌교류투자유치지원사업』 자율형 프로그램 참가기업 모집 공고 및 신청서식(안)_26년 정정 (1).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1CZRMGNPz_Gr50BMJ3pxuL2oxkuuQe1wtyd-G4xBG0h9KWw)
+- [『글로벌교류투자유치지원사업』 자율형 프로그램 참가기업 모집 공고 및 신청서식(안)_26년 정정 (1).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1ztx8avBsdFBV63mFiVMCzmtHn8M11_3O1KMOgsX-WS0mbw)
 
 ## 69. [2026년 3D프린팅 전문기술 활용지원 사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176442)
 
 - **기관**: 3D프린팅혁신성장센터
 - 주관 민간 · 분야 기술개발(R&amp;D) · 지역 전국
-- **접수**: 2026-01-01 ~ 2026-12-31 (D-6)
+- **접수**: 2026-01-01 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -7793,13 +7793,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[공고문] '26년 3D-FAB3D프린팅 전문기술 활용지원 기업 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1vD7JNBRYnyHNwC9JnQiIwACyNq_Ygmz0WuOe3HUZ-paBEg)
+- [[공고문] '26년 3D-FAB3D프린팅 전문기술 활용지원 기업 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1QrifJH3tpgzXtO9_aabPf5mFjkOTlYDTl0SnXG4IUCfCOg)
 
 ## 70. [경기경영자총협회 26년 청년일자리도약장려금 사업 참여 기업 모집 안내](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176224)
 
 - **기관**: (사)경기경영자총협회
 - 주관 민간 · 분야 사업화 · 지역 경기
-- **접수**: 2026-02-06 ~ 2026-12-31 (D-6)
+- **접수**: 2026-02-06 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하
@@ -7908,13 +7908,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1.2026년 청년일자리도약장려금 사업 안내(기업 배부용).pdf](https://www.k-startup.go.kr/afile/fileDownload/v102cLQ2ROg9bPbNwOtTmlrBUK1mSLjEa2hKOz6ANTFq0TCQ)
+- [1.2026년 청년일자리도약장려금 사업 안내(기업 배부용).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1JNbfvIndFXx0kyFRK0riEdFTPEoGrAYP5JyFRI-s0-heJw)
 
 ## 71. [2026년 기업인력애로센터 활용 취업지원 사업 구인기업 및 구직자 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176129)
 
 - **기관**: 중소벤처기업진흥공단
 - 주관 공공기관 · 분야 인력 · 지역 전국
-- **접수**: 2026-01-01 ~ 2026-12-31 (D-6)
+- **접수**: 2026-01-01 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -7993,14 +7993,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 기업인력애로센터 활용 취업 지원 사업 구인기업 및 구직자 모집 공고_수정.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1xNmBGkxyfUIyGcE3xbuBxrelKod0uoEuXKJ3QVcq_OUPjA)
-- [2026년 기업인력애로센터 활용 취업 지원 사업 구인기업 및 구직자 모집 공고_수정.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1QuJnVKrRSCkqyfufJQBBR7qrIbQmsPq593ch2i6Y-gzCUg)
+- [2026년 기업인력애로센터 활용 취업 지원 사업 구인기업 및 구직자 모집 공고_수정.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1ssDwsWd7YHstWRFw2x0IJL8JahTwGpNoWbtKRaWRcQTZPw)
+- [2026년 기업인력애로센터 활용 취업 지원 사업 구인기업 및 구직자 모집 공고_수정.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1SXVeL3Wo82BPsNNUC9BXUHuFz6L_xxvCybZnLD_E4SW-hg)
 
 ## 72. [2026년 팁스(TIPS) 창업기업 지원계획 수정 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176076)
 
 - **기관**: 중소벤처기업부 장관
 - 주관 공공기관 · 분야 사업화 · 지역 전국
-- **접수**: 2026-03-19 ~ 2026-12-31 (D-6)
+- **접수**: 2026-03-19 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -8108,18 +8108,18 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 팁스 창업기업 지원계획 수정 공고.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1NfCE-r6Dk47k3aLnrP4yh-o_NKHC0xrSSnUm-w5iDhbOkQ)
-- [2026년 팁스 창업기업 지원계획 수정 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1XW7wSDGKJZNaboI7zbaBH6q5lVwc1OaZDh-fkB9yZu1Ylw)
-- [[붙임1] 팁스 운영사 현황.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1IDvwwsJQxuVQfjjQOACsEOtyDul7TbqbLuD9evFD7z9wCQ)
-- [[붙임2] 창업기업 확인에 관한 유의사항.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1y4oe23-nr-qhYDRMWSQAQiBdB48FUeURgAqill00ESTQSQ)
-- [[붙임3] 팁스 신청방법, 신청제한 및 유의사항.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v15mS7oVowXNwZv_j9m0P-Y5V69LQ2Wd_unG64uc9i50_NCw)
-- [[붙임4] 팁스 비R&D 연계사업(창업사업화·해외마케팅) 관련 안내.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1Sy0T0HRHKnCpzgKxAoM9l-Oe6R7n67OKe_hhPe1BygIv8A)
+- [2026년 팁스 창업기업 지원계획 수정 공고.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1_IaD2lBkM9s0hd6QBJxTT0uJVATw5TrUAr93U4W8xTWwnQ)
+- [2026년 팁스 창업기업 지원계획 수정 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1qxDvurvgcg14jFOOUxuUdnfhethTeCobKgaZ_73ZzjTSBg)
+- [[붙임1] 팁스 운영사 현황.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1hL_x5vY0c31UCmKTy6eULo4CPNlZlYVzuPuNhzC5Vdwa9g)
+- [[붙임2] 창업기업 확인에 관한 유의사항.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1Uls_lM02yvY9EvtbzJHHBYUooAEChjbUP_pEnUBt_BtEjw)
+- [[붙임3] 팁스 신청방법, 신청제한 및 유의사항.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1RnyqOVPxhgeOtAKv7gp-b3Xa-HfN7krnhPnMywaqhMhFtA)
+- [[붙임4] 팁스 비R&D 연계사업(창업사업화·해외마케팅) 관련 안내.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1CWm1--UBIz25kvwfnBucv-8BkJiV4elck70liVN5_cRAdg)
 
 ## 73. [대구 동성로 1인 창조기업 지원센터 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175849)
 
 - **기관**: 주식회사 디지스타트업인큐베이터
 - 주관 민간 · 분야 시설ㆍ공간ㆍ보육 · 지역 대구
-- **접수**: 2026-01-05 ~ 2026-12-31 (D-6)
+- **접수**: 2026-01-05 ~ 2026-12-31 (D-5)
 - **신청 대상**: 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -8234,14 +8234,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [대구 동성로 1인 창조기업 지원센터 입주모집 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Z17cLuRkF5oaBg-xKFJcomDPJcvTcdWlJXyQugF1z1CCCw)
-- [대구 동성로 1인 창조기업 지원센터 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1uEw4IYtg1fCyzpKx5KX-qlsykOeKstcfK7alqno15O0B7g)
+- [대구 동성로 1인 창조기업 지원센터 입주모집 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1bLGKRXGOiYi9gV06vZy1jdRxUtxX-DwqrzbYR696JNxPhw)
+- [대구 동성로 1인 창조기업 지원센터 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v19ghSNtttoALPV2ge32JVDXbHra-bXu-rKvn4VyoSBMuXJQ)
 
 ## 74. [2026년 중앙부처 및 지자체 창업지원사업 통합공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175783)
 
 - **기관**: 중소벤처기업부장관
 - 주관 공공기관 · 분야 사업화 · 지역 전국
-- **접수**: 2025-12-19 ~ 2026-12-31 (D-6)
+- **접수**: 2025-12-19 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -8320,15 +8320,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [★(공고문) 2026년도 중앙부처 및 지자체 창업지원사업 통합공고문(제2025-648호, 2025.12.19.).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1bpFihmr3m3ZvYW_TxhTs-2mZbr2_spFVAOd9nN2BJ4Jb_g)
-- [★(공고문) 2026년도 중앙부처 및 지자체 창업지원사업 통합공고문(제2025-648호, 2025.12.19.).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1JF01jYVtuhoTQSCKCL4Q8pmAdM2--ZU2AMT7DIbEgIYSfQ)
-- [(안내책자) 2026년도 중앙부처 및 지자체 창업지원사업 통합공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v15RV0-OanqgiwT9K9USXn4A1cdYVc62KBu4KegiY-qpJ3Bg)
+- [★(공고문) 2026년도 중앙부처 및 지자체 창업지원사업 통합공고문(제2025-648호, 2025.12.19.).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1FnAqnAjoYX2DWeu6ezXkLEVy32gt1w8efXRCPDa_LF_6mA)
+- [★(공고문) 2026년도 중앙부처 및 지자체 창업지원사업 통합공고문(제2025-648호, 2025.12.19.).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1BLD7-PJReCrxXxMPtdC3KXGE_d-9ZWqsLJLvwxdlE9qIMA)
+- [(안내책자) 2026년도 중앙부처 및 지자체 창업지원사업 통합공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Xrb4Eadu18f8rMiB190-ijVEowUW7O6_UAicqe_kolvWXg)
 
 ## 75. [SK하이닉스청년창업파크 입주기업 모집(상시모집)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175366)
 
 - **기관**: 서원대학교 산학협력단
 - 주관 교육기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 전국
-- **접수**: 2025-10-27 ~ 2026-12-31 (D-6)
+- **접수**: 2025-10-27 ~ 2026-12-31 (D-5)
 - **신청 대상**: 대학생, 일반인, 일반기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -8438,16 +8438,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2025년 SK하이닉스청년창업파크 입주기업 모집 공고문(첨부).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1NIuuduwHj6k3c2luz5VrO-qGB7CvmiYd7uY9E9FqXyzYoA)
-- [[별지 제2호 서식] 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1oGDhRTtdjVpbiZmkxWBzMLtIxMEafduD0LaOyUSzXsM5CA)
-- [[별지 제4호 서식] 개인정보 수집·이용 및 제3자 제공동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1GMNlDAAaNx1ACcJ1W_SvpgFNxSxW5mdACbc_QJ1pEKPmUQ)
-- [[별지 제1호 서식] 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v13US1mmAbqOyIBISbDJzdeyzHhNThgRtm7S4oZ8TpbEEjig)
+- [2025년 SK하이닉스청년창업파크 입주기업 모집 공고문(첨부).pdf](https://www.k-startup.go.kr/afile/fileDownload/v19mp11-MxzSjcu3e_hhlXeDmkIS34caa-G6Y-tRYrUQjyvA)
+- [[별지 제2호 서식] 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Wrm_y0cC3UJDH_crOOF_vPhJdONn67qk5lZHo86xXOubkQ)
+- [[별지 제4호 서식] 개인정보 수집·이용 및 제3자 제공동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v19PcLKzurvhX0cRAED_jyufFi8t8fWXvHiCcyMU-uLg3l7g)
+- [[별지 제1호 서식] 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1hHJ2Q1rhtQ-b9pmdBWiHydY8rdLdUwg_CK7YKs8iPUnjTw)
 
 ## 76. [바이오 협력, 지금 시작하세요 – "BioLink Starup Hub"에서 필요한 기술을 찾고, 가진 기술을 연결하세요!](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=173424)
 
 - **기관**: (재)충북창조경제혁신센터
 - 주관 공공기관 · 분야 기술개발(R&amp;D) · 지역 전국
-- **접수**: 2025-05-23 ~ 2026-12-31 (D-6)
+- **접수**: 2025-05-23 ~ 2026-12-31 (D-5)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -8545,16 +8545,16 @@ k-starup 안내문.hwp
 목록
 
 **첨부파일**:
-- [바이오링크스타트업허브_메일용.png](https://www.k-startup.go.kr/afile/fileDownload/v1GM44RT64hPsCiUwMSdTGjdD-EK2Q9KtPmvZqb9JZXDc_6g)
-- [바이오링크스타트업허브_메일용.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1qHf-gSmu7QHMGhqYg6pt-sZQeXMRnSfIU5nQ3Y0lduduog)
-- [K-Startup 안내문.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1gTqQ_InIYA8wX01s4g_8QG7N6jB1Uwpn6pn1MA85ZlWYBA)
-- [k-starup 안내문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Q5zTmdDxq7iiR_C82ur_qRmoC9zpGZQ21UpU09g6n4mHqg)
+- [바이오링크스타트업허브_메일용.png](https://www.k-startup.go.kr/afile/fileDownload/v1C1nbECU4TUm6jGeDfQ-CVMvhbEjx9IMYDsqbVKHf8waAIg)
+- [바이오링크스타트업허브_메일용.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1OQMbaCvLCETCadtkGk9opvIKWxP7QeuU_hdNnayrBB2U0A)
+- [K-Startup 안내문.jpg](https://www.k-startup.go.kr/afile/fileDownload/v13mcaqe-X0amfqVt-UIjDVF9OPgBu5x9oX08GyC7mGjdcKg)
+- [k-starup 안내문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1f9ovzbYgGAKaYCFDnJPJ-_fc0rDU2BxAcu-sSDhBrnG7GQ)
 
 ## 77. [2027년 서귀포시 스타트업타운(STARTUPTOWN) 입주기업 3기 모집 ( ~ 01/03 까지)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180012)
 
 - **기관**: 넥스트챌린지
 - 주관 민간 · 분야 시설ㆍ공간ㆍ보육 · 지역 제주
-- **접수**: 2026-12-18 ~ 2027-01-03 (D-9)
+- **접수**: 2026-12-18 ~ 2027-01-03 (D-8)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 5년미만, 7년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -8748,17 +8748,17 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[공고문] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1OxgUvSegkPlWOPrOQQWiONBCJXSeds-xuBOBbni7BNyKvw)
-- [[포스터] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v18AEEkPyb550xxPvT7N9Jt_ywF7goL60WCIUGselKRJHCfg)
-- [[포스터]2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 포스터.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1ufDnVc0o9JpaVN7fr0Tdm9PixIRdAIPd46inEe0Y9ww7FQ)
-- [[붙임1~4] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 입주신청서 양식 일체.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Yw4ZNzHpnIAfa-RqMFW1p8ZPNATY_gwGFuUbdZevunXm4w)
-- [[붙임5] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 신분증사본 양식.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Hp_EUDzSl9jNhLYjkcMgAuTuMyTtU6VqDwie5fZKa4AO5w)
+- [[공고문] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1xUW-xDffKP7iAep68W5F3TisyNkfKHtxDlogJW_8fUPIxA)
+- [[포스터] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1y46bMFjxlOUC0lqAcJTpCSEvnwa1sOSPho08tB4uzyEr7g)
+- [[포스터]2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 포스터.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1ngkS2uWKUhFdO9zZLGJq0369B2CEZgG-6-6oxCHl_7FDow)
+- [[붙임1~4] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 입주신청서 양식 일체.pdf](https://www.k-startup.go.kr/afile/fileDownload/v14vLcZZkE4UQs36JDC9iN_GvxKYfGOHDO7-mtLoLUYW9ahQ)
+- [[붙임5] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 신분증사본 양식.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1-p_CmWAhga6knasEQhd3iYmg9W8vVrFZkTsrPKClRszKuA)
 
 ## 78. [2027년 창업혁신공간 남서부권(안양) 신규 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179920)
 
 - **기관**: 경기도경제과학진흥원
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 전국
-- **접수**: 2026-12-01 ~ 2027-01-03 (D-9)
+- **접수**: 2026-12-01 ~ 2027-01-03 (D-8)
 - **신청 대상**: 청소년, 대학생, 일반인, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -8865,15 +8865,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1. 2027년 창업혁신공간_남서부권 신규입주 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1tiGCWspdJIdMVGJKT7CBBEWi4bF---UWP6oaTqh0u0320g)
-- [2. 입주기업 모집 신청서 및 사업계획서(양식).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1bM59d1IoNT7uXs3gwAMKoZY_AOL7SgPkLAZn2VkDOA94aQ)
-- [3. 홍보포스터.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1MbohBUwVV7Ktl7UeRNhCzGP09PbioRGduW9_h7CL8F5a5A)
+- [1. 2027년 창업혁신공간_남서부권 신규입주 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1sxjffRf4xDeD1llYB0xm4ZAyqM_QoO7ixnWfx14g3Na4vw)
+- [2. 입주기업 모집 신청서 및 사업계획서(양식).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1JzyklXU0GWvKmV3PfUAi5TLRaodHUa3Bg0DJLLjKww9YvA)
+- [3. 홍보포스터.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1jvi48OyNTYBetoyxPHH1G19gfS7ztwJ259RoRUweJQRMig)
 
 ## 79. [홍익대학교(세종) 지역 청년&학생  창업 부트캠프「HIVE : Local Value Creator」 신청자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180007)
 
 - **기관**: 홍익대학교 인문사회융합인재양성사업단
 - 주관 교육기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 세종
-- **접수**: 2026-12-17 ~ 2027-01-04 (D-10)
+- **접수**: 2026-12-17 ~ 2027-01-04 (D-9)
 - **신청 대상**: 일반인
 - **창업 기간**: 예비창업자
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하
@@ -8972,14 +8972,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(HUSS) 창업부트캠프_홍보용_39세이하_creator.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1j5mQDN2mHkjFSHalvRdCmGUiLjUAmxfV5QQ70XCYtiOu6A)
-- [(HUSS) 창업부트캠프_홍보용_39세이하_creator- 대체텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v1kHZynfw3PV8Jar_kk-I6fAlC4IXYmSIYKBaexTwmJPnbSQ)
+- [(HUSS) 창업부트캠프_홍보용_39세이하_creator.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1QMwj_zLWhWusqXZTypkPdG_jz4-gMhKBI8lxl3g97uqcVw)
+- [(HUSS) 창업부트캠프_홍보용_39세이하_creator- 대체텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v1gWs4_GLhNjLzjN63MS547YzsdS7Ia2ttzjQqUYQ92KJ_4A)
 
 ## 80. [국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985)
 
 - **기관**: 국민대학교 글로벌창업벤처대학원
 - 주관 교육기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 서울
-- **접수**: 2026-12-10 ~ 2027-01-05 (D-11)
+- **접수**: 2026-12-10 ~ 2027-01-05 (D-10)
 - **신청 대상**: 일반인
 - **창업 기간**: 예비창업자, 1년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하
@@ -9103,14 +9103,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [국민대학교 AX-Startup 부트캠프 3기 모집 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v19yOMLbmG-if1pZJZSzODFMBy1QID9mlJTuUSZYhElmnyuw)
-- [국민대학교 AX-Startup 부트캠프 3기 모집 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1KIUU-4h2HRzH5NuOZL9S0naqOSdxXcim9zv5KK9DkpC7Vw)
+- [국민대학교 AX-Startup 부트캠프 3기 모집 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1Su5T0pLWdKYXGGdngzid5HrmM-8NkC42sJE0yrjfVm2Hvw)
+- [국민대학교 AX-Startup 부트캠프 3기 모집 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1VQAUeP2mAmzwnA9kPKhyY6ikP1FryFvJH9sPbZTFtdnpJQ)
 
 ## 81. [2026 디캠프 배치 10기 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179979)
 
 - **기관**: 재단법인 은행권청년창업재단
 - 주관 민간 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
-- **접수**: 2026-12-07 ~ 2027-01-05 (D-11)
+- **접수**: 2026-12-07 ~ 2027-01-05 (D-10)
 - **신청 대상**: 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -9228,14 +9228,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [배치10기_썸네일.txt](https://www.k-startup.go.kr/afile/fileDownload/v1ttew5ptsD-hDgok_BkZEEFrPutRl0F0OEwxJGCSbv04Q6Q)
-- [배치10기_썸네일.png](https://www.k-startup.go.kr/afile/fileDownload/v191L-jdRtfeYDTuVKf_429dXCWc5-9nWTFSwtYURjL-y4Jw)
+- [배치10기_썸네일.txt](https://www.k-startup.go.kr/afile/fileDownload/v1RM_bFh-2diorFEwpW8LkztEDeu4MNpZava-FjBRcoLBD3Q)
+- [배치10기_썸네일.png](https://www.k-startup.go.kr/afile/fileDownload/v1Uj_Z12R1gU4vHfG_ve7mJouH5cc3iJ2xr39f2Oku99ZaVA)
 
 ## 82. [2026 우송대학교 AI 활용 LOCAL 창업교육](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179951)
 
 - **기관**: 우송대학교
 - 주관 민간 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 대전
-- **접수**: 2026-12-03 ~ 2027-01-05 (D-11)
+- **접수**: 2026-12-03 ~ 2027-01-05 (D-10)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -9339,14 +9339,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [우송대학교 ai활용 로컬 창업 교육.png](https://www.k-startup.go.kr/afile/fileDownload/v1jRjEkKDu06eAagywLvSyRbUAJ0-qKf29vqqnmKT5lfaDKQ)
-- [우송대학교 ai활용 로컬 창업 교육.txt](https://www.k-startup.go.kr/afile/fileDownload/v126TXzpXM7FN4Kj5TZMEpDBQiIE6RHDWpwZwfsUzmH73nYQ)
+- [우송대학교 ai활용 로컬 창업 교육.png](https://www.k-startup.go.kr/afile/fileDownload/v1B0aD4c7ttHkISsqoSJxWfr7ucrRfdu4t-zjBBHn2dxUcdw)
+- [우송대학교 ai활용 로컬 창업 교육.txt](https://www.k-startup.go.kr/afile/fileDownload/v1D6aSIccFQc6WECveHWHr6zsQ8GotQzfHKtXP60MY8GL1oQ)
 
 ## 83. [2027년 안양산업진흥원 제1차 신규 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179980)
 
 - **기관**: 안양산업진흥원
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 경기
-- **접수**: 2026-12-16 ~ 2027-01-06 (D-12)
+- **접수**: 2026-12-16 ~ 2027-01-06 (D-11)
 - **신청 대상**: 일반인, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -9456,14 +9456,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임1_신규모집 공고문 (1).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1AXV2lAr9CX3F5L0omuDdEHjn98PYvY8dw_cBsEfqqzIzaQ)
-- [붙임2 입주 신청서(2027).hwp](https://www.k-startup.go.kr/afile/fileDownload/v14taXG5nrQvZo5H5gnFQDt8FdqngNhiVbOFAljvBR2zqo2Q)
+- [붙임1_신규모집 공고문 (1).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1PPE-p2yfILiji0_NyFhSAVGFcUmpSR57WvVFOucgixO4Jw)
+- [붙임2 입주 신청서(2027).hwp](https://www.k-startup.go.kr/afile/fileDownload/v13XDh7u8LJG64sEqv-tpJT42et8ofOvC2PqQ_j5pJ9BClkw)
 
 ## 84. [SK이노컨소시엄 중소기업 탄소감축 상생협력(탄생) 지원과제 참여 중소기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180021)
 
 - **기관**: 대·중소기업·농어업협력재단 사무총장
 - 주관 민간 · 분야 사업화 · 지역 전국
-- **접수**: 2026-12-21 ~ 2027-01-07 (D-13)
+- **접수**: 2026-12-21 ~ 2027-01-07 (D-12)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -9581,13 +9581,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(공고문)+SK이노컨소시엄+중소기업+탄소감축+상생협력(탄생)+지원과제+참여+중소기업+모집.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1CPJnbpWCUk1bNjR0H9lKQjM4Xp58Cpt3msQzWpBxz5UUNw)
+- [(공고문)+SK이노컨소시엄+중소기업+탄소감축+상생협력(탄생)+지원과제+참여+중소기업+모집.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1cGrr4JfpZn9s2VMxTswfGmupv1BV3Qsv0N9Qsq9pSO72lg)
 
 ## 85. [2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999)
 
 - **기관**: 중소벤처기업부
 - 주관 공공기관 · 분야 행사ㆍ네트워크 · 지역 전국
-- **접수**: 2026-12-15 ~ 2027-01-07 (D-13)
+- **접수**: 2026-12-15 ~ 2027-01-07 (D-12)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -9677,15 +9677,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(붙임1) 2027년 글로벌 스타트업 페스티벌 COMEUP 주관기관 모집공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1LkDY4MYnOOGFkSXWrZ2ZtgdzIYfDccp0fAqVTJeAaRJk8g)
-- [(붙임2) 2027년 글로벌 스타트업 페스티벌(COMEUP) 주관기관 신청서.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1OW3rI1OzKDkk6MLNdMsgdLeLAXgK1-40vCzvmpfz5Q2zHA)
-- [(붙임3) 주관기관 사업계획서 증빙서류 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1pi8de-3yR5eDEaTgZFUbV8XPTWOBwGcJNjMJUsPbVtkO4A)
+- [(붙임1) 2027년 글로벌 스타트업 페스티벌 COMEUP 주관기관 모집공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1y-Ysxzrjuy4XumRjQUBmSEZ421dYAxEsxWnHMsf9t5USsA)
+- [(붙임2) 2027년 글로벌 스타트업 페스티벌(COMEUP) 주관기관 신청서.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1VRWmFM1QP2i8PQqoXZ9m18F9fyRSuc8CiZflNSGO2GI_8w)
+- [(붙임3) 주관기관 사업계획서 증빙서류 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1h7Aoo6yRcqD5CSup40c7yuW4wKYxV1-NcuXgNaSu12ojBg)
 
 ## 86. [제6회 전국 장애-비장애  대학(원)생 창업경진대회](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179992)
 
 - **기관**: 한경국립대학교
 - 주관 교육기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
-- **접수**: 2026-12-14 ~ 2027-01-10 (D-16)
+- **접수**: 2026-12-14 ~ 2027-01-10 (D-15)
 - **신청 대상**: 대학생, 대학
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -9777,14 +9777,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [제6회 전국 장애-비장애 대학(원)생 창업경진대회 홍보 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1qBddZu9o2GbD1TzlucXkKEyctJq5iawphrw-WzOAfe2YVg)
-- [제6회 전국 장애-비장애 대학(원)생 창업경진대회 홍보포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1X-Hq0Xa1FPZX_rO6EG4826bltTRktx-QQ9Igw8uxiMyYug)
+- [제6회 전국 장애-비장애 대학(원)생 창업경진대회 홍보 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1MQYaTVlbdJuFxAkJG30PRLl_HdDVELRH7amt_EGYfqDxxQ)
+- [제6회 전국 장애-비장애 대학(원)생 창업경진대회 홍보포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1GZs3s-bMI1ijPQCQN9jPgUexyCegUCcKktJh43BZRy20wg)
 
 ## 87. [2027년 ICT 학점연계 프로젝트 인턴십 참여 기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180011)
 
 - **기관**: 과학기술정보통신부
 - 주관 민간 · 분야 인력 · 지역 전국
-- **접수**: 2026-12-11 ~ 2027-01-12 (D-18)
+- **접수**: 2026-12-11 ~ 2027-01-12 (D-17)
 - **신청 대상**: 대학생, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -9879,15 +9879,15 @@ ICT학점연계프로젝트인턴십 국내과정 참여기업 모집 안내.txt
 목록
 
 **첨부파일**:
-- [★2027년 ICT 학점연계 프로젝트 인턴십 사업 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1XyWB78UDflwydFAx57ZERNm4f_Si-5Bmrkskjfyg-e4Y5w)
-- [ICT학점연계프로젝트인턴십 국내과정 참여기업 모집 안내.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1iilVvOR1YoIHISNHt5xxIB6A7Dp1g5Y-eipIfVdOWAmapQ)
-- [ICT학점연계프로젝트인턴십 국내과정 참여기업 모집 안내.txt](https://www.k-startup.go.kr/afile/fileDownload/v1R07KDfqgih0FX6SF_0oKtxn4ZhT-zPeJeGxq7ihLtprm8w)
+- [★2027년 ICT 학점연계 프로젝트 인턴십 사업 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1rHN70Cd2rbAiFom4x86Up_FyV_Zoy6_xYvOZsf947O4rOA)
+- [ICT학점연계프로젝트인턴십 국내과정 참여기업 모집 안내.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1356KDRfWXlUOM_NSP7PL5YgZP7PIzweiTqELhLWHZGcb2A)
+- [ICT학점연계프로젝트인턴십 국내과정 참여기업 모집 안내.txt](https://www.k-startup.go.kr/afile/fileDownload/v1sJ_4vsz9Qp5F13wENYEH5NAVmKS9ZHp-4vGtYNI6a_NQ-Q)
 
 ## 88. [’26년 하반기 소규모 중소기업 혁신 도약(Jump-Up) 지원 사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179901)
 
 - **기관**: 포항공과대학교
 - 주관 교육기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
-- **접수**: 2026-11-30 ~ 2027-01-12 (D-18)
+- **접수**: 2026-11-30 ~ 2027-01-12 (D-17)
 - **신청 대상**: 일반기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -9970,14 +9970,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [('26년 하반기 소규모 Jump-up)참여기업 모집 공고 및 첨부서류양식(공고용).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1DyU_j5PMxuM-B7cPzpm0gB2xNC_YVlex2IaRSMQwks8KWQ)
-- [('26년 하반기 소규모 Jump-up)포스터(공고용).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1TuI06N7xBir6KkhBPkex8dF644BTGf-Dj2O6ciy6SdElug)
+- [('26년 하반기 소규모 Jump-up)참여기업 모집 공고 및 첨부서류양식(공고용).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1AADrjG3Pn267opRkP4q6E7NKM5eA56LZRUiulxMFj6gf1A)
+- [('26년 하반기 소규모 Jump-up)포스터(공고용).pdf](https://www.k-startup.go.kr/afile/fileDownload/v14IGEMGgu-aaMo5V2lLPytCJkqjbOYE_XypoemkjtRElp5g)
 
 ## 89. ['26년 하반기 중소기업 장기 정보화 전략 수립 컨설팅 지원 사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179890)
 
 - **기관**: 포항공과대학교
 - 주관 교육기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
-- **접수**: 2026-11-30 ~ 2027-01-12 (D-18)
+- **접수**: 2026-11-30 ~ 2027-01-12 (D-17)
 - **신청 대상**: 일반기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -10060,14 +10060,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(’26년하반기 포스텍 장기ISP) 참여기업 모집 공고 및 첨부서류양식(공고용).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1BNoVIJGFVBDH2P62Rm0B8A5vgzRw2WDeCNsiDr1bcmTOKw)
-- [(’26년하반기 포스텍 하반기 장기ISP) 포스터(공고용).pdf](https://www.k-startup.go.kr/afile/fileDownload/v11s8vVATsZLT-VnNB4vgU4ILtbyrHfmOdrbWqhDwXTA7yKg)
+- [(’26년하반기 포스텍 장기ISP) 참여기업 모집 공고 및 첨부서류양식(공고용).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1VCNUmbI8rXxnHeydQ2HShPc5yeQ8_dI9iuwOf8sBTu506A)
+- [(’26년하반기 포스텍 하반기 장기ISP) 포스터(공고용).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1zLWKRCIR5XB2urFprlIEf7B3daNNalWC_gq2mdKufPytkw)
 
 ## 90. [광주청년창업지원센터 입주스타트업(21기) 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180025)
 
 - **기관**: (재)광주테크노파크
 - 주관 공공기관 · 분야 사업화 · 지역 전남광주
-- **접수**: 2026-12-24 ~ 2027-01-13 (D-19)
+- **접수**: 2026-12-24 ~ 2027-01-13 (D-18)
 - **신청 대상**: 청소년, 대학생, 일반인, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하
@@ -10171,16 +10171,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(공고문) 광주청년창업지원센터 입주스타트업(21기) 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v199F8XiZ9HDZk-lkcsAvV2CewweF_u0e764z-Tw-ugfCIhA)
-- [붙임1.입주스타트업(21기) 입주신청서 및 사업계획서(양식) 각 1부.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1-BzSKnuMi-h2l3zmfRGKwNZjDXW6krDFYARzSX7-rj7vYA)
-- [붙임2.중소기업 전략기술로드맵(2026~2028) 품목개요.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1KXLRRl6sFD-VTdXxehGmY4E6tMoQX8XITw_YokiWMVn4nA)
-- [붙임3.광주청년창업지원센터 입주공간_261224.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1buuyKbSwgnwFk0BQ8XjUXmJ1m3JpGZ1KuzIFlxDAW0pVQQ)
+- [(공고문) 광주청년창업지원센터 입주스타트업(21기) 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1vBq1RP9CZ18MsXB2k0KtOJwbP5PGtPFn7C5kfRWA6SMZkg)
+- [붙임1.입주스타트업(21기) 입주신청서 및 사업계획서(양식) 각 1부.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1X9pRPv_GbShMSOQid9RwFabk-frwkbyj0GAFKyy6kfqwvw)
+- [붙임2.중소기업 전략기술로드맵(2026~2028) 품목개요.pdf](https://www.k-startup.go.kr/afile/fileDownload/v17BFC609B0MsBd9biO7M-BVvwdC-iLt5_bOgwJxjze8AYAA)
+- [붙임3.광주청년창업지원센터 입주공간_261224.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1dMdsmDFj3d3bPNvASXf1eDVQAyNbDrYwXn9honcWL4sJKw)
 
 ## 91. [2027년 제조 창업 활성화 지원사업 주관기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180018)
 
 - **기관**: 중소벤처기업부
 - 주관 공공기관 · 분야 사업화 · 지역 전국
-- **접수**: 2026-12-21 ~ 2027-01-13 (D-19)
+- **접수**: 2026-12-21 ~ 2027-01-13 (D-18)
 - **신청 대상**: 대학, 연구기관, 일반기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -10286,21 +10286,21 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[공고문] 2027년 제조창업활성화 주관기관 모집 공고.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1S-4PMm3Smkz2EQy7mCIFFi0QAIZUCJwzvr6qKpLuOj5wiw)
-- [[공고문] 2027년 제조창업활성화 주관기관 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1W_-u_RJiBQ4EHGxZJ_4_oUbKz8ZwvT8vv42ON4QYX_BFtA)
-- [1-1. [지역제조창업허브] (붙임1) (기관명) 지역제조창업허브 대표기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1W3oYwliWtHiRA6YqXAx4Bt1zP-d6ppOHsUo-Os1Nsoq6gg)
-- [1-2. [지역제조창업허브] (붙임2) (기관명) 지역제조창업허브 협업기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1y50ZkzG_IdDcmBwzYIzl_YmABrHTMw1JyIA0Y1U_-HMqlg)
-- [1-3. [지역제조창업허브] (붙임3) (기관명) 지역제조창업허브 사업계획서 증빙자료 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1Ep_JnejWy5V_Tdqi1lK5fjL0lB-uBrJnF0HFhEBCStv58w)
-- [2-1. [제품화 올인원팩] (붙임1) (기관명) 2027년 제품화 올인원팩 주관기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1pwwd4UKBI3IoXduO2vFEDX_-_z4PZJfWq2u5sFKk7nXA_Q)
-- [2-2. [제품화 올인원팩] (붙임2) (기관명) 2027년 제품화 올인원팩 주관기관 증빙자료 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1xiUUblYzeNVd1v0vxltcJAT-vzlAi6Ex9xjcb0r8mRZF4g)
-- [3-1. [권역별 성장엔진] (붙임1) (기관명) 권역별 성장엔진 기반 제조창업 스케일업 주관기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1d9VzvvYzvSLH3BgDlSFGhwgBd3RJgEm2HsRk2BGn5A1b9Q)
-- [3-2. [권역별 성장엔진] (붙임2) (기관명) 권역별 성장엔진 기반 제조창업 스케일업 주관기관 사업계획서 증빙자료 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1R_gvvQXKTFyTFUvpCPSaOVm88U0VRB2B7RY5jq6cDGtu0Q)
+- [[공고문] 2027년 제조창업활성화 주관기관 모집 공고.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1rOGzBiDirbbvZuI5TTBObfcIWj5MEMMVml7b_DAzxiQOwA)
+- [[공고문] 2027년 제조창업활성화 주관기관 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1MwwSRgfqFFGhoejh3PaGGyd1WsKdNwxqbz_v5ABaBRlt8g)
+- [1-1. [지역제조창업허브] (붙임1) (기관명) 지역제조창업허브 대표기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1HEHSfLkabD9kBcPs7FUroz53ylEbWri4t5EDORWRsDTyxQ)
+- [1-2. [지역제조창업허브] (붙임2) (기관명) 지역제조창업허브 협업기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1iV4XoXYIW6efJYgBf23YwSvJbyoChq0aKI9CqjDJV_p-EA)
+- [1-3. [지역제조창업허브] (붙임3) (기관명) 지역제조창업허브 사업계획서 증빙자료 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1DdHPH_5vnHjQTiVpWVbsmqhMbIjmvnDRPoCGOF5OpP2wNw)
+- [2-1. [제품화 올인원팩] (붙임1) (기관명) 2027년 제품화 올인원팩 주관기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1I2zaUA3FIg3YZin8sUh21XFaoe-z-mErfAXFysRQB_uofg)
+- [2-2. [제품화 올인원팩] (붙임2) (기관명) 2027년 제품화 올인원팩 주관기관 증빙자료 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1htdaKVscy3DQeZfH5MazCJF2h6VLIMFXoqoAMUoDTFUiQw)
+- [3-1. [권역별 성장엔진] (붙임1) (기관명) 권역별 성장엔진 기반 제조창업 스케일업 주관기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1Z0yCS2jEqVnOp9CgZEGSz8i5YuG_G7o5BmS7uVOJ0eUcVg)
+- [3-2. [권역별 성장엔진] (붙임2) (기관명) 권역별 성장엔진 기반 제조창업 스케일업 주관기관 사업계획서 증빙자료 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1SeJ1Y9Ui2-kAuofDmv-hI3aTG0eAee-Sbgmi46C2LkkfeQ)
 
 ## 92. [2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180030)
 
 - **기관**: 중소벤처기업부
 - 주관 공공기관 · 분야 사업화 · 지역 전국
-- **접수**: 2026-12-17 ~ 2027-01-14 (D-20)
+- **접수**: 2026-12-17 ~ 2027-01-14 (D-19)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -10395,17 +10395,17 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[공고 제2026-696호] 2027년 모두의 창업 프로젝트 멘토기관 모집 수정공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1qZWpyB56WK94hw31Qwm_BX6rrZ9stw6K3ylIAP-TnL-0Jw)
-- [[공고 제2026-696호]2027년 모두의 창업 프로젝트 멘토기관 모집 수정공고.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1CDvQXR1J4ajiUtISEgYfDzDB9QAxmhHVf0Npnopo9Msohg)
-- [(붙임) 2027년 모두의 창업 프로젝트 멘토기관 사업계획서(양식).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1XY8_iUlkQa6N9_Q_4YX0cPMeMluUjevZrd9aLPSXaDt0Tg)
-- [(별첨1) 2027년 모두의 창업 프로젝트 멘토기관 증빙서류(양식).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1jTRYjzrWfuiMcPyhGDV3PJngr0U-7XQxgdGfUtD3qTYDtQ)
-- [(별첨2) 2027년 모두의 창업 프로젝트 멘토기관 사업설명회 안내문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1l_v-7VqpDKja-6UB2LvSaww4OACLDUG0wEe0JNePBhk8qg)
+- [[공고 제2026-696호] 2027년 모두의 창업 프로젝트 멘토기관 모집 수정공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1VpCBVv_T0_Jg3A2DmyiB-OSlaufKkZ02SrT0Mn2qm7KBdg)
+- [[공고 제2026-696호]2027년 모두의 창업 프로젝트 멘토기관 모집 수정공고.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1-yvKxVYRwUoESbrcIxPeQQL_RGDbtY4FfaZuO-zAk7om3w)
+- [(붙임) 2027년 모두의 창업 프로젝트 멘토기관 사업계획서(양식).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1JerULVzf-DpLkJJ0idfsaIJ-vBvUrFzRHkNMu2mtftPmNA)
+- [(별첨1) 2027년 모두의 창업 프로젝트 멘토기관 증빙서류(양식).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1OF1tkvpTPI-7YwdxQzYG2p11kVLABrQcUdxoRpGY4lupWg)
+- [(별첨2) 2027년 모두의 창업 프로젝트 멘토기관 사업설명회 안내문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v14zHXTGQzcg1FLxFZ1Ge24iWA-IsWSGX7j5vKBkr8V7qMig)
 
 ## 93. [2027년 상반기 광진경제허브센터 신규 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180014)
 
 - **기관**: 광진구청장
 - 주관 민간 · 분야 시설ㆍ공간ㆍ보육 · 지역 서울
-- **접수**: 2026-12-18 ~ 2027-01-17 (D-23)
+- **접수**: 2026-12-18 ~ 2027-01-17 (D-22)
 - **신청 대상**: 대학생, 일반인, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -10562,16 +10562,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2027년 상반기 광진경제허브센터 입주기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1j-fpE8tVoWGQpVOV_1vhKqt7MQ13BujMLN6nhCuIx8VLsg)
-- [2027년 상반기 광진경제허브센터 입주신청서 등 서식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1MCdtyfT-KZkzr7gnXaegK25WlQIjWwXBSe67CP-zv9DK1Q)
-- [포스터_2027 상반기 광진경제허브센터_입주기업모집.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1jyVszQ7XYdVcYX_s2pO5aNVVQA_83Z97bVRbobQrDRZSyw)
-- [포스터_2027 상반기 광진경제허브센터_입주기업모집.txt](https://www.k-startup.go.kr/afile/fileDownload/v1uGJTgDq9D5CvuI_jPTVCR-AICJ62f9dwX4BbJ_RL-DKTsA)
+- [2027년 상반기 광진경제허브센터 입주기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1hr9ckltGAJXhPsw4M-mcBnDmtaTAQzsGScLEqKcN7MToZg)
+- [2027년 상반기 광진경제허브센터 입주신청서 등 서식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1KBOUfRoH8p0qidBG8J0szaCQizgElOxsv4wgTsyyoqyjHQ)
+- [포스터_2027 상반기 광진경제허브센터_입주기업모집.jpg](https://www.k-startup.go.kr/afile/fileDownload/v13n1cQcevQyDxR7faHZ9Nfdbg53MaFtnO4Ih8QWh100FW-w)
+- [포스터_2027 상반기 광진경제허브센터_입주기업모집.txt](https://www.k-startup.go.kr/afile/fileDownload/v1ZgpDmOKkRHFoRugL_vIzLhMLLIlWOmonbKmxkYKjfFTNlA)
 
 ## 94. [2027년 상반기 신촌 청년푸드스토어 청년창업가 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180026)
 
 - **기관**: 서울특별시 서대문구청장
 - 주관 지자체 · 분야 창업교육 · 지역 전국
-- **접수**: 2026-12-23 ~ 2027-01-18 (D-24)
+- **접수**: 2026-12-23 ~ 2027-01-18 (D-23)
 - **신청 대상**: 일반인
 - **창업 기간**: 예비창업자, 7년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하
@@ -10710,16 +10710,16 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임1 2027년 상반기 신촌 청년푸드스토어 입점 청년창업가 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Hom2GyhWqvSDvaCIFgs6B33wRmxYGM_1V9_4K6lL1ZZBzA)
-- [붙임2 푸드스토어 청년창업가 입점 신청서류 일체(서식).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1VW5Iixx2bCDjKOTu_YEFhrEfPYdLSRYw52unx3NKccaSUA)
-- [★★★포스터-27년 상반기 신촌 청년푸드스토어 청년창업가 모집.png](https://www.k-startup.go.kr/afile/fileDownload/v1gEy_VdpLGrtAVfP5ImYxdLi1R4-ie8IfktCz4yHhLYR8ew)
-- [★★★포스터-27년 상반기 신촌 청년푸드스토어 청년창업가 모집.txt](https://www.k-startup.go.kr/afile/fileDownload/v1rb2BCfDK5YjCZIavMvBohRtuk_i-ezrxROmieYJE0f4HAg)
+- [붙임1 2027년 상반기 신촌 청년푸드스토어 입점 청년창업가 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1mrSPCut87jMz7xQzR7i887N3remY0xqdBzibL5uFRFfxeg)
+- [붙임2 푸드스토어 청년창업가 입점 신청서류 일체(서식).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v13K4eoK1gIRfieCBmUivfXPn3XcfAnflTbmQn4c1byhyJ1Q)
+- [★★★포스터-27년 상반기 신촌 청년푸드스토어 청년창업가 모집.png](https://www.k-startup.go.kr/afile/fileDownload/v1xF58F-sxSGIsAb4FHI4DZfN-ylBXx_qXUqZgd8h_hAkbBA)
+- [★★★포스터-27년 상반기 신촌 청년푸드스토어 청년창업가 모집.txt](https://www.k-startup.go.kr/afile/fileDownload/v1lzFu0RLVnRjSdzNlik2AvP7BDAkzy7FGyKpN4QdeAELLBQ)
 
 ## 95. [우리금융그룹 지정기탁사업 청년사업가 도약기반 지원사업 '우리새희망가게' 5차 참여자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180019)
 
 - **기관**: 드림메이커스 사회적협동조합
 - 주관 민간 · 분야 사업화 · 지역 전국
-- **접수**: 2026-12-21 ~ 2027-01-22 (D-28)
+- **접수**: 2026-12-21 ~ 2027-01-22 (D-27)
 - **신청 대상**: 일반기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하
@@ -10811,13 +10811,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[게시용] 우리금융그룹 공동모금회 지정기탁 우리 새희망가게 모집안내문 및 신청양식_5차_261217.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1dAS4ltyYueNJ02zzIe5IuADYgzhCSGOTyaSL7xKdtE9L-A)
+- [[게시용] 우리금융그룹 공동모금회 지정기탁 우리 새희망가게 모집안내문 및 신청양식_5차_261217.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1NUIgb8Gv4bPYxB_p_p9aAH1GXG4hLqcy_6go5Yflnxrfjw)
 
 ## 96. [강동구 청년해냄센터 취약분야 상시 컨설팅 1월 참가자 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180004)
 
 - **기관**: 강동구 청년해냄센터
 - 주관 공공기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
-- **접수**: 2026-12-16 ~ 2027-01-29 (D-35)
+- **접수**: 2026-12-16 ~ 2027-01-29 (D-34)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -10913,14 +10913,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2027 취약분야 상시 컨설팅 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1YY6UwM50FxwzEAoQ1s0-ZbDShHUYom4np8ZjNAWtU4IlDA)
-- [2027 취약분야 상시 컨설팅 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1p3fnLigZj82K6Qd5pMAYspoSA7MDu8M9HKZs475LX_jOWg)
+- [2027 취약분야 상시 컨설팅 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1BnC_fZsbnMLxuQ_aMDCf-tNNLQVGmBNugVwjP5-JCQ5AzQ)
+- [2027 취약분야 상시 컨설팅 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1KTAuctNGZlNKJX2FqBYAKNIifnJ0u3H74BCkRtWjgsoVyQ)
 
 ## 97. [2026년 충청남도 로컬 창업 특화 교육생 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179595)
 
 - **기관**: 한국능률협회
 - 주관 민간 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 충남
-- **접수**: 2026-10-21 ~ 2027-01-31 (D-37)
+- **접수**: 2026-10-21 ~ 2027-01-31 (D-36)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -11008,14 +11008,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026 충청남도 로컬창업 특화교육.png](https://www.k-startup.go.kr/afile/fileDownload/v1qsfku1Ou9P2bWuHuK_WKZ3uTtjXSzhQSvUjjDCIF77iyxA)
-- [2026 충청남도 로컬창업 특화교육.txt](https://www.k-startup.go.kr/afile/fileDownload/v1oQLc-LTXv-RkxloMc_Lpv6freq8Wvfn6EilJU7-OVIjW9A)
+- [2026 충청남도 로컬창업 특화교육.png](https://www.k-startup.go.kr/afile/fileDownload/v1Ly4NGD-7sHw6RIRjETYMzjkCRMoDmGjZH_dfynEFEIQZag)
+- [2026 충청남도 로컬창업 특화교육.txt](https://www.k-startup.go.kr/afile/fileDownload/v1EJvOIgUMBYjCU9ckyTBPg677wKqvBn1hUjaf_h7dIkuunQ)
 
 ## 98. [경남 수도권 투자유치 거점센터 (G-Space@TIPS) 2026 G-Demoday&G-Mentoring day](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177113)
 
 - **기관**: 제피러스랩
 - 주관 민간 · 분야 시설ㆍ공간ㆍ보육 · 지역 경남
-- **접수**: 2026-04-09 ~ 2027-01-31 (D-37)
+- **접수**: 2026-04-09 ~ 2027-01-31 (D-36)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -11113,13 +11113,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[G-Space@TIPS] 2026 G-Demoday&G-Mentoring day 포스터.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1yan0HIC9oqX1Lh2NeefblIhV1UcblheDuZ4YFQKljpvSpw)
+- [[G-Space@TIPS] 2026 G-Demoday&G-Mentoring day 포스터.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1E4mrTDg9rsYPanPruqh4YSOhxSv_38Z-EOZePA-5FAVqSA)
 
 ## 99. [성남 식품제조 소공인특화지원센터 촬영스튜디오 대관 및 사용자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176085)
 
 - **기관**: 성남산업진흥원
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 경기
-- **접수**: 2026-02-01 ~ 2027-01-31 (D-37)
+- **접수**: 2026-02-01 ~ 2027-01-31 (D-36)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -11201,7 +11201,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 
 - **기관**: (주)리벤처스
 - 주관 민간 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 강원
-- **접수**: 2026-12-14 ~ 2027-02-02 (D-39)
+- **접수**: 2026-12-14 ~ 2027-02-02 (D-38)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -11317,16 +11317,16 @@ Station C TIPS 발굴지원 프로그램 지원신청서.hwp
 목록
 
 **첨부파일**:
-- [2026 TIPS 상담기업 모집 웹포스터.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Gnuhyr-TSuKBMXF3O2Hr91CVmzVEG1FdMKa4UIW4Ev97IQ)
-- [모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1KM1N8kDefWSq71r4_h6_G1tSJl9pe-QxjUX2_etG87qsPw)
-- [Station C TIPS 발굴지원 프로그램 지원신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1_cpRv2RDoidOSUhsTRbDn7JSkGrgd3OSfnIcHlG-WLx_sg)
-- [개인정보 수집 및 이용에 관한 동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1vVHanUAfB3AzamOjePswPFtL2pdxmppPwvmndZKgcpvduQ)
+- [2026 TIPS 상담기업 모집 웹포스터.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1RDLQlQk7YSrBpEBz5sQdwyRJ8unnEuwaVXOIDmBhN7Z8FA)
+- [모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1iXHmz0sOz0OrE9dvK0pu88QyvWI7cnd6cV9E47DDoVDR4A)
+- [Station C TIPS 발굴지원 프로그램 지원신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1hXLBwmOc0C8yu1yy_9YkIwtOByIY8fPHPS6fEp4lmqudrQ)
+- [개인정보 수집 및 이용에 관한 동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1qw-qiQvxMvu7RJMxl7wXyyd5KMWqGH8lhxjPw0DGqvjjbw)
 
 ## 101. [2026 창업지원사업 통합공고 요약본, 챗봇 제공 지원사업 준비를 AI와 함께 하는 방법](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175817)
 
 - **기관**: (주)위커밋
 - 주관 민간 · 분야 사업화 · 지역 전국
-- **접수**: 2026-02-08 ~ 2027-02-07 (D-44)
+- **접수**: 2026-02-08 ~ 2027-02-07 (D-43)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -11424,13 +11424,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [위커밋_2026년통합공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1LL3gXQj8WNLV3Yt1RHGXf5ppoks6GJBuZYxGRVgALZEWDQ)
+- [위커밋_2026년통합공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1t2zEXO98ndOsafZ2yM4GCQ7wDxnMBF7MA_4hJ92AQKKt7Q)
 
 ## 102. [대전창조경제혁신센터 2026년 웰컴 스테이 지원사업 참여기업 모집 재공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179656)
 
 - **기관**: (재)대전창조경제혁신센터
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 대전
-- **접수**: 2026-10-28 ~ 2027-02-28 (D-65)
+- **접수**: 2026-10-28 ~ 2027-02-28 (D-64)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -11523,13 +11523,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(붙임1) 2026년 웰컴 스테이 지원사업 참여기업 모집 재공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1CrunNOOBt4CWXPHtg4Pxhi48k50PJalWdRyxmFL4pgmX2g)
+- [(붙임1) 2026년 웰컴 스테이 지원사업 참여기업 모집 재공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1mODF3vma6xpO7G8NOJav-icSSRD2SE83HPczNi5SZIlOmg)
 
 ## 103. [앤틀러코리아 인셉션 프로그램 9기 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179902)
 
 - **기관**: 앤틀러코리아 주식회사 
 - 주관 민간 · 분야 사업화 · 지역 전국
-- **접수**: 2026-11-27 ~ 2027-03-01 (D-66)
+- **접수**: 2026-11-27 ~ 2027-03-01 (D-65)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -11653,18 +11653,18 @@ KOR9_4.txt
 목록
 
 **첨부파일**:
-- [KOR9.png](https://www.k-startup.go.kr/afile/fileDownload/v1KTVGo2jecma_m53eDgHJzi9X3yGF_z6Bi_DMVBmoq-GcKQ)
-- [KOR9 4.png](https://www.k-startup.go.kr/afile/fileDownload/v1BIznvvdWk96z5itg15IPdaMakuP0X3bqmpRpfg7iSfv-gQ)
-- [KOR9 3.png](https://www.k-startup.go.kr/afile/fileDownload/v1NJfQLW9-d4mjtpm9eqNjxgv0ayVV8DJX0J3TNq05jeG9Qw)
-- [KOR9.txt](https://www.k-startup.go.kr/afile/fileDownload/v1QjS4QHvN07659R3fa-u39_QjBcs-THDv7TyUvoPJfC0WKg)
-- [KOR9_3.txt](https://www.k-startup.go.kr/afile/fileDownload/v17-iZxt7eClMIKHFofp6K_uIxASybY5D88SPHVoIFisiP5g)
-- [KOR9_4.txt](https://www.k-startup.go.kr/afile/fileDownload/v1WOdZvkUqfXSnrPzDis8x01ny36y712kQ8jUwRtOw_dHI6A)
+- [KOR9.png](https://www.k-startup.go.kr/afile/fileDownload/v1X4Nl205aOLc2x8p4eLAssmzLB0tfaQ3o13iFYgtYaddHxA)
+- [KOR9 4.png](https://www.k-startup.go.kr/afile/fileDownload/v179TiC3H88yMzQgVGkLsqJ6s1klLp3Vl1VWap4BFxTVkpqw)
+- [KOR9 3.png](https://www.k-startup.go.kr/afile/fileDownload/v1pyC5lRum7hQQ8o5uUJi9KxuwmZ_X40qD34pJTytJJyIR1w)
+- [KOR9.txt](https://www.k-startup.go.kr/afile/fileDownload/v18kEykI_Y4DOzHVJ0nqPpMTbvAqElgq1hE73hacBZZ42yMg)
+- [KOR9_3.txt](https://www.k-startup.go.kr/afile/fileDownload/v1wJ_MwtNupjnQ_1-VkjHfhoUPTXzh92pp0Cd2EfF04fK-_g)
+- [KOR9_4.txt](https://www.k-startup.go.kr/afile/fileDownload/v1O4ct2pKznVFdXv0hD9G5R_ZtE8nzTlV7S2CKU2__ze3pPg)
 
 ## 104. [2027년 청년농산업 창업지원센터 보육생  모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179685)
 
 - **기관**: 경북대학교 상주캠퍼스 청년농산업 창업지원센터
 - 주관 교육기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 경북
-- **접수**: 2026-11-02 ~ 2027-03-31 (D-96)
+- **접수**: 2026-11-02 ~ 2027-03-31 (D-95)
 - **신청 대상**: 일반인
 - **창업 기간**: 7년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하
@@ -11771,17 +11771,17 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1. 청년농산업 창업지원센터 지원신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1HCT6p5KC35L56VYDIhweCIuugG3u99sIFSEKlPbzboD16Q)
-- [2. 개인정보동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Yh1CtFs9e_FSIIxhX8JQGN3yAkMa8Rs6hENMvTqiWzJcJg)
-- [청년농산업 예비창업자 모집 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v16B1r6b938u4EKHW-Sg6WSqxc4b9WrtRS5EWrrw8ojinXhQ)
-- [경북대(상주)청년농산업창업지원센터 모집공고 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1xFEYVkrxYDhqMnHxIz5cfkpXZx_U13_4zhK72w09Q8GwsQ)
-- [경북대(상주)청년농산업창업지원센터 모집공고 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1tdv-HoVK3uf1KJGtoZaKRMhfFz8QA1iKRDBhWxcROZHG7g)
+- [1. 청년농산업 창업지원센터 지원신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1OMKzi9G_G-zvda8MDi4vHU0cR237TE2iY6V_kJNJa2IIRw)
+- [2. 개인정보동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1ZOiNayCVKJdk3ChaNiJ6vVzuVO_4TXauxRLK4dTG3fMMTw)
+- [청년농산업 예비창업자 모집 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v15F9SrtfTE3w5BOueD82y3_T5tef66TvytJRWWhU5CsdFgg)
+- [경북대(상주)청년농산업창업지원센터 모집공고 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1tD1HYMEihNY38QSMRfsM2jTVewHuj3tx3x4Gu_WS9_my5A)
+- [경북대(상주)청년농산업창업지원센터 모집공고 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1GAXur7jf7Lkc2cCkMBwp_daOR_p3m7N2TapVlR_5gjt1PA)
 
 ## 105. [LH한국토지주택공사 판교제2테크노밸리 기업지원허브 업무지원시설(지상 1층 115호실) 임대공급 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179577)
 
 - **기관**: 한국토지주택공사
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 경기
-- **접수**: 2026-10-20 ~ 2027-04-30 (D-126)
+- **접수**: 2026-10-20 ~ 2027-04-30 (D-125)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -11887,15 +11887,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임2.판교기업지원허브_업무지원시설(지상1층_115호실)_임대공급_공고문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1umUSBmvsGW9Q8QdSlwzlNXsJuLA2LLEtzH-s6q0Oq1sB5A)
-- [붙임3.임대공급신청서등_양식(판교_기업지원허브_업무지원시설).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1Z6YDd-C6CZq2OtzI0EfOAL5MjlKlqBlvtbUrnk-JoSIwSA)
-- [붙임4.도면_및_임대조건.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1kcHY6QPe6cezLFgBKAkxFXnc_qZ6S_gXjaTrSIse9k2Z1g)
+- [붙임2.판교기업지원허브_업무지원시설(지상1층_115호실)_임대공급_공고문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1q0rEuzU0t1naP0QV7jHDPeyObtr2fvpt2ODUVvuLatOqXw)
+- [붙임3.임대공급신청서등_양식(판교_기업지원허브_업무지원시설).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1PhDfOuX-m4Q15l3pQIzyflWEJj83hIJg0i-bmB87lzvy2Q)
+- [붙임4.도면_및_임대조건.hwp](https://www.k-startup.go.kr/afile/fileDownload/v18iA0bRY_HbmKUGuGBR14GEGqwWBTN3HwUj5YE7_A9nbkdQ)
 
 ## 106. [LH한국토지주택공사 판교제2테크노밸리 기업지원허브 업무지원시설  선착순 수의계약 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177944)
 
 - **기관**: 한국토지주택공사
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 경기
-- **접수**: 2026-06-02 ~ 2027-05-29 (D-155)
+- **접수**: 2026-06-02 ~ 2027-05-29 (D-154)
 - **신청 대상**: 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -12004,18 +12004,18 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임1. 판교기업지원허브_업무지원시설_임대공급_수의계약_공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v12z4JAg7cRoiXp3y71h4F2S72xuoZ0FzvOBi6d7PaYlIyLw)
-- [붙임2_판교기업지원허브_업무지원시설_임대공급신청서(양식).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1IwNTrCMUTuBgI9kJTtzVBHbr1aI-5glTixtzq9mb6GMQew)
-- [붙임2_개인정보_수집_및_이용_동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1ryy7-m0p-lolv33tUW2tKEMkZzy9uJ_Kx2_PLz2L8xu0zA)
-- [2605_판교기업지원허브_업무지원시설_팜플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1qiAngXgk10AzbuU6h8JufIZZHj0pv6A5o230M9qrmGgsig)
-- [판교기업지원허브_업무지원시설_165호.jpeg](https://www.k-startup.go.kr/afile/fileDownload/v1uAeDmSudKtRC2i9J5rfU1k-1-QwevRM4Lyd5Y7llJ-EGpA)
-- [판교기업지원허브_업무지원시설_166호.jpeg](https://www.k-startup.go.kr/afile/fileDownload/v1V6wIO8KpmR6Nm6YfFQxEAwm9Beo1IBydk-ieejQ41kQ80Q)
+- [붙임1. 판교기업지원허브_업무지원시설_임대공급_수의계약_공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v12hCy_uROaiHJz8t5oboB2jNKKQ-oiGVlRdwDCqHVXW_1FA)
+- [붙임2_판교기업지원허브_업무지원시설_임대공급신청서(양식).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1yTsshDlLIx-7hA2GYsLQppAROz2l3HaqSt-0D6dzWmh32g)
+- [붙임2_개인정보_수집_및_이용_동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1-y8wU7zzhwtbKpEPqdGUtmzLbm1F70biQ6yPKuG918GTBA)
+- [2605_판교기업지원허브_업무지원시설_팜플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1VjcJ3fmwT1cfbKbf3ApnVRLihGnFmkjByQ5HjOteopzq-Q)
+- [판교기업지원허브_업무지원시설_165호.jpeg](https://www.k-startup.go.kr/afile/fileDownload/v1a7-uB2wg_fquCxImU9StdEh7TorRYpO7tk0x5bg2BjbUfw)
+- [판교기업지원허브_업무지원시설_166호.jpeg](https://www.k-startup.go.kr/afile/fileDownload/v1Jt3vyq03sr__gVskT98My6G8M41t9bGx95OoEAvC1Ck01Q)
 
 ## 107. [27년  창업지원사업대비 IR피칭 역량강화 무료특강(비대면 줌)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177721)
 
 - **기관**: 디지플래닛
 - 주관 민간 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
-- **접수**: 2026-10-12 ~ 2027-05-31 (D-157)
+- **접수**: 2026-10-12 ~ 2027-05-31 (D-156)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만
 - **대상 연령**: 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -12104,14 +12104,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [27년 창업지원사업대비 IR피칭 역량강화 무료특강(비대면 줌).png](https://www.k-startup.go.kr/afile/fileDownload/v1bqHHDth0MWb8fDUs8kmBjXLF0q_vXX_YoyXXxdpNkDZVVA)
-- [27년 창업지원사업대비 IR피칭 역량강화 무료특강(비대면 줌).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1BkZxKf4MTrmFBsLyPS7aylhqEcN-vYlVHNfNERoo1Y1EUA)
+- [27년 창업지원사업대비 IR피칭 역량강화 무료특강(비대면 줌).png](https://www.k-startup.go.kr/afile/fileDownload/v1odAsKYHyKi9Fs8cexpMTFxLRWrqUKVLUdXGS4DpFdeSXyw)
+- [27년 창업지원사업대비 IR피칭 역량강화 무료특강(비대면 줌).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v17IzxlMFlFQSeMpEZoZBqtE7cGjh0IdAkNF1U9564kbh96w)
 
 ## 108. [2027년 중앙부처 및 지방정부 창업지원사업 통합공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009)
 
 - **기관**: 중소벤처기업부장관
 - 주관 공공기관 · 분야 사업화 · 지역 전국
-- **접수**: 2026-12-23 ~ 2027-12-31 (D-371)
+- **접수**: 2026-12-23 ~ 2027-12-31 (D-370)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -12185,14 +12185,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(공고문)2027년도 중앙부처 및 지방정부 창업지원사업 통합공고(제2026-693호, 2026.12.24).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1uYBHdgwsCeizFYWbYzX-sjSuB59rfslL8HII_vmI-H79kA)
-- [(공고문)2027년도 중앙부처 및 지방정부 창업지원사업 통합공고(제2026-693호, 2026.12.24).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1_fB0pjKurRAKE6ZWX3_nHBb9KbXx89wrvhC6xFbSsVjqbg)
+- [(공고문)2027년도 중앙부처 및 지방정부 창업지원사업 통합공고(제2026-693호, 2026.12.24).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1I5TFKsS5vqXVg1lZnpMLzFcoVuaLlqT9-GRncXq4KhQ12g)
+- [(공고문)2027년도 중앙부처 및 지방정부 창업지원사업 통합공고(제2026-693호, 2026.12.24).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1n37fOTVEwthCQwlpUNbx-QGE7Uo1nxF6H5DOI2rjqrCzEg)
 
 ## 109. [2026년 ICT혁신센터 입주기업 모집공고(상시)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177493)
 
 - **기관**: (재)충북과학기술혁신원
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 전국
-- **접수**: 2026-05-04 ~ 2027-12-31 (D-371)
+- **접수**: 2026-05-04 ~ 2027-12-31 (D-370)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -12302,15 +12302,15 @@ ICT혁신센터 전경.png
 목록
 
 **첨부파일**:
-- [ICT혁신센터 전경.png](https://www.k-startup.go.kr/afile/fileDownload/v10sWbpK1ZKrDTYsTdwWQD2W8Njwx4ai-4Zgj3rjmhBx9xCQ)
-- [붙임 1. (공고문) ICT혁신센터 입주공고문(상시).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1wVkuCz-EUsS9JeZs9-vVFTmv8ng83F1Sx6Pi0Sbmi24xNg)
-- [붙임 2. (신청서) ICT혁신센터 입주기업 신청서류(상시).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1i7WfRvXmOSKuTla95p1FTn15JvSezaSgdywz5WfJ0bP2cg)
+- [ICT혁신센터 전경.png](https://www.k-startup.go.kr/afile/fileDownload/v1jWat_km3LWfOvYnuE9-wMVS_-Zh8neLr30tcVGGdFXCKWA)
+- [붙임 1. (공고문) ICT혁신센터 입주공고문(상시).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1bzuKmCtEvum_1dSMFCR6y_BKwChh-T0qdsBR_98vbxcO3A)
+- [붙임 2. (신청서) ICT혁신센터 입주기업 신청서류(상시).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1itghgDbn7j0-Y7ccbRalFrDGmFUcJ1_Hm0XCFAON7ZyiIQ)
 
 ## 110. [민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고  (Announcement on the Call for Applications for  Recommendation for Special Naturalization of Outstanding  Private-Sector Talent)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176286)
 
 - **기관**: 중소벤처기업부 장관
 - 주관 공공기관 · 분야 사업화 · 지역 전국
-- **접수**: 2026-02-11 ~ 2027-12-31 (D-371)
+- **접수**: 2026-02-11 ~ 2027-12-31 (D-370)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -12405,15 +12405,15 @@ Notice_Call_for_Applications_Special_Naturalization_Recommendation.pdf
 목록
 
 **첨부파일**:
-- [민간기업 분야 우수인재 특별귀화 추천 신청 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1KvFzl9mhNRvyqwTnDTaVVPcqm03fDfg_fF65ids8k8yTnw)
-- [Notice_Call_for_Applications_Special_Naturalization_Recommendation.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1ySmtEyt4ZKGlJw7tQrTMradRimk_qFf0FvsrgGh6j8rIEA)
-- [(제출 양식, Submission Form) 특별귀화 추천 신청, Application for Recommendation for Special Naturalization.docx](https://www.k-startup.go.kr/afile/fileDownload/v11jsIRZhppY2Lhm7h-6Y7GazpX61P_jyqFhLcEJQPxqlB9g)
+- [민간기업 분야 우수인재 특별귀화 추천 신청 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1i67-AX-eEGkqWLvnhEi6kjiP7AT4PDzzlIVBnkRguB8N8w)
+- [Notice_Call_for_Applications_Special_Naturalization_Recommendation.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1S5gGsuc1fv8-ZKEWF1TtoSwvCaBeyb-4RBe77t5WS0u2iQ)
+- [(제출 양식, Submission Form) 특별귀화 추천 신청, Application for Recommendation for Special Naturalization.docx](https://www.k-startup.go.kr/afile/fileDownload/v1PAqFeiEczIoUbV-YNtrWcqKGoDiw3zOkn2ivIpETRCMwPQ)
 
 ## 111. [Startup Korea Special Visa Announcement on Application for Recommendations for the “Startup Korea Special Visa”](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=171419)
 
 - **기관**: Minister of SMEs and Startups
 - 주관 공공기관 · 분야 인력 · 지역 전국
-- **접수**: 2024-12-03 ~ 2027-12-31 (D-371)
+- **접수**: 2024-12-03 ~ 2027-12-31 (D-370)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -12512,17 +12512,17 @@ Consent to provision, use and collection of personal information.docx
 목록
 
 **첨부파일**:
-- [241203 스타트업 코리아 특별비자 추천 수시 신청 공고문(국문).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1A9jTmxdia7hYVyOBjoNMQF-DbQvSidT-fvdEhf_BmZbPjA)
-- [Announcement on Application for Recommendations for the “Startup Korea Special Visa”.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1e9vL44iEguVtC1BwV956scauAjH2Nj6InFD9PaewiTpZLA)
-- [Recommendation application form.docx](https://www.k-startup.go.kr/afile/fileDownload/v1-wGqsb33OIqfhyerYzlwBtx6_8tceBkkyw5xKYfq71b-8g)
-- [Business Plan.docx](https://www.k-startup.go.kr/afile/fileDownload/v1LWRmXLZCGlImwvhNYr2YdcZGFoNQTRJVaNvhNZJyoBbm-g)
-- [Consent to provision, use and collection of personal information.docx](https://www.k-startup.go.kr/afile/fileDownload/v1I95bQj_z6xqKnZZkGEyd6uTI5MEmlOPYGL5GUvFjIwckbg)
+- [241203 스타트업 코리아 특별비자 추천 수시 신청 공고문(국문).pdf](https://www.k-startup.go.kr/afile/fileDownload/v16oQwz-exZM86db0m1Cr7aZale6aopIvu8RNJdterm2bQGA)
+- [Announcement on Application for Recommendations for the “Startup Korea Special Visa”.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1c39PBuNd0QSdqLvndGqju1g80XDPvxqIujwBMkJaEXb50g)
+- [Recommendation application form.docx](https://www.k-startup.go.kr/afile/fileDownload/v1VKgXwKCqC4SDr3t0u_h8MnYiRJ8IXWt6AmkfCz-ZE4A2LQ)
+- [Business Plan.docx](https://www.k-startup.go.kr/afile/fileDownload/v1m_sEG_rKmzkgb8viKglsJ6sSQfQeCSh-JEN6GY92j91Biw)
+- [Consent to provision, use and collection of personal information.docx](https://www.k-startup.go.kr/afile/fileDownload/v1s4y8hKUvDyX4p78v38pwQ05l8r5t0wxQE2PvaStMFRTJEg)
 
 ## 112. [부산글로벌테크비즈센터 입주기관(기업) 모집공고(수시모집)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177241)
 
 - **기관**: 연구개발특구진흥재단
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 부산
-- **접수**: 2026-04-20 ~ 2028-04-30 (D-492)
+- **접수**: 2026-04-20 ~ 2028-04-30 (D-491)
 - **신청 대상**: 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
 - **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
@@ -12639,8 +12639,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[공고문] 부산글로벌테크비즈센터(B-TBC) 입주 공고문(신청 안내자료)_수시모집.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1utc9x0oZQ4xGjHj68T9QAlFS8QkPbieY5LVw16O8zWF4iw)
-- [붙임1. 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1lKjou3mKaMIoZrWyYzhKqud2QnNfT_otAiGoy-YCzF881A)
-- [붙임2-1. 비제조업 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1VKZX0gKXSqmx-Hkz0hAtRo_Of4o9JlcX2aSPlpaO_48yLA)
-- [붙임2-2. 제조업 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v19NO2vbAcN14n6iSq-YE-YMcfUmMey7r2PdT636qTUBDYDg)
-- [붙임3. 부산특구 R&D(미음일반산업단지) 허용업종 분류표.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1yfXqOSdOQnDikpFLHTPjZVmAw7YNFmWeeIOXskk-SZ_s-A)
+- [[공고문] 부산글로벌테크비즈센터(B-TBC) 입주 공고문(신청 안내자료)_수시모집.hwp](https://www.k-startup.go.kr/afile/fileDownload/v18_QB_mlb0GwOrnvjmhkBI2iY6NRPKeI0ykjZULg9RURpMA)
+- [붙임1. 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v14uQUslNItxrLEQZDNg-jhcp0k4kpMkQkjjy1TOJspftwFg)
+- [붙임2-1. 비제조업 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1DzqAX4izQewb0HV0OVFW5UXYyQnayTmm9hZMqEXnZ4QRGA)
+- [붙임2-2. 제조업 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1IcGNu2CLJgaemfCvaRHz7VLmmiC-zU9taGZrR9Ogez_cDw)
+- [붙임3. 부산특구 R&D(미음일반산업단지) 허용업종 분류표.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1dA8mZclSd64RUSgZakB7CwPAYQSaGtdb9IqMKD43TSLn6g)
