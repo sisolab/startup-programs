@@ -31,6 +31,9 @@ MAX_API_PAGES = 10
 # (2026-08 기준 최근 60회 중 8회). 한 번 실패로 죽지 않게 간격을 두고 재시도.
 API_RETRY_ATTEMPTS = 4
 API_RETRY_WAITS = (30, 60, 120)  # 재시도 사이 대기(초)
+# 접속 자체가 안 되는 서버는 기다려도 풀리지 않았음(2026-12 실패 6회 모두 첫
+# 페이지에서 4번 연속 timeout). 일찍 끝내고 워크플로가 새 서버에서 다시 시도.
+CONNECT_TIMEOUT_ATTEMPTS = 2
 STOP_AFTER_EMPTY = 2
 API_DELAY = 0.1
 DETAIL_DELAY = 0.5
@@ -137,6 +140,11 @@ def fetch_api_page(key: str, page: int) -> dict:
             if e.response is not None and e.response.status_code < 500:
                 raise
             last_error = e
+        if (
+            isinstance(last_error, requests.ConnectTimeout)
+            and attempt >= CONNECT_TIMEOUT_ATTEMPTS
+        ):
+            break
         if attempt < API_RETRY_ATTEMPTS:
             wait = API_RETRY_WAITS[min(attempt - 1, len(API_RETRY_WAITS) - 1)]
             print(

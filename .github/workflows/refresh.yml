@@ -5,7 +5,7 @@ on:
     # 매일 KST 02:00 = UTC 17:00 (전날)
     - cron: '0 17 * * *'
     # 예비 실행: KST 10:23 = UTC 01:23. 위 실행이 실패한 날만 다시 수집한다.
-    # (cron 값을 바꾸면 아래 '최근 갱신 여부 확인'의 if 조건도 같이 바꿀 것)
+    # (cron 값을 바꾸면 아래 '수집이 필요한지 확인'의 조건도 같이 바꿀 것)
     - cron: '23 1 * * *'
   workflow_dispatch: # 수동 트리거 허용
 
@@ -17,27 +17,65 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  refresh:
+  check:
     runs-on: ubuntu-latest
-    # 평소 6분 내외 + API 재시도 대기(최대 ~6분) 여유분
-    timeout-minutes: 30
+    timeout-minutes: 5
+    outputs:
+      needed: ${{ steps.check.outputs.needed }}
+      since: ${{ steps.check.outputs.since }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
         with:
           ref: main # 앞 실행을 기다렸다 시작해도 최신 결과를 보도록
 
-      - name: 최근 갱신 여부 확인 (예비 실행만)
+      - name: 수집이 필요한지 확인
+        id: check
+        env:
+          IS_BACKUP: ${{ github.event.schedule == '23 1 * * *' }}
+        run: |
+          now=$(date -u +%s)
+          echo "since=$now" >> "$GITHUB_OUTPUT"
+          last=$(jq -er .fetched_at grants.json) || last='1970-01-01T00:00:00Z'
+          hours=$(( (now - $(date -u -d "$last" +%s)) / 3600 ))
+          if [[ "$IS_BACKUP" == 'true' ]] && (( hours < 12 )); then
+            echo "${hours}시간 전에 갱신됨 — 건너뜀"
+            echo 'needed=false' >> "$GITHUB_OUTPUT"
+          else
+            echo "마지막 갱신이 ${hours}시간 전 — 수집"
+            echo 'needed=true' >> "$GITHUB_OUTPUT"
+          fi
+
+  # 공공데이터포털 접속이 처음부터 막히는 GitHub 서버가 가끔 걸린다.
+  # 같은 서버에서는 기다려도 풀리지 않으므로, 실패하면 새 서버에서 다시 한다.
+  # 앞 시도가 성공했으면 나머지는 바로 끝난다. 마지막 시도까지 실패해야 실패 메일이 간다.
+  refresh:
+    needs: check
+    if: needs.check.outputs.needed == 'true'
+    strategy:
+      fail-fast: false
+      max-parallel: 1 # 한 번에 하나씩 차례로
+      matrix:
+        attempt: [1, 2, 3, 4, 5]
+    name: refresh (시도 ${{ matrix.attempt }}/5)
+    continue-on-error: ${{ matrix.attempt < 5 }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30 # 평소 6분 내외
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          ref: main # 앞 시도가 올린 결과를 보도록
+
+      - name: 앞 시도가 성공했는지 확인
         id: recent
-        if: github.event.schedule == '23 1 * * *'
+        env:
+          SINCE: ${{ needs.check.outputs.since }}
         run: |
           last=$(jq -er .fetched_at grants.json) || last='1970-01-01T00:00:00Z'
-          hours=$(( ($(date -u +%s) - $(date -u -d "$last" +%s)) / 3600 ))
-          if (( hours < 12 )); then
-            echo "${hours}시간 전에 갱신됨 — 건너뜀"
+          if (( $(date -u -d "$last" +%s) >= SINCE )); then
+            echo '앞 시도에서 갱신됨 — 건너뜀'
             echo 'skip=true' >> "$GITHUB_OUTPUT"
-          else
-            echo "마지막 갱신이 ${hours}시간 전 — 다시 수집"
           fi
 
       - name: Setup uv
