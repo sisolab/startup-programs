@@ -1,4 +1,8 @@
-K-Startup 공고 데이터를 매일 자동 수집해서, AI가 본인 사업에 맞는 공고만 추려 등급으로 정리해 주는 흐름을 정리한 레포입니다.
+# K-Startup 창업지원 공고 모음 + AI 큐레이션 프롬프트
+
+[K-Startup](https://www.k-startup.go.kr)에서 **지금 모집 중인 창업지원 공고 전체**를 매일 자동으로 모아 파일 하나로 제공합니다. 이 파일과 프롬프트를 ChatGPT나 Claude 같은 AI에 첨부하면, 내 사업에 맞는 공고만 골라 등급별로 정리해 줍니다.
+
+설치할 것도, 회원가입이나 인증키도 필요 없습니다. **파일 2개만 내려받으면 됩니다.**
 
 ## 사용 방법
 
@@ -75,7 +79,9 @@ AI 채팅창을 새로 열고, 다운로드한 `grants.json`과 `kstartup-curati
 
 ## 주의사항
 
-- 데이터는 **매일 새벽 2시 (KST)** 자동 갱신됩니다. **새로운 데이터로 검색을 하려면 `grants.json`을 다시 다운로드해 주세요.**
+- 데이터는 **매일 새벽 2시 (KST)** 자동 갱신됩니다(사정에 따라 몇 시간 늦어질 수 있습니다). **새로운 데이터로 검색을 하려면 `grants.json`을 다시 다운로드해 주세요.**
+- 언제 갱신된 파일인지는 `grants.json` 맨 위의 `fetched_at_kst`에 적혀 있습니다.
+- 마감일이 정해진 모집 중 공고만 담습니다. 마감일이 없는 상시 모집 공고는 빠져 있습니다.
 - 첨부한 `grants.json` 전체를 분석하므로 한 번 큐레이션에 AI 사용량이 많이 소비됩니다.
 - AI 모델별로 결과가 다릅니다. ChatGPT, Claude에서 테스트했으며 **Claude Opus 4.7**이 가장 좋은 결과를 보였습니다.
 - 중요 내용은 반드시 **공식 공고에서 다시 확인**하세요.
@@ -89,6 +95,31 @@ AI 채팅창을 새로 열고, 다운로드한 `grants.json`과 `kstartup-curati
 - "내 정보와 관계없이 사업화자금 지원이 큰 순서대로 10개만 출력해줘"
 - "추천해 준 공고들의 자금 규모와 자격 조건을 한눈에 비교할 수 있게 표로 정리해줘"
 - "부적합으로 분류한 공고 중에서도 자격 조건만 살짝 맞으면 가능한 것들 다시 검토해줘"
+
+## 파일 안내
+
+| 파일 | 내용 |
+| --- | --- |
+| [`grants.json`](./grants.json) | 모집 중 공고 전체. AI에 첨부하는 파일 |
+| [`grants.md`](./grants.md) | 같은 내용을 사람이 읽기 좋게 정리한 문서 |
+| [`kstartup-curation-prompt.md`](./kstartup-curation-prompt.md) | AI에게 주는 큐레이션 지시문. `grants.json`의 항목 설명도 들어 있습니다 |
+| `scripts/` | 공고를 모으는 프로그램 (Python) |
+| `.github/workflows/` | GitHub에서 자동으로 수집하는 설정 |
+| `server/` | 개인 서버에서 매일 수집하는 설정 (선택) |
+
+## 직접 수집하고 싶다면 (개발자용)
+
+공고를 **이용만** 할 때는 필요 없는 단계입니다.
+
+1. [공공데이터포털의 K-Startup API](https://www.data.go.kr/data/15125364/openapi.do)에서 활용 신청을 하고 인증키(Decoding)를 받습니다.
+2. 저장소 폴더에 `.env.local` 파일을 만들고 `KSTARTUP_API_KEY=인증키`를 적습니다. 이 파일은 Git에 올라가지 않습니다.
+3. [uv](https://docs.astral.sh/uv/)를 설치하고 실행합니다.
+
+```
+uv run python scripts/generate.py
+```
+
+매일 자동으로 돌리려면 저장소를 Fork한 뒤 `Settings → Secrets and variables → Actions`에 `KSTARTUP_API_KEY`를 등록하고, `Actions` 탭에서 `Refresh grants`를 켜세요. GitHub의 해외 서버는 공공데이터포털 접속이 가끔 막혀서, 실패하면 새 서버에서 최대 5번까지 다시 시도합니다. 국내 서버가 있다면 [`server/`](./server)를 참고하세요.
 
 ## 라이선스
 
