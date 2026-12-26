@@ -2,11 +2,10 @@ name: Refresh grants
 
 on:
   schedule:
-    # 매일 KST 02:00 = UTC 17:00 (전날)
-    - cron: '0 17 * * *'
-    # 예비 실행: KST 10:23 = UTC 01:23. 위 실행이 실패한 날만 다시 수집한다.
-    # (cron 값을 바꾸면 아래 '수집이 필요한지 확인'의 조건도 같이 바꿀 것)
-    - cron: '23 1 * * *'
+    # 평소에는 국내 서버가 매일 KST 02:00에 수집한다(server/ 폴더).
+    # 이것은 예비 실행: 서버가 그날 갱신하지 못했을 때만 대신 수집한다.
+    # KST 05:00 = UTC 20:00 (전날). GitHub 사정으로 몇 시간 늦게 시작하기도 한다.
+    - cron: '0 20 * * *'
   workflow_dispatch: # 수동 트리거 허용
 
 permissions:
@@ -32,7 +31,7 @@ jobs:
       - name: 수집이 필요한지 확인
         id: check
         env:
-          IS_BACKUP: ${{ github.event.schedule == '23 1 * * *' }}
+          IS_BACKUP: ${{ github.event_name == 'schedule' }}
         run: |
           now=$(date -u +%s)
           echo "since=$now" >> "$GITHUB_OUTPUT"

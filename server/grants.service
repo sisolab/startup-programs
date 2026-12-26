@@ -1,0 +1,30 @@
+[Unit]
+Description=K-Startup 공고 수집
+Wants=network-online.target
+After=network-online.target
+# 처음 1번 + 재시도 3번. 그래도 안 되면 GitHub 예비 실행이 이어받는다
+StartLimitIntervalSec=4h
+StartLimitBurst=4
+
+[Service]
+Type=oneshot
+User=ubuntu
+ExecStart=/home/ubuntu/startup-programs/app/server/run.sh
+EnvironmentFile=/home/ubuntu/startup-programs/keys/api.env
+TimeoutStartSec=40min
+Restart=on-failure
+RestartSec=20min
+# 78 = 인증키 문제. 다시 해도 같으므로 재시도하지 않는다
+RestartPreventExitStatus=78
+
+# 다른 작업에 폐를 끼치지 않게
+Nice=10
+MemoryMax=300M
+TasksMax=64
+
+# 이 폴더 밖은 쓰지 못하고, 서버의 다른 열쇠는 보지 못하게
+NoNewPrivileges=yes
+ProtectSystem=strict
+ReadWritePaths=/home/ubuntu/startup-programs
+InaccessiblePaths=/home/ubuntu/.ssh
+PrivateTmp=yes

@@ -18,26 +18,17 @@ from urllib.parse import urlencode
 
 import requests
 from bs4 import BeautifulSoup
+from kstartup_api import PER_PAGE, fetch_api_page, get_api_key
+from runlog import CollectError, run
 
-API_URL = (
-    "https://apis.data.go.kr/B552735/kisedKstartupService01/"
-    "getAnnouncementInformation01"
-)
 DETAIL_BASE = "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do"
 
-PER_PAGE = 1000
 MAX_API_PAGES = 10
-# GitHub Actions(해외 IP)에서 apis.data.go.kr 접속이 간헐적으로 timeout됨
-# (2026-08 기준 최근 60회 중 8회). 한 번 실패로 죽지 않게 간격을 두고 재시도.
-API_RETRY_ATTEMPTS = 4
-API_RETRY_WAITS = (30, 60, 120)  # 재시도 사이 대기(초)
-# 접속 자체가 안 되는 서버는 기다려도 풀리지 않았음(2026-12 실패 6회 모두 첫
-# 페이지에서 4번 연속 timeout). 일찍 끝내고 워크플로가 새 서버에서 다시 시도.
-CONNECT_TIMEOUT_ATTEMPTS = 2
 STOP_AFTER_EMPTY = 2
 API_DELAY = 0.1
 DETAIL_DELAY = 0.5
 DETAIL_TIMEOUT = 20
+DETAIL_RETRY_WAITS = (15, 60)  # 실패한 상세 페이지만 모아 다시 받기 전 대기(초)
 FAILURE_ABORT_THRESHOLD = 0.5  # 실패율 50% 초과 시 abort
 
 KST = timezone(timedelta(hours=9))
@@ -111,52 +102,7 @@ def load_env_local() -> None:
             os.environ[key] = value
 
 
-def get_api_key() -> str:
-    key = os.environ.get("KSTARTUP_API_KEY")
-    if not key:
-        raise SystemExit("KSTARTUP_API_KEY 환경변수가 설정되지 않았습니다.")
-    return key
-
-
 # ─── K-Startup API ───
-def fetch_api_page(key: str, page: int) -> dict:
-    params = {
-        "serviceKey": key,
-        "page": page,
-        "perPage": PER_PAGE,
-        "returnType": "json",
-    }
-    url = f"{API_URL}?{urlencode(params)}"
-    last_error: Exception = RuntimeError("unreachable")
-    for attempt in range(1, API_RETRY_ATTEMPTS + 1):
-        try:
-            resp = requests.get(url, timeout=30)
-            resp.raise_for_status()
-            return resp.json()
-        except (requests.ConnectionError, requests.Timeout, ValueError) as e:
-            last_error = e
-        except requests.HTTPError as e:
-            # 4xx(인증키 오류 등)는 재시도해도 결과가 같으므로 즉시 중단
-            if e.response is not None and e.response.status_code < 500:
-                raise
-            last_error = e
-        if (
-            isinstance(last_error, requests.ConnectTimeout)
-            and attempt >= CONNECT_TIMEOUT_ATTEMPTS
-        ):
-            break
-        if attempt < API_RETRY_ATTEMPTS:
-            wait = API_RETRY_WAITS[min(attempt - 1, len(API_RETRY_WAITS) - 1)]
-            print(
-                f"[api] page {page} 시도 {attempt}/{API_RETRY_ATTEMPTS} 실패: "
-                f"{last_error} — {wait}초 후 재시도",
-                file=sys.stderr,
-                flush=True,
-            )
-            time.sleep(wait)
-    raise last_error
-
-
 def today_yyyymmdd() -> str:
     return datetime.now(KST).strftime("%Y%m%d")
 
@@ -164,12 +110,13 @@ def today_yyyymmdd() -> str:
 def fetch_all_active() -> list[dict]:
     """전체 모집중 공고 수집. 마감일 < 오늘은 제외. pbanc_sn dedup, 마감일 가까운 순."""
     key = get_api_key()
+    session = requests.Session()
     today = today_yyyymmdd()
     collected: list[dict] = []
     empty_streak = 0
 
     for page in range(1, MAX_API_PAGES + 1):
-        data = fetch_api_page(key, page)
+        data = fetch_api_page(session, key, page)
         items = data.get("data", []) or []
         active = [
             it
@@ -199,6 +146,9 @@ def fetch_all_active() -> list[dict]:
             f"[api] WARNING: MAX_API_PAGES({MAX_API_PAGES}) 도달. 일부 공고 누락 가능.",
             file=sys.stderr,
         )
+
+    if not collected:
+        raise CollectError("모집중 공고가 0건 — API 이상으로 보고 기존 결과를 유지")
 
     # pbanc_sn 기준 dedup
     by_sn: dict = {}
@@ -302,6 +252,13 @@ def fetch_detail(session: requests.Session, pbanc_sn) -> dict:
         )
     except requests.RequestException as e:
         return {"status": "error", "error": str(e), "url": url}
+    if resp.status_code != 200:
+        return {
+            "status": "error",
+            "error": f"HTTP {resp.status_code}",
+            "http_status": resp.status_code,
+            "url": url,
+        }
 
     html = resp.text
     soup = BeautifulSoup(html, "html.parser")
@@ -335,6 +292,38 @@ def fetch_detail(session: requests.Session, pbanc_sn) -> dict:
         "attachments": attachments,
         "text_length": len(text),
     }
+
+
+def fetch_details(session: requests.Session, sns: list) -> dict:
+    """상세 페이지를 모두 받고, 실패한 것만 모아 다시 받는다."""
+    details: dict = {}
+    pending = list(sns)
+    for round_no, wait in enumerate((0, *DETAIL_RETRY_WAITS), 1):
+        if not pending:
+            break
+        if wait:
+            print(f"[detail] 실패 {len(pending)}건 — {wait}초 뒤 재시도", flush=True)
+            time.sleep(wait)
+        total = len(pending)
+        still_failed = []
+        for idx, sn in enumerate(pending, 1):
+            if idx == 1 or idx % 25 == 0 or idx == total:
+                print(f"[detail] {round_no}회차 {idx}/{total}", flush=True)
+            details[sn] = d = fetch_detail(session, sn)
+            if d["status"] != "success":
+                still_failed.append(sn)
+                print(
+                    f"[detail] pbanc_sn={sn} {d['status']}: {d['error']} "
+                    f"(http={d.get('http_status')}, "
+                    f"섹션={d.get('section_count')}) {d['url']}",
+                    file=sys.stderr,
+                )
+            time.sleep(DETAIL_DELAY)
+        # 거의 다 실패하면 상대 서버 문제 — 더 두드리지 않고 바깥 재시도에 맡긴다
+        if len(still_failed) > len(sns) * FAILURE_ABORT_THRESHOLD:
+            break
+        pending = still_failed
+    return details
 
 
 # ─── 변환·포맷 유틸 ───
@@ -612,19 +601,12 @@ def main() -> None:
     except requests.RequestException as e:
         print(f"[main] 세션 초기화 실패 (계속 진행): {e}", file=sys.stderr)
 
-    stats = {"success": 0, "failed": 0, "error": 0}
-    items: list[dict] = []
     total = len(api_items)
-
-    for idx, api_item in enumerate(api_items, 1):
-        sn = api_item.get("pbanc_sn")
-        if idx == 1 or idx % 25 == 0 or idx == total:
-            print(f"[detail] {idx}/{total} (pbanc_sn={sn})", flush=True)
-        detail = fetch_detail(session, sn)
-        st = detail.get("status", "error")
-        stats[st] = stats.get(st, 0) + 1
-        items.append(build_item(api_item, detail))
-        time.sleep(DETAIL_DELAY)
+    details = fetch_details(session, [it["pbanc_sn"] for it in api_items])
+    items = [build_item(it, details[it["pbanc_sn"]]) for it in api_items]
+    stats = {"success": 0, "failed": 0, "error": 0}
+    for d in details.values():
+        stats[d["status"]] += 1
 
     failed_total = stats["failed"] + stats["error"]
     print(
@@ -634,12 +616,10 @@ def main() -> None:
     )
 
     if total > 0 and failed_total / total > FAILURE_ABORT_THRESHOLD:
-        print(
-            f"[main] FATAL: 실패율 {failed_total / total:.0%} > "
-            f"{FAILURE_ABORT_THRESHOLD:.0%}. 기존 결과물 유지 위해 abort.",
-            file=sys.stderr,
+        raise CollectError(
+            f"상세 페이지 실패율 {failed_total / total:.0%} > "
+            f"{FAILURE_ABORT_THRESHOLD:.0%}. 기존 결과물 유지 위해 중단"
         )
-        sys.exit(2)
 
     md_stats = {"success": stats["success"], "failed": failed_total}
 
@@ -665,4 +645,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    run(main)

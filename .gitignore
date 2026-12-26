@@ -19,3 +19,6 @@ credentials*
 
 # logs
 *.log
+
+# server/deploy.sh
+.deploy-tmp/
