@@ -1,15 +1,27 @@
-# 서버에서 매일 수집하기 (선택)
+# 공고를 직접 수집하기 (개발자용)
 
-GitHub Actions 대신 개인 리눅스 서버에서 매일 KST 02:00에 수집해 이 저장소에 올리는 설정입니다. 공고 파일을 이용만 할 때는 필요 없습니다.
+공고 파일을 이용만 할 때는 필요 없습니다. 먼저 [공공데이터포털의 K-Startup API](https://www.data.go.kr/data/15125364/openapi.do)에서 활용 신청을 하고 인증키(Decoding)를 받습니다.
 
-GitHub의 해외 서버에서는 공공데이터포털 접속이 가끔 막혀서 만들었습니다. GitHub Actions는 서버가 그날 갱신하지 못했을 때만 대신 수집합니다.
+- **내 컴퓨터에서 한 번**: 저장소 폴더의 `.env.local`에 `KSTARTUP_API_KEY=인증키`를 적고(Git에 올라가지 않습니다) [uv](https://docs.astral.sh/uv/)로 `uv run python scripts/generate.py`를 실행합니다.
+- **GitHub에서 매일**: 저장소를 Fork하고 `Settings → Secrets and variables → Actions`에 `KSTARTUP_API_KEY`를 등록한 뒤 `Actions` 탭에서 `Refresh grants`를 켭니다. 해외 서버라 공공데이터포털 접속이 가끔 막히며, 실패하면 최대 5번까지 다시 시도합니다.
+- **내 서버에서 매일**: 아래를 따릅니다. 매일 KST 02:00에 수집하고, GitHub Actions는 서버가 그날 갱신하지 못했을 때만 대신 수집합니다.
 
-## 필요한 것
+| 파일 (`scripts/`) | 하는 일 |
+| --- | --- |
+| `generate.py` | 전체 순서. 이것을 실행합니다 |
+| `kstartup_api.py` | 모집 중인 공고 목록 받기 |
+| `detail.py` | 상세 페이지의 본문과 첨부파일 받기 |
+| `render.py` | `grants.json`, `grants.md` 만들기 |
+| `runlog.py` | 기록 남기기, 인증키 가리기 |
+
+README 이미지는 `docs/src/`의 HTML을 고친 뒤 `bash docs/src/build.sh`로 다시 만듭니다.
+
+## 내 서버에 필요한 것
 
 - Ubuntu 24.04 (다른 systemd 배포판은 확인하지 않았습니다)와 `git`, `jq`, `python3-requests`
 - 사용자 이름이 `ubuntu`가 아니면 `grants.service`의 사용자와 경로를 고칩니다.
 
-## 설치
+## 서버에 설치
 
 1. 내 컴퓨터의 저장소 맨 위 폴더에서 코드를 올립니다. `uv`가 필요합니다.
    ```

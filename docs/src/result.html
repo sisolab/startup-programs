@@ -1,0 +1,64 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+.chat { padding:22px 26px 26px; }
+.me { margin-left:auto; width:fit-content; max-width:640px; background:var(--blue-soft); border-radius:16px 16px 4px 16px; padding:13px 16px; }
+.me .files { display:flex; gap:8px; margin-bottom:10px; }
+.tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+.tags span { background:#fff; border-radius:99px; padding:3px 11px; font-size:12.5px; color:#2b3b5f; }
+.ai { display:flex; gap:13px; margin-top:20px; }
+.face { flex:none; width:34px; height:34px; border-radius:11px; background:linear-gradient(135deg,#2457e6,#19b98a); display:grid; place-items:center; }
+.main { flex:1; }
+.sum { display:flex; align-items:center; gap:12px; margin:3px 0 4px; font-size:16.5px; font-weight:700; }
+h3 { display:flex; align-items:center; gap:8px; font-size:15.5px; margin:18px 0 8px; }
+h3 em { width:11px; height:11px; border-radius:50%; background:#18b26f; } h3.y em { background:#f5b21a; }
+h3 small { font-weight:400; color:var(--sub); font-size:12.5px; }
+table { width:100%; border-collapse:separate; border-spacing:0; border:1px solid var(--line); border-radius:12px; overflow:hidden; table-layout:fixed; }
+th { background:#f6f8fc; color:var(--sub); font-size:12px; text-align:left; padding:7px 13px; font-weight:600; }
+td { padding:12px 13px; vertical-align:top; border-top:1px solid var(--line); font-size:13.5px; }
+.d { font-weight:800; font-size:13px; border-radius:8px; padding:3px 9px; display:inline-block; background:var(--blue-soft); color:var(--blue); }
+.d.hot { background:var(--red-soft); color:var(--red); } .d.warm { background:var(--amber-soft); color:var(--amber); }
+.date { display:block; color:var(--sub); font-size:12px; margin-top:4px; }
+.t { font-weight:700; } .link { display:block; color:var(--blue); font-size:12.5px; margin-top:3px; }
+.money { color:var(--blue); font-weight:800; font-size:15px; } .more { color:#44506a; font-size:12.8px; }
+.f { position:relative; padding-left:21px; font-size:13px; } .f + .f { margin-top:4px; }
+.f::before { content:'✓'; position:absolute; left:0; top:3px; width:15px; height:15px; border-radius:50%; background:var(--green); color:#fff; font-size:10px; font-weight:900; line-height:15px; text-align:center; }
+.f.w { color:#7a4a05; } .f.w::before { content:'!'; background:#f0a21c; }
+</style>
+<body><div class="stage"><div class="window">
+<div class="bar"><i></i><i></i><i></i>AI 채팅</div>
+<div class="chat">
+  <div class="me">
+    <div class="files"><span class="file"><b>JSON</b>grants.json</span><span class="file md"><b>MD</b>kstartup-curation-prompt.md</span></div>
+    나에게 맞는 창업지원 공고를 골라줘.
+    <div class="tags"><span>개인사업자 1년차</span><span>서울</span><span>AI 업무 자동화 SaaS</span><span>개발 10년</span><span>만 35세</span><span>투자·사무공간 선호</span></div>
+  </div>
+  <div class="ai"><div class="face"><svg width="19" height="19" viewBox="0 0 24 24" fill="#fff"><path d="M12 1.5l2.6 7.9 7.9 2.6-7.9 2.6L12 22.5l-2.6-7.9L1.5 12l7.9-2.6z"/></svg></div>
+  <div class="main">
+    <div class="sum">모집 중인 공고 104건을 모두 검토했습니다.</div>
+
+    <h3><em></em>강력 추천 <small>지원 규모가 크거나 사업과 바로 맞는 공고</small></h3>
+    <table><colgroup><col style="width:108px"><col style="width:212px"><col style="width:222px"><col></colgroup>
+      <tr><th>D-day</th><th>공고</th><th>지원 내역</th><th>적합도</th></tr>
+      <tr><td><span class="d hot">D-1</span><span class="date">12-31 23:59</span></td>
+        <td><span class="t">스파크랩 SparkClaw 2기</span><span class="link">공고 바로가기 ↗</span></td>
+        <td><span class="money">투자 1억~2억원</span><div class="more">AI 크레딧, 부트캠프, TIPS 연계</div></td>
+        <td><div class="f"><b>5인 이하 AI 창업가</b> 대상</div><div class="f"><b>창업 3년 미만</b> 해당</div><div class="f w">평일 오후 오프라인 참석 필수</div></td></tr>
+      <tr><td><span class="d warm">D-6</span><span class="date">01-05 23:59</span></td>
+        <td><span class="t">디캠프 배치 10기</span><span class="link">공고 바로가기 ↗</span></td>
+        <td><span class="money">최대 20억원 투자 검토</span><div class="more">1:1 코칭, 사무공간 최대 18개월</div></td>
+        <td><div class="f"><b>전 분야 스타트업</b>, 1인 창조기업 가능</div><div class="f w">제품 출시 후 단계인지 확인 필요</div></td></tr>
+      <tr><td><span class="d">D-61</span><span class="date">03-01</span></td>
+        <td><span class="t">앤틀러코리아 인셉션 프로그램 9기</span><span class="link">공고 바로가기 ↗</span></td>
+        <td><span class="money">투자 40만 달러</span><div class="more">공동창업자 매칭, 시장 검증</div></td>
+        <td><div class="f"><b>예비창업자부터</b> 지원 가능</div><div class="f w">최종 심사를 통과해야 투자</div></td></tr>
+    </table>
+
+    <h3 class="y"><em></em>지역 매칭 <small>내 지역에서 신청할 수 있는 공고</small></h3>
+    <table><colgroup><col style="width:108px"><col style="width:212px"><col style="width:222px"><col></colgroup>
+      <tr><td style="border-top:0"><span class="d">D-18</span><span class="date">01-17 23:59</span></td>
+        <td style="border-top:0"><span class="t">광진경제허브센터 신규 입주기업</span><span class="link">공고 바로가기 ↗</span></td>
+        <td style="border-top:0"><span class="money">단독 사무공간</span><div class="more">5~16평, 최대 5년, 투자 연계</div></td>
+        <td style="border-top:0"><div class="f"><b>서울 · 창업 3년 미만</b> 해당</div><div class="f"><b>AI 데이터 솔루션</b> 특화 분야</div><div class="f w">본점 주소 이전 필요, 임대료 별도</div></td></tr>
+    </table>
+  </div></div>
+</div></div></div></body></html>

@@ -1,0 +1,36 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+.stage { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:34px; padding:28px; }
+.card { position:relative; background:#fff; border:1px solid var(--line); border-radius:18px; box-shadow:0 12px 30px rgba(28,52,110,.10); }
+.pic { height:206px; padding:18px; border-radius:18px 18px 0 0; display:flex; flex-direction:column; justify-content:center; gap:10px; overflow:hidden; }
+.c1 .pic { background:linear-gradient(160deg,#e3ebff,#f4f7ff); } .c2 .pic { background:linear-gradient(160deg,#dcf6ea,#f3fcf8); } .c3 .pic { background:linear-gradient(160deg,#fff0d3,#fffaf0); }
+.txt { padding:16px 20px 20px; } .txt h2 { display:flex; align-items:center; gap:10px; font-size:18.5px; } .txt p { color:var(--sub); font-size:14px; margin-top:6px; }
+.no { width:28px; height:28px; border-radius:50%; display:grid; place-items:center; color:#fff; font-size:14.5px; background:var(--blue); }
+.c2 .no { background:var(--green); } .c3 .no { background:#e08a00; }
+.card:not(:last-child)::after { content:''; position:absolute; right:-27px; top:94px; width:18px; height:18px; border:solid #8ea3cf; border-width:4px 4px 0 0; border-radius:3px; transform:rotate(45deg) scale(.8); }
+.box { background:#fff; border:1px solid var(--line); border-radius:12px; box-shadow:0 5px 14px rgba(28,52,110,.08); }
+.gh { padding:0; } .gh div { display:flex; align-items:center; justify-content:space-between; padding:10px 12px; font-size:12.5px; font-weight:600; }
+.gh .top { border-bottom:1px solid var(--line); background:#f8fafd; border-radius:12px 12px 0 0; }
+.icons { display:flex; padding:0!important; gap:6px; } .icons span { border:1px solid var(--line); background:#fff; border-radius:6px; padding:2px 8px; font-size:11px; color:var(--sub); display:grid; place-items:center; }
+.icons .dl { border:2px solid var(--blue); background:var(--blue); box-shadow:0 0 0 5px rgba(36,87,230,.18); padding:3px 8px; }
+.code { display:block!important; padding:11px 12px 14px!important; } .code u { display:block; height:7px; border-radius:4px; background:#dfe6f5; margin-top:7px; }
+.input { padding:10px; } .input .file { display:flex; margin-bottom:7px; font-size:11.2px; padding-right:6px; gap:7px; }
+.row { display:flex; justify-content:space-between; align-items:center; color:#9aa5ba; font-size:12.5px; margin-top:4px; }
+.clip { width:30px; height:30px; border-radius:9px; background:var(--green); display:grid; place-items:center; box-shadow:0 0 0 5px rgba(12,143,90,.16); }
+.ask { padding:12px 14px; font-size:12.8px; line-height:1.75; } .ask b { color:#a35f00; display:inline-block; width:44px; }
+.send { width:30px; height:30px; border-radius:9px; background:#e08a00; display:grid; place-items:center; box-shadow:0 0 0 5px rgba(224,138,0,.17); }
+</style>
+<body><div class="stage">
+<div class="card c1"><div class="pic"><div class="box gh">
+  <div class="top">grants.json<span class="icons"><span>Raw</span><span class="dl"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6.5 10.5L12 16l5.5-5.5M4 21h16"/></svg></span></span></div>
+  <div class="code"><u style="width:52%"></u><u style="width:84%"></u><u style="width:68%"></u><u style="width:76%"></u><u style="width:40%"></u></div></div></div>
+  <div class="txt"><h2><span class="no">1</span>파일 2개 받기</h2><p>파일을 열고 오른쪽 위<br>내려받기 버튼을 누릅니다.</p></div></div>
+<div class="card c2"><div class="pic"><div class="box input">
+  <span class="file"><b>JSON</b>grants.json</span><span class="file md"><b>MD</b>kstartup-curation-prompt.md</span>
+  <div class="row"><span class="clip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span>ChatGPT, Claude 등</div></div></div>
+  <div class="txt"><h2><span class="no">2</span>AI 채팅에 첨부</h2><p>새 채팅을 열고 두 파일을<br>함께 넣습니다.</p></div></div>
+<div class="card c3"><div class="pic"><div class="box ask">
+  <div><b>사업</b>AI 업무 자동화 SaaS</div><div><b>지역</b>서울</div><div><b>상태</b>개인사업자 1년차</div><div><b>선호</b>투자, 사무공간</div>
+  <div class="row"><span>내 조건 입력</span><span class="send"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V5M5.5 11.5L12 5l6.5 6.5"/></svg></span></div></div></div>
+  <div class="txt"><h2><span class="no">3</span>내 조건 보내기</h2><p>아래 문장을 붙여 넣고<br>내 정보로 바꿔 보냅니다.</p></div></div>
+</div></body></html>
