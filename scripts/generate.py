@@ -1,647 +1,80 @@
-"""K-Startup 모집중 공고를 받아 detail 페이지까지 fetch해서 grants.md + grants.json 생성.
+"""K-Startup에서 모집 중인 공고를 모아 grants.json과 grants.md를 만든다.
 
-환경변수:
+환경변수 (.env.local에 적어도 된다):
   KSTARTUP_API_KEY   (필수) 공공데이터포털 인증키
-  SAMPLE_LIMIT       (옵션) 처음 N건만 detail fetch — 로컬 테스트용
+  SAMPLE_LIMIT       (선택) 처음 N건만 받기 — 시험용
 """
 
 from __future__ import annotations
 
 import json
 import os
-import re
-import sys
-import time
-from datetime import UTC, date, datetime, timedelta, timezone
+from datetime import UTC, datetime
 from pathlib import Path
-from urllib.parse import urlencode
 
-import requests
-from bs4 import BeautifulSoup
-from kstartup_api import PER_PAGE, fetch_api_page, get_api_key
-from runlog import CollectError, run
+from detail import fetch_details
+from kstartup_api import fetch_active
+from render import build_item, build_markdown
+from runlog import KST, run
 
-DETAIL_BASE = "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do"
-
-MAX_API_PAGES = 10
-STOP_AFTER_EMPTY = 2
-API_DELAY = 0.1
-DETAIL_DELAY = 0.5
-DETAIL_TIMEOUT = 20
-DETAIL_RETRY_WAITS = (15, 60)  # 실패한 상세 페이지만 모아 다시 받기 전 대기(초)
-FAILURE_ABORT_THRESHOLD = 0.5  # 실패율 50% 초과 시 abort
-
-KST = timezone(timedelta(hours=9))
-
-HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/124.0.0.0 Safari/537.36"
-    ),
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-    "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.8",
-    "Referer": DETAIL_BASE,
-}
-
-# 페이지 검증용 키워드 — 페이지가 정상 detail인지 확인하는 용도
-VERIFY_KEYWORDS = {
-    "신청방법": ["신청방법"],
-    "신청대상": ["신청대상", "신청 대상"],
-    "제출서류": ["제출서류"],
-    "선정절차": ["선정절차", "선정 절차", "평가방법"],
-    "지원내용": ["지원내용", "지원 내용", "교육안내", "사업내용"],
-    "문의처": ["문의처", "문의"],
-}
-
-# 본문 종료 추정용 푸터/공통 안내 마커 (이 중 가장 앞에 나오는 것이 본문 종료)
-FOOTER_MARKERS = (
-    "본 저작물은",
-    "공공누리",
-    "첨부파일 일괄 다운로드",
-    "K-Startup에 공고되는 정보는",
-    "사업신청 바로가기",
-    "개인정보처리방침",
-    "이용약관",
-    "뉴스레터",
-    "©",
-    "K-Startup회원",
-    "ALL RIGHTS RESERVED",
-    "주소 : 우)",
-    "창닫기",
-    "이메일 아이디",
-    "이메일 도메인",
-    "※(유의)",
-    "(유의)해당 공고는",
-)
-
-# 첨부파일 파일명 패턴 (공백 포함 허용, 줄바꿈/탭/파일시스템 금지문자만 제외)
-ATTACHMENT_NAME_RE = re.compile(
-    r"([^\n\r\t/\\<>|:*?\"]+?\."
-    r"(?:hwpx?|pdf|docx?|xlsx?|pptx?|zip|jpe?g|png|gif|tiff?|bmp|txt|csv|tsv))",
-    re.IGNORECASE,
-)
-ATTACHMENT_NOISE_RE = re.compile(
-    r"(?:바로보기|다운로드|다운|preview|view|download)", re.IGNORECASE
+# 본문이 제대로 뽑혔는지 보는 낱말. 대부분의 공고에 두 가지 이상 들어 있다
+BODY_KEYWORDS = (
+    "신청방법",
+    "제출서류",
+    "선정절차",
+    "평가방법",
+    "지원내용",
+    "교육안내",
+    "사업내용",
 )
 
 
-# ─── 환경변수 ───
 def load_env_local() -> None:
-    """로컬 개발 시 .env.local 파싱 (dotenv 없이)."""
-    env_path = Path(".env.local")
-    if not env_path.exists():
+    path = Path(".env.local")
+    if not path.exists():
         return
-    for raw in env_path.read_text(encoding="utf-8").splitlines():
-        line = raw.strip()
-        if not line or line.startswith("#") or "=" not in line:
-            continue
-        key, _, value = line.partition("=")
-        key, value = key.strip(), value.strip()
-        if key and key not in os.environ:
-            os.environ[key] = value
+    for line in path.read_text(encoding="utf-8").splitlines():
+        key, sep, value = line.partition("=")
+        if sep and key.strip()[:1] not in ("", "#"):
+            os.environ.setdefault(key.strip(), value.strip())
 
 
-# ─── K-Startup API ───
-def today_yyyymmdd() -> str:
-    return datetime.now(KST).strftime("%Y%m%d")
+def warn_if_poor(items: list[dict]) -> None:
+    """K-Startup 페이지 모양이 바뀌면 알아챌 수 있게, 본문이 빈약한 공고를 센다."""
+    poor = [g for g in items if sum(k in g["detail_raw"] for k in BODY_KEYWORDS) < 2]
+    print(f"[main] 본문이 빈약한 공고 {len(poor)}/{len(items)}건")
+    if len(poor) > len(items) * 0.1:
+        print("[main] 경고: 10%를 넘음. 상세 페이지 모양이 바뀌었는지 확인 필요")
+        for g in poor[:10]:
+            print(f"  {g['pbanc_sn']} {len(g['detail_raw'])}자 | {g['title'][:50]}")
 
 
-def fetch_all_active() -> list[dict]:
-    """전체 모집중 공고 수집. 마감일 < 오늘은 제외. pbanc_sn dedup, 마감일 가까운 순."""
-    key = get_api_key()
-    session = requests.Session()
-    today = today_yyyymmdd()
-    collected: list[dict] = []
-    empty_streak = 0
-
-    for page in range(1, MAX_API_PAGES + 1):
-        data = fetch_api_page(session, key, page)
-        items = data.get("data", []) or []
-        active = [
-            it
-            for it in items
-            if it.get("rcrt_prgs_yn") == "Y"
-            and it.get("pbanc_rcpt_end_dt")
-            and str(it["pbanc_rcpt_end_dt"]) >= today
-        ]
-        print(
-            f"[api] page {page}: {len(items)}건 중 모집중·미마감 {len(active)}건",
-            flush=True,
-        )
-        collected.extend(active)
-
-        if not active:
-            empty_streak += 1
-            if empty_streak >= STOP_AFTER_EMPTY:
-                break
-        else:
-            empty_streak = 0
-
-        if len(items) < PER_PAGE:
-            break
-        time.sleep(API_DELAY)
-    else:
-        print(
-            f"[api] WARNING: MAX_API_PAGES({MAX_API_PAGES}) 도달. 일부 공고 누락 가능.",
-            file=sys.stderr,
-        )
-
-    if not collected:
-        raise CollectError("모집중 공고가 0건 — API 이상으로 보고 기존 결과를 유지")
-
-    # pbanc_sn 기준 dedup
-    by_sn: dict = {}
-    for it in collected:
-        by_sn[it["pbanc_sn"]] = it
-    items = list(by_sn.values())
-    items.sort(key=lambda x: str(x.get("pbanc_rcpt_end_dt") or "99999999"))
-    return items
-
-
-# ─── Detail fetch ───
-def make_detail_url(pbanc_sn) -> str:
-    params = {"schM": "view", "pbancSn": str(pbanc_sn)}
-    return f"{DETAIL_BASE}?{urlencode(params)}"
-
-
-CONTENT_SELECTOR = ".app_notice_details-wrap"
-
-
-def _normalize_body(text: str) -> str:
-    text = re.sub(r"[ \t]+", " ", text)
-    text = re.sub(r" *\n *", "\n", text)
-    text = re.sub(r"\n{3,}", "\n\n", text)
-    return text.strip()
-
-
-def extract_raw_body(soup: BeautifulSoup) -> str:
-    """본문 영역을 그대로 추출. 섹션 분리/정규화는 하지 않음 — AI가 자체 분석.
-
-    K-Startup detail 페이지의 본문은 `<div class="app_notice_details-wrap">`
-    안에 들어있다. 이 컨테이너만 잡으면 메뉴/팝업/푸터가 자연스럽게 제외됨.
-    selector를 못 잡는 페이지가 나오면 fallback으로 텍스트 컷 휴리스틱 사용.
-    """
-    container = soup.select_one(CONTENT_SELECTOR)
-    if container is not None:
-        return _normalize_body(container.get_text("\n", strip=True))
-    return _extract_raw_body_fallback(soup)
-
-
-def _extract_raw_body_fallback(soup: BeautifulSoup) -> str:
-    """Fallback: 컨테이너 selector 실패 시 텍스트 컷.
-
-    "닫기" 이후를 본문 시작으로 보고, FOOTER_MARKERS 중 가장 앞을 종료점으로.
-    """
-    for tag in soup.find_all(
-        ["script", "style", "noscript", "nav", "header", "footer"]
-    ):
-        tag.decompose()
-
-    text = soup.get_text("\n", strip=True)
-    cut_close = text.find("닫기")
-    start_idx = cut_close + len("닫기") if cut_close >= 0 else 0
-
-    end_idx = len(text)
-    for marker in FOOTER_MARKERS:
-        i = text.find(marker, start_idx + 50)
-        if i >= 0 and i < end_idx:
-            end_idx = i
-
-    return _normalize_body(text[start_idx:end_idx])
-
-
-def extract_attachments(soup: BeautifulSoup) -> list[dict]:
-    """첨부파일 a 태그에서 URL + 파일명 추출. 같은 URL은 dedup."""
-    seen: set[str] = set()
-    attachments: list[dict] = []
-    for a in soup.find_all("a", href=re.compile(r"/afile/fileDownload/")):
-        href = a.get("href") or ""
-        full = "https://www.k-startup.go.kr" + href if href.startswith("/") else href
-        if full in seen:
-            continue
-        seen.add(full)
-
-        # 파일명 탐색: a 태그 텍스트가 "다운로드/바로보기"라 빈약하므로
-        # 가장 가까운 li/td 부모에서 확장자 패턴을 가진 토큰 추출
-        name: str | None = None
-        for parent in a.parents:
-            if parent.name in ("li", "td", "tr"):
-                ptext = parent.get_text(" ", strip=True)
-                # "바로보기/다운로드" 노이즈 제거
-                ptext = ATTACHMENT_NOISE_RE.sub(" ", ptext)
-                ptext = re.sub(r"\s+", " ", ptext).strip()
-                m = ATTACHMENT_NAME_RE.search(ptext)
-                if m:
-                    name = m.group(1).strip(" .·-")
-                    break
-            if parent.name in ("body", "html"):
-                break
-        if not name:
-            name = a.get_text(strip=True) or "첨부파일"
-
-        attachments.append({"name": name, "url": full})
-    return attachments
-
-
-def fetch_detail(session: requests.Session, pbanc_sn) -> dict:
-    url = make_detail_url(pbanc_sn)
-    try:
-        resp = session.get(
-            url, headers=HEADERS, timeout=DETAIL_TIMEOUT, allow_redirects=True
-        )
-    except requests.RequestException as e:
-        return {"status": "error", "error": str(e), "url": url}
-    if resp.status_code != 200:
-        return {
-            "status": "error",
-            "error": f"HTTP {resp.status_code}",
-            "http_status": resp.status_code,
-            "url": url,
-        }
-
-    html = resp.text
-    soup = BeautifulSoup(html, "html.parser")
-    text = re.sub(r"\s+", " ", soup.get_text(" ")).strip()
-
-    sections_present = {
-        name: any(kw in text for kw in kws) for name, kws in VERIFY_KEYWORDS.items()
-    }
-    section_count = sum(sections_present.values())
-    is_list_page = "go_view(" in html and section_count < 3
-
-    attachments = extract_attachments(soup)
-
-    if section_count < 3 or is_list_page:
-        return {
-            "status": "failed",
-            "error": "missing_sections_or_list_page",
-            "http_status": resp.status_code,
-            "url": url,
-            "sections_found": sections_present,
-            "section_count": section_count,
-        }
-
-    return {
-        "status": "success",
-        "http_status": resp.status_code,
-        "url": url,
-        "sections_found": sections_present,
-        "section_count": section_count,
-        "raw_body": extract_raw_body(soup),
-        "attachments": attachments,
-        "text_length": len(text),
-    }
-
-
-def fetch_details(session: requests.Session, sns: list) -> dict:
-    """상세 페이지를 모두 받고, 실패한 것만 모아 다시 받는다."""
-    details: dict = {}
-    pending = list(sns)
-    for round_no, wait in enumerate((0, *DETAIL_RETRY_WAITS), 1):
-        if not pending:
-            break
-        if wait:
-            print(f"[detail] 실패 {len(pending)}건 — {wait}초 뒤 재시도", flush=True)
-            time.sleep(wait)
-        total = len(pending)
-        still_failed = []
-        for idx, sn in enumerate(pending, 1):
-            if idx == 1 or idx % 25 == 0 or idx == total:
-                print(f"[detail] {round_no}회차 {idx}/{total}", flush=True)
-            details[sn] = d = fetch_detail(session, sn)
-            if d["status"] != "success":
-                still_failed.append(sn)
-                print(
-                    f"[detail] pbanc_sn={sn} {d['status']}: {d['error']} "
-                    f"(http={d.get('http_status')}, "
-                    f"섹션={d.get('section_count')}) {d['url']}",
-                    file=sys.stderr,
-                )
-            time.sleep(DETAIL_DELAY)
-        # 거의 다 실패하면 상대 서버 문제 — 더 두드리지 않고 바깥 재시도에 맡긴다
-        if len(still_failed) > len(sns) * FAILURE_ABORT_THRESHOLD:
-            break
-        pending = still_failed
-    return details
-
-
-# ─── 변환·포맷 유틸 ───
-def split_csv(s) -> list[str]:
-    if not s:
-        return []
-    return [x.strip() for x in str(s).split(",") if x.strip()]
-
-
-def parse_date(s) -> date | None:
-    if not s:
-        return None
-    m = re.match(r"^(\d{4})(\d{2})(\d{2})", str(s).strip())
-    if not m:
-        return None
-    try:
-        return date(int(m[1]), int(m[2]), int(m[3]))
-    except ValueError:
-        return None
-
-
-def fmt_date(d: date | None) -> str:
-    return d.strftime("%Y-%m-%d") if d else ""
-
-
-def dday(end: date | None) -> int | None:
-    if not end:
-        return None
-    today = datetime.now(KST).date()
-    return (end - today).days
-
-
-def fmt_dday(n: int | None) -> str:
-    if n is None:
-        return ""
-    if n < 0:
-        return "마감"
-    if n == 0:
-        return "D-day"
-    return f"D-{n}"
-
-
-def normalize_text(s) -> str:
-    if not s:
-        return ""
-    t = str(s).replace("\r\n", "\n").replace("\r", "\n")
-    t = re.sub(r"[ \t]+\n", "\n", t)
-    t = re.sub(r"\n{3,}", "\n\n", t)
-    return t.strip()
-
-
-def truncate(s: str, n: int) -> str:
-    if len(s) <= n:
-        return s
-    return s[:n].rstrip() + "…"
-
-
-def safe_title(s: str) -> str:
-    return re.sub(r"[\[\]]", "", s).strip()
-
-
-# ─── 출력 빌더 ───
-def build_item(api_item: dict, detail: dict) -> dict:
-    start = parse_date(api_item.get("pbanc_rcpt_bgng_dt"))
-    end = parse_date(api_item.get("pbanc_rcpt_end_dt"))
-    return {
-        "pbanc_sn": api_item.get("pbanc_sn"),
-        "title": api_item.get("biz_pbanc_nm") or "(제목 없음)",
-        "organization": api_item.get("pbanc_ntrp_nm")
-        or api_item.get("sprv_inst")
-        or "",
-        "supervising_institution": api_item.get("sprv_inst"),
-        "category": api_item.get("supt_biz_clsfc"),
-        "region": api_item.get("supt_regin"),
-        "application_period": {
-            "start": fmt_date(start),
-            "end": fmt_date(end),
-            "d_day": fmt_dday(dday(end)),
-        },
-        "target": split_csv(api_item.get("aply_trgt")),
-        "startup_period": split_csv(api_item.get("biz_enyy")),
-        "age": split_csv(api_item.get("biz_trgt_age")),
-        "contact": api_item.get("prch_cnpl_no"),
-        "summary": normalize_text(api_item.get("pbanc_ctnt")),
-        "application_target_detail": normalize_text(api_item.get("aply_trgt_ctnt")),
-        "exclusion_target": normalize_text(api_item.get("aply_excl_trgt_ctnt")),
-        "preferential": normalize_text(api_item.get("prfn_matr")),
-        "detail_url": detail.get("url") or make_detail_url(api_item.get("pbanc_sn")),
-        "detail_fetch_status": detail.get("status"),
-        "detail_fetch_error": detail.get("error"),
-        "detail_raw": detail.get("raw_body") or "",
-        "attachments": detail.get("attachments") or [],
-    }
-
-
-def build_markdown(items: list[dict], fetched_at: datetime, stats: dict) -> str:
-    fetched_at_kst = fetched_at.astimezone(KST)
-    out: list[str] = []
-
-    out += [
-        "---",
-        "title: K-Startup 모집중 공고",
-        f"total: {len(items)}",
-        f"fetched_at: {fetched_at.isoformat()}",
-        f'fetched_at_kst: "{fetched_at_kst.strftime("%Y-%m-%d %H:%M KST")}"',
-        f"detail_fetch_success: {stats['success']}",
-        f"detail_fetch_failed: {stats['failed']}",
-        "source: https://www.data.go.kr/data/15125364/openapi.do",
-        "refresh: 매일 KST 02:00",
-        "---",
-        "",
-        f"# K-Startup 모집중 공고 ({len(items)}건)",
-        "",
-        (
-            "> 창업진흥원 K-Startup 공공데이터 API + 상세 페이지 파싱 결과. "
-            "마감일 가까운 순. 매일 KST 02:00 갱신."
-        ),
-        "",
-        (
-            f"상세 페이지 파싱 성공 **{stats['success']}건** / "
-            f"실패 **{stats['failed']}건**. "
-            "구조화 데이터는 [grants.json](./grants.json) 참고."
-        ),
-        "",
-        (
-            "**AI 사용 가이드:** 이 문서를 컨텍스트에 넣고 본인 프로필"
-            "(예비/창업기업, 업력, 연령, 지역, 분야)에 맞는 공고를 추천하도록 요청하세요."
-        ),
-        "",
-        "---",
-        "",
-    ]
-
-    for i, g in enumerate(items, 1):
-        title = safe_title(g["title"])
-        url = g["detail_url"]
-        out.append(f"## {i}. [{title}]({url})" if url else f"## {i}. {title}")
-        out.append("")
-
-        if g["organization"]:
-            out.append(f"- **기관**: {g['organization']}")
-        meta = []
-        if g["supervising_institution"]:
-            meta.append(f"주관 {g['supervising_institution']}")
-        if g["category"]:
-            meta.append(f"분야 {g['category']}")
-        if g["region"]:
-            meta.append(f"지역 {g['region']}")
-        if meta:
-            out.append(f"- {' · '.join(meta)}")
-
-        ap = g["application_period"]
-        if ap["end"]:
-            range_str = (ap["start"] + " ~ " if ap["start"] else "~ ") + ap["end"]
-            out.append(f"- **접수**: {range_str} ({ap['d_day']})")
-
-        if g["target"]:
-            out.append(f"- **신청 대상**: {', '.join(g['target'])}")
-        if g["startup_period"]:
-            out.append(f"- **창업 기간**: {', '.join(g['startup_period'])}")
-        if g["age"]:
-            out.append(f"- **대상 연령**: {', '.join(g['age'])}")
-        if g["contact"]:
-            out.append(f"- **문의**: {g['contact']}")
-
-        if g["summary"]:
-            out.append("")
-            out.append(truncate(g["summary"], 1000))
-
-        if g["application_target_detail"]:
-            out.append("")
-            out.append(
-                f"**신청 대상 상세**: {truncate(g['application_target_detail'], 500)}"
-            )
-        if g["preferential"]:
-            out.append("")
-            out.append(f"**우대 사항**: {truncate(g['preferential'], 400)}")
-        if g["exclusion_target"]:
-            out.append("")
-            out.append(f"**제외 대상**: {truncate(g['exclusion_target'], 300)}")
-
-        # Detail section: 원문 본문 그대로 (헤더·푸터만 제거)
-        out.append("")
-        out.append("### 상세 페이지 본문 (K-Startup 원문)")
-        out.append("")
-        if g["detail_fetch_status"] == "success" and g["detail_raw"]:
-            out.append(g["detail_raw"])
-        else:
-            err = g.get("detail_fetch_error") or "알 수 없는 오류"
-            out.append(
-                f"⚠️ 원문 fetch 실패 ({err}). "
-                f"[공식 페이지]({g['detail_url']})에서 직접 확인하세요."
-            )
-
-        if g["attachments"]:
-            out.append("")
-            out.append("**첨부파일**:")
-            for att in g["attachments"]:
-                out.append(f"- [{att['name']}]({att['url']})")
-        out.append("")
-
-    return "\n".join(out)
-
-
-# ─── 본문 추출 품질 통계 ───
-SECTION_CHECKS = [
-    ("신청방법", ["신청방법"]),
-    ("제출서류", ["제출서류"]),
-    ("선정절차", ["선정절차", "평가방법"]),
-    ("지원내용", ["지원내용", "교육안내", "사업내용"]),
-]
-
-
-def section_score(text: str) -> int:
-    return sum(any(kw in text for kw in kws) for _, kws in SECTION_CHECKS)
-
-
-def print_extraction_stats(items: list[dict]) -> None:
-    total = len(items)
-    if total == 0:
-        return
-    poor: list[tuple] = []
-    histogram = [0, 0, 0, 0, 0]  # score 0~4 count
-    for it in items:
-        raw = it.get("detail_raw") or ""
-        s = section_score(raw)
-        histogram[s] += 1
-        if s <= 1:
-            poor.append((it.get("pbanc_sn"), it.get("title") or "", len(raw), s))
-
-    poor_rate = len(poor) / total * 100
-    print(
-        f"[stats] 본문 추출 부실(0~1 섹션): {len(poor)}/{total}건 ({poor_rate:.1f}%)",
-        flush=True,
-    )
-    print(
-        f"[stats] 섹션 카운트 분포: 0={histogram[0]} 1={histogram[1]} "
-        f"2={histogram[2]} 3={histogram[3]} 4={histogram[4]}",
-        flush=True,
-    )
-    if poor:
-        print("[stats] 부실 샘플(최대 10건):", flush=True)
-        for sn, title, length, s in poor[:10]:
-            t = (title or "")[:50]
-            print(f"  pbancSn={sn} len={length:5d} sec={s}/4 | {t}", flush=True)
-    if poor_rate > 10:
-        print(
-            f"[stats] WARNING: 부실 추출 비율 {poor_rate:.1f}% > 10%. "
-            "selector 또는 페이지 구조 변경 가능성 점검 필요.",
-            file=sys.stderr,
-        )
-
-
-# ─── 메인 ───
 def main() -> None:
     load_env_local()
-    fetched_at = datetime.now(UTC)
-    fetched_kst = fetched_at.astimezone(KST).strftime("%Y-%m-%d %H:%M:%S KST")
-    print(f"[main] 시작 ({fetched_kst})", flush=True)
+    now = datetime.now(KST)
+    notices = fetch_active(now.strftime("%Y%m%d"))
+    if limit := os.environ.get("SAMPLE_LIMIT"):
+        notices = notices[: int(limit)]
+    print(f"[main] 모집중 {len(notices)}건")
 
-    api_items = fetch_all_active()
-    print(f"[main] API 결과: 모집중 {len(api_items)}건", flush=True)
-
-    limit = os.environ.get("SAMPLE_LIMIT")
-    if limit:
-        api_items = api_items[: int(limit)]
-        print(
-            f"[main] SAMPLE_LIMIT={limit} 적용 → {len(api_items)}건만 detail fetch",
-            flush=True,
-        )
-
-    session = requests.Session()
-    try:
-        session.get(DETAIL_BASE, headers=HEADERS, timeout=15)  # 쿠키 확보
-    except requests.RequestException as e:
-        print(f"[main] 세션 초기화 실패 (계속 진행): {e}", file=sys.stderr)
-
-    total = len(api_items)
-    details = fetch_details(session, [it["pbanc_sn"] for it in api_items])
-    items = [build_item(it, details[it["pbanc_sn"]]) for it in api_items]
-    stats = {"success": 0, "failed": 0, "error": 0}
-    for d in details.values():
-        stats[d["status"]] += 1
-
-    failed_total = stats["failed"] + stats["error"]
-    print(
-        f"[detail] 완료: success={stats['success']} "
-        f"failed={stats['failed']} error={stats['error']}",
-        flush=True,
-    )
-
-    if total > 0 and failed_total / total > FAILURE_ABORT_THRESHOLD:
-        raise CollectError(
-            f"상세 페이지 실패율 {failed_total / total:.0%} > "
-            f"{FAILURE_ABORT_THRESHOLD:.0%}. 기존 결과물 유지 위해 중단"
-        )
-
-    md_stats = {"success": stats["success"], "failed": failed_total}
-
-    json_payload = {
-        "fetched_at": fetched_at.isoformat(),
-        "fetched_at_kst": fetched_at.astimezone(KST).strftime("%Y-%m-%d %H:%M KST"),
+    details = fetch_details([n["pbanc_sn"] for n in notices])
+    items = [build_item(n, details[n["pbanc_sn"]], now.date()) for n in notices]
+    failed = sum("error" in d for d in details.values())
+    data = {
+        "fetched_at": now.astimezone(UTC).isoformat(),
+        "fetched_at_kst": now.strftime("%Y-%m-%d %H:%M KST"),
         "source": "K-Startup 공공데이터 API + detail page",
         "total": len(items),
-        "detail_fetch_success_count": stats["success"],
-        "detail_fetch_failed_count": failed_total,
+        "detail_fetch_success_count": len(items) - failed,
+        "detail_fetch_failed_count": failed,
         "items": items,
     }
     Path("grants.json").write_text(
-        json.dumps(json_payload, ensure_ascii=False, indent=2), encoding="utf-8"
+        json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    print("[main] grants.json 작성 완료", flush=True)
-
-    md = build_markdown(items, fetched_at, md_stats)
-    Path("grants.md").write_text(md, encoding="utf-8")
-    print(f"[main] grants.md 작성 완료 ({len(md):,} chars)", flush=True)
-
-    print_extraction_stats(items)
+    Path("grants.md").write_text(build_markdown(data), encoding="utf-8")
+    print(f"[main] 저장 완료 — 상세 성공 {len(items) - failed}건, 실패 {failed}건")
+    warn_if_poor(items)
 
 
 if __name__ == "__main__":
