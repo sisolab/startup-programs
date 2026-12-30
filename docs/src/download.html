@@ -1,0 +1,19 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+/* github-file.png: 실제 GitHub 파일 화면(778x337). 버튼 위치는 이 그림 기준 (628,175) 28x28 */
+.shot { position:relative; width:898px; height:389px; background:url(github-file.png) 0 0/898px 389px; }
+.shot::before { content:''; position:absolute; inset:245px 0 0; background:linear-gradient(rgba(255,255,255,.35),#fff 75%); }
+.ring { position:absolute; left:717px; top:194px; width:48px; height:48px; border:4px solid #f0366a; border-radius:13px; box-shadow:0 0 0 7px rgba(240,54,106,.2); }
+svg.arrow { position:absolute; left:640px; top:246px; }
+.tip { position:absolute; right:92px; top:290px; display:flex; align-items:center; gap:15px; background:#f0366a; color:#fff; border-radius:16px;
+  padding:13px 22px 13px 14px; font-size:19px; font-weight:700; line-height:1.4; box-shadow:0 12px 28px rgba(200,30,80,.3); }
+.tip span { width:52px; height:52px; border-radius:12px; background:#fff; display:grid; place-items:center; }
+.tip small { display:block; font-size:14px; font-weight:400; }
+</style>
+<body><div class="stage"><div class="window">
+<div class="bar"><i></i><i></i><i></i>github.com 파일 화면</div>
+<div class="shot"><div class="ring"></div>
+<svg class="arrow" width="120" height="50" fill="none" stroke="#f0366a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M101 44V12M89 22l12-12 12 12"/></svg>
+<div class="tip"><span><svg width="32" height="32" viewBox="0 0 16 16" fill="#1f2328"><path d="M2.75 14A1.75 1.75 0 0 1 1 12.25v-2.5a.75.75 0 0 1 1.5 0v2.5c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25v-2.5a.75.75 0 0 1 1.5 0v2.5A1.75 1.75 0 0 1 13.25 14Z"/><path d="M7.25 7.689V2a.75.75 0 0 1 1.5 0v5.689l1.97-1.969a.749.749 0 1 1 1.06 1.06l-3.25 3.25a.749.749 0 0 1-1.06 0L4.22 6.78a.749.749 0 1 1 1.06-1.06l1.97 1.969Z"/></svg></span>
+<div>이 버튼을 누르면 저장됩니다<small>파일 내용 바로 위, Raw 글자 오른쪽에 있습니다</small></div></div>
+</div></div></div></body></html>

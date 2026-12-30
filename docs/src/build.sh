@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     browser = p.chromium.launch(channel="msedge")
     page = browser.new_page(viewport={"width": 960, "height": 600}, device_scale_factor=2)
-    for name in ("result", "how-to"):
+    for name in ("result", "how-to", "download"):
         page.goto(Path(f"{name}.html").resolve().as_uri())
         page.locator(".stage").screenshot(path=f"../{name}.png")
 PY
