@@ -1,19 +1,19 @@
 ---
 title: K-Startup 모집중 공고
-total: 104
-fetched_at: 2026-12-29T17:00:08.413646+00:00
-fetched_at_kst: "2026-12-30 02:00 KST"
-detail_fetch_success: 104
+total: 106
+fetched_at: 2026-12-30T03:29:48.211265+00:00
+fetched_at_kst: "2026-12-30 12:29 KST"
+detail_fetch_success: 106
 detail_fetch_failed: 0
 source: https://www.data.go.kr/data/15125364/openapi.do
 refresh: 매일 KST 02:00
 ---
 
-# K-Startup 모집중 공고 (104건)
+# K-Startup 모집중 공고 (106건)
 
 > 창업진흥원 K-Startup 공공데이터 API + 상세 페이지 파싱 결과. 마감일 가까운 순. 매일 KST 02:00 갱신.
 
-상세 페이지 파싱 성공 **104건** / 실패 **0건**. 구조화 데이터는 [grants.json](./grants.json) 참고.
+상세 페이지 파싱 성공 **106건** / 실패 **0건**. 구조화 데이터는 [grants.json](./grants.json) 참고.
 
 **AI 사용 가이드:** 이 문서를 컨텍스트에 넣고 본인 프로필(예비/창업기업, 업력, 연령, 지역, 분야)에 맞는 공고를 추천하도록 요청하세요.
 
@@ -138,10 +138,10 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [01_공고문_UJTCF2027_한국스타트업_참가공모.pdf](https://www.k-startup.go.kr/afile/fileDownload/v13PjBtWJ2_NTFMdjx5fp4V4wOVJmKbE-xoC59FKtEeqUjtQ)
-- [02_양식1_참가신청서.docx](https://www.k-startup.go.kr/afile/fileDownload/v10n6YfXu0kH6XV0u07PJabXfIbcCWabAWaAJgqejDPpjTjQ)
-- [03_양식2_요르단진출_사업계획서.docx](https://www.k-startup.go.kr/afile/fileDownload/v1m52kB1ejMs7pCXYpC3pOomVPlA4Im0pETCDIsZS0Bd41Qg)
-- [04_양식3_개인정보_수집이용_동의서.docx](https://www.k-startup.go.kr/afile/fileDownload/v1_dOplRriO3lR7Vj7hwzQ5xAH2LQ-YamR64loNiE02f-TDg)
+- [01_공고문_UJTCF2027_한국스타트업_참가공모.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1kL3ezrNvKsf2_lRhRZ3la9FvssBufUrWAh0x6CYwcsCVxA)
+- [02_양식1_참가신청서.docx](https://www.k-startup.go.kr/afile/fileDownload/v1JwxYDclCpGX45jWx-aJOfBC4X3mtiFteT-DSXWb_yrgLSA)
+- [03_양식2_요르단진출_사업계획서.docx](https://www.k-startup.go.kr/afile/fileDownload/v15IdgypfHvZow_jRMrygsF6zn1a5AVcPI4JvL-F9XqSL_aQ)
+- [04_양식3_개인정보_수집이용_동의서.docx](https://www.k-startup.go.kr/afile/fileDownload/v1GOm0wwcI-Narx489CvCXK-a7SzRME0eQBkV1s275bApgUg)
 
 ## 2. [동작구 청석창업지원센터 공유오피스 입주기업(창업자 및 예비창업자) 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179997)
 
@@ -304,8 +304,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(붙임) 동작구 청석창업지원센터 공유오피스 입주기업 모집 공고문(안).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1JYOAR31Np-DJe2wpoHBs3zpYiUiIWHzPsVJ1wZ1L4CjB3A)
-- [(붙임) 신청서식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v15foQx1jwpRdLaR5Ni5Nd-rUfwKhlW2w4l4vPSyypHUCkZw)
+- [(붙임) 동작구 청석창업지원센터 공유오피스 입주기업 모집 공고문(안).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1ElXq0jh7ktkRBzOpUClEobc4WaXDfbmk1hlV3tU-Xa7wXw)
+- [(붙임) 신청서식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1K0EDwVWMsR0Lc2oISsnRXp4sA_6yGfCtVcHWUYIb_nkJ2w)
 
 ## 3. [KEA 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179984)
 
@@ -396,7 +396,7 @@ IoT가전개발및 데이터분석 수요기업 모집.pdf
 목록
 
 **첨부파일**:
-- [IoT가전개발및 데이터분석 수요기업 모집.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1eW9hjS4_i6-j7e5It9ppc6o8Vo_H-5Mllo2glIEuZxFYzw)
+- [IoT가전개발및 데이터분석 수요기업 모집.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1yX6RmVYGJ4mhiG6JwUMyGg0xKJC81WwPL2DyVSOuEiaRDQ)
 
 ## 4. [영산대학교 창업보육센터 2026년 신규입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178453)
 
@@ -522,9 +522,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[공고] 2026년 영산대 그린창업보육센터 창업자 및 예비창업자 모집 안내.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1VnAIBOzPbkZWWe91mPu9SMBLEnB1FTCF3KRK7TXtGoZNUw)
-- [붙임1.영산대학교 그린창업보육센터 입주공간 내부사진.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1ot7EPPhvkdcquG-CB1FEjQzzLUWyvgRk4bu7y3ZZP8CZHQ)
-- [붙임2.그린창업보육센터 평면도(4~6층).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1NjTJ2eirdUEH-mEhy6mgZO-yshmuM8EMm2ZuVtm8RWrUSw)
+- [[공고] 2026년 영산대 그린창업보육센터 창업자 및 예비창업자 모집 안내.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1IWMf64rrETR5s44K4Sdy8WSpW1sNOk3NY1YFM8pwWxJ3rw)
+- [붙임1.영산대학교 그린창업보육센터 입주공간 내부사진.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1AACbP2iYH2WoZbQOVLHYhwEydjZXHMK_LSfoTHh9TzgNfQ)
+- [붙임2.그린창업보육센터 평면도(4~6층).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1wujMAug7c6OTlJbapPln7jitFX1xLc9mejYm5J8YTpV4rg)
 
 ## 5. [테스티파이 「2026 벤처브릿지 오픈이노베이션」 2회차 '아산의 기술에 더 큰 세상을 연결하다' 참가 기업 모집의 건](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180023)
 
@@ -630,8 +630,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026 벤처브릿지 오픈이노베이션 2회차 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1AgMDI5eR2SzTkM8aiSrEkJaijKLbMtHODRzC6_fktrMn4w)
-- [2026 벤처브릿지 오픈이노베이션 2회차 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1I2XG2aZSt9Ik4IUTjm4qNiNgC8hSB7jJ9oJqq7ySK6lDrA)
+- [2026 벤처브릿지 오픈이노베이션 2회차 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1C2Hxoc-r6UnC3apvmvf6W7_fy8w4TEZHII4tkLQ7Hisbsg)
+- [2026 벤처브릿지 오픈이노베이션 2회차 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1qbHS8szH6hyGg15YP08ZXuN-2tXXnNw5r_9GHRCSOFkiFQ)
 
 ## 6. [26년 12월 스타트업 언론 홍보 지원사업 참가사 모집 공고(2차)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180020)
 
@@ -732,8 +732,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [언론 홍보 지원사업 안내문 및 보도문안 양식_온라인 접수_2026년.docx](https://www.k-startup.go.kr/afile/fileDownload/v1v-MWHRGI6rECHtjyZo9gTVeN9le80v-lLEI7-E3nh76Gcw)
-- [언론 홍보 지원사업 안내문 및 보도문안 양식_온라인 접수_2026년.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1DVqUxYaOCWXrXIV8vdPy-ROr9pVMaXUXipsZMrzQQZjQfg)
+- [언론 홍보 지원사업 안내문 및 보도문안 양식_온라인 접수_2026년.docx](https://www.k-startup.go.kr/afile/fileDownload/v1m9gTbT1ah7c0Vo5-CoamRGoLHV2aD9Q8KayAkej-njE6zg)
+- [언론 홍보 지원사업 안내문 및 보도문안 양식_온라인 접수_2026년.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1vDsMVfltjZdDCw9LQTqE57oUQqldwnqS1pPUmNDc1qK5JA)
 
 ## 7. [스파크랩 에이전틱 AI 시대, 1인·소규모 팀 창업가를 위한 프로그램 SparkClaw 2기 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180016)
 
@@ -837,8 +837,8 @@ K-Startup_스파크클로2기_포스터_대체텍스트.txt
 목록
 
 **첨부파일**:
-- [K-Startup_스파크클로2기_포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v15aJhLTZfB1YiegtgvUFzly9kH1gnvg0r7I6XQayCid7K_w)
-- [K-Startup_스파크클로2기_포스터_대체텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v1--eyLvUyUPdJBh2An2gRx65blIZOLzDbb3oACKFmwPpujw)
+- [K-Startup_스파크클로2기_포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1qwEGFGzmTFh5bKhJ6-fQ4EkdbR9t6M2Q6Cj46vsQUxZneg)
+- [K-Startup_스파크클로2기_포스터_대체텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v17IppZY-D_hOH4UaazcxyBxB3Xj97_ha6VJ_6e5TxXop1SA)
 
 ## 8. [2026 스타트업 언론홍보·미디어 콘텐츠 확산 지원사업 12월 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180010)
 
@@ -933,7 +933,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026 스타트업 언론홍보·미디어 콘텐츠 확산 지원사업 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1lgHeV6gZkp4hS2VZyyM7xr7cfJ9VWJPOMx4mlKjvkWrrnA)
+- [2026 스타트업 언론홍보·미디어 콘텐츠 확산 지원사업 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1tejYTQzm_FMKTpJCa4K0NuFQR5IxfgNpBjZPf6zhM5vzeg)
 
 ## 9. [2027년 창원시 1인창조기업지원센터 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180003)
 
@@ -1043,11 +1043,11 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임 4. 창업보육센터 운영 및 지원사업 통합관리지침(발췌, 제15조).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1AX2Ol0i9vQy9fbuk1tRs-wBiqlCLsPcUT-xUrbNapsGMtA)
-- [붙임 3. 창업보육센터 운영요령(중소벤처기업부고시)(발췌본).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1dCiyqizVY6eYQJVYs_p_aB33YOLk_QAY30EguHoxkoFtfQ)
-- [붙임 2. 센터 입주기업 선정평가표.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1BY45uzmBuYc6ckamqh99lHSf6MjJx1z-DHl_zeaJoG2HcA)
-- [붙임 1. (예비)창업기업 센터 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1FjrleVeaLuA9lkVR61V8fuzOD4OszhQJm_purcoK0v45Ow)
-- [2027년 창원시 1인 창조기업 지원센터 운영 신규 입주자 모집.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1HaA5MvxQDFXKRjvIUXJpzbhSz6iQbpBZdKAGYUpY1trb5w)
+- [붙임 4. 창업보육센터 운영 및 지원사업 통합관리지침(발췌, 제15조).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1E3wLyXrX-qBJKCo97eeVLA1Y6ADe0AgKJ0fF3XefVTGeaQ)
+- [붙임 3. 창업보육센터 운영요령(중소벤처기업부고시)(발췌본).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1twtLzFiBpHze7DOW9RZQOu93VAeKYdvLLWVKOLIiyzaucg)
+- [붙임 2. 센터 입주기업 선정평가표.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1ys2LNfcpF-SywJPLt-WofUn_2N1XrE0qcs-4Xxifm4zvMA)
+- [붙임 1. (예비)창업기업 센터 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1aqoDIQUETpVrcCD_51C9bWLpLk5mEM8z2mV2rsLhW6NvLw)
+- [2027년 창원시 1인 창조기업 지원센터 운영 신규 입주자 모집.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1EtuuwEukxDA5j07sJHln4mMgrQ5XCcf0yfHgQTwzLuKyuQ)
 
 ## 10. [2026년 특허출원·등록 비용 바우처 지원사업 19차(하반기 12차)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179996)
 
@@ -1138,9 +1138,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 19차 특허출원등록비용 지원사업 시행계획 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1frPakFZb3k4dVFNnTtMfXbxL07auToZyj-C9tVnqumcmfA)
-- [1. 2026년 특허출원·등록 비용 바우처 지원사업 참가신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1MPnrE_HhyRy8QYvTlnlROkrgt0G4R8_Qp1Q4RrptNKijFg)
-- [2. 2026년 특허출원·등록 비용 바우처 지원사업 신청서_개인정보동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1NwnGyvxR7pgA1ohYdlymw_UhTVD5ISBbdCKZmip0J8Pi_A)
+- [2026년 19차 특허출원등록비용 지원사업 시행계획 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1ZZxy20nZBZhQ9mGWCpgEOygqH9B5x052E59EmrVBwgWvAQ)
+- [1. 2026년 특허출원·등록 비용 바우처 지원사업 참가신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Co96JQoiSXuHY-sI_9SUMDEkY-N94WBkA4A9aps6F5pAQQ)
+- [2. 2026년 특허출원·등록 비용 바우처 지원사업 신청서_개인정보동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1lYUraYJu03cj478yCvaPOq6U6fmKFpEYYbOaBS6qB6-I4w)
 
 ## 11. [(상시) 한전KDN 서울본부 창업지원공간 'KDN 이음밸리' 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179976)
 
@@ -1338,9 +1338,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1. 입주기업 상시 모집 공고(안).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1LQq_jZm80Mge6SG88BwTCEGtkonc7i2dfX5JSnl8mocRTA)
-- [입주기업 상시 모집 공고 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1io3JNL0NxGsGPsfVsBUShgBxnUM6umpIkDi1HiBC7Xl8tA)
-- [입주기업 상시 모집 공고 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v17ID4SgNAwKYbjhWyWGq1PE26Yeuq8KUYOcJBpyBfiOdgLQ)
+- [1. 입주기업 상시 모집 공고(안).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1RtPVq5-bbJmqv_f-wLfPcDP7WGHpHU2FZktxDC19t-YDvA)
+- [입주기업 상시 모집 공고 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1RZCG_n8PoI4A8Oay2MjtMzM712Q2ft9Fcl0C8P5jzfYOsQ)
+- [입주기업 상시 모집 공고 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1TajesAgp80SNZ_5KywpJlEbDDbnUgiTZSyXSCDWs5cHqzA)
 
 ## 12. [2027년 서울창업성장센터 운영사업 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179969)
 
@@ -1483,12 +1483,12 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2027년 서울창업성장센터 운영사업 입주기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1EzsKLS5E9KzLE6QsoJW_e2ZXdOaVlY-hVp10Y-zEMajZ0Q)
-- [첨부1. 개인 및 기업정보 수집‧이용‧제공 동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1hTu5Vck7zO9Y-NaMEq3Q_lyLSyFxXXGSu7aB35qUxwhFWw)
-- [첨부2. 입주자격 요건 확인서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1hHjkj_KChvjUko5OzHXHW8v4tlxDZsWLHhDShmRKP2Y6eg)
-- [첨부3. 기업 현황 및 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1K9mVRcE9UcLd8b7t2ZvFK5Md4-Wwmsr2vF4YMDYmF8Otig)
-- [첨부4. 사업계획서(2027년 서울창업성장센터 운영사업)_참고용.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1vdaEABqb64WnzY-qVh9-yb5DaK3RhgNJA55vignZOYd1Eg)
-- [첨부5. 입주공간 사진_참고용.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1pPEsypREYkkDbuTVxnlYiyD9ESrqsfsd66jZN3p3ot4XmA)
+- [2027년 서울창업성장센터 운영사업 입주기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1wHcl8J-WeQ9g6oHnESABIu8r4G5w3Re-EJw2q4nQQ3gFnQ)
+- [첨부1. 개인 및 기업정보 수집‧이용‧제공 동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1v-dRFnTnHfWgTck5JC8q2um1sGGPpdx5ThzsEvlpXVahiA)
+- [첨부2. 입주자격 요건 확인서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1r5VkvaMmvEpbwiwCmFWirL7yq13GlwI2FXkKR3-0Lpz3JA)
+- [첨부3. 기업 현황 및 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1aI28BRG5XrBb36TfCX1IurFEJUptW0-ebBEm7NpEM3GRtg)
+- [첨부4. 사업계획서(2027년 서울창업성장센터 운영사업)_참고용.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1VE874aYP0HIaZD_zT6kFK1Iy_Sy35nuSAE9C8AzuhhDPqA)
+- [첨부5. 입주공간 사진_참고용.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1fYFKcLKe8RAf0bbtWuW5edc71jB8ywtZfqls8wz9SeBTzg)
 
 ## 13. [2026년 한라대학교 창업보육센터 12월 신규입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179938)
 
@@ -1601,7 +1601,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [한라대학교창업보육센터 입주신청서_202612.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1_M7rjGjQmzvQyQ_cQSDLAQCOLq8U9wtpmiaojY87UHmGNw)
+- [한라대학교창업보육센터 입주신청서_202612.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1UxjIm3kUX_3djNOGXmFKMbGu1sfaLoMXPcNeSCMohJAqNA)
 
 ## 14. [기술기반 성장유망기업 발굴 및 정부지원사업 연계 참여기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179937)
 
@@ -1718,8 +1718,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [기술기반 성장유망기업 발굴 및 정부지원사업 연계 참여기업 모집 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1_HMzjq2DQ2YJHzVTKNLArFHLx2B_ONNqP8JLYxQyPMt92g)
-- [기술기반 성장유망기업 발굴 및 정부지원사업 연계 참여기업 모집.txt](https://www.k-startup.go.kr/afile/fileDownload/v1nI4RdV0x5w1d7KWpSmf6djqFkO01z7bee5EzKoWFGYVAcw)
+- [기술기반 성장유망기업 발굴 및 정부지원사업 연계 참여기업 모집 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1B2NpJXIzGKGZ9QxKVu4RaYdJN8Zuu2SGa6sOOmzEThIG1A)
+- [기술기반 성장유망기업 발굴 및 정부지원사업 연계 참여기업 모집.txt](https://www.k-startup.go.kr/afile/fileDownload/v1XWdLOJVcrIv9M6YHhKGzOfvJADXgI8FGczX4jRwO735O6w)
 
 ## 15. [2026년 12월 초기 창업기업 대상 벤처기업 인증 행정자문&전략 수립 기업모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179933)
 
@@ -1839,10 +1839,10 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1zutwvrpEHII4vS3hSRLCedMzrCLkhFnQUKfNoeQN59K47w)
-- [포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1FA-H8t-i_ZTcvn2zi4xG_-bkIxuJdzvx8RD3h7CESCzAWA)
-- [포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v11ZQMODQp4rh5GC2P_6oWSYk2Bugh5wLBdkUOjfrjgebBiQ)
-- [개인정보 수집‧이용 제공 동의서.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1mqXOGoVC5qJfeQ2Jryv5GzFA8puAAhTYgsZSW70XV4cU2g)
+- [공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1ckhaDqg6Kn_Hk77GoU2jL86KqZWcwblX4MVNk01_tfv4sw)
+- [포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1-yr6tVRN8tort3uZbxhr1aCNQuvdm0cGrfZYvuDTcJCnyw)
+- [포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1-hROr8-DMgSO6IvvxP609IKApS3ZFZAun93s2QdhjkKhKA)
+- [개인정보 수집‧이용 제공 동의서.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1MDmROUSFBo8r7N9ErS7h1ydqZvynNbSun2uNO2w2GDtoXw)
 
 ## 16. [충북대학교 『글로벌(G)테크벤처센터(BI) 』 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179930)
 
@@ -1987,9 +1987,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1.(제출필수)_글로벌 G테크벤처센터 입주기업 요약서.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1gIquvxIdDPo23tRaAN5b6OyR8POlpIN9hSmkI3C0a8SYBA)
-- [2.(제출필수)_글로벌 G테크벤처센터 입주신청서(사업계획서 포함).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1v1xUHZH_z3MUtToydOwGsT_-FyPXzg8O512cf8aS2zCWSg)
-- [충북대학교 G테크벤처센터 입주기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1MF07vG5IIAAXDM1gC2BB4IXoB6tF26fhsPx11MT56t1u6w)
+- [1.(제출필수)_글로벌 G테크벤처센터 입주기업 요약서.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1GPGMxo0BKoUHaoL0bttDU0W1ZCQvVfGoSjC-y1_RGtyK-g)
+- [2.(제출필수)_글로벌 G테크벤처센터 입주신청서(사업계획서 포함).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1tBHR8OeDh1Kkd3hsiptmh5ZZ01XxelVrTn2I7IoyFOWpGg)
+- [충북대학교 G테크벤처센터 입주기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Hbomm8FbkP8WbDD6JuyvAr7EpW7bdts8KnSYG7B4XNr2BA)
 
 ## 17. [2026 벤처확인 인증준비기업 맞춤형 무료 진단 지원사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179925)
 
@@ -2098,8 +2098,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026 벤처확인 인증준비기업 맞춤형 무료 진단 지원사업.jpg](https://www.k-startup.go.kr/afile/fileDownload/v19gR08lK6PkfLRwvGKlbn4uAEztF3FBZX96d0hLslAZcL-A)
-- [2026 벤처확인 인증준비기업 맞춤형 무료 진단 지원사업.txt](https://www.k-startup.go.kr/afile/fileDownload/v1ikEcC3qjTft-r6x_xMNJvgX2huhgdv2Lo1RW2x6WItyiHw)
+- [2026 벤처확인 인증준비기업 맞춤형 무료 진단 지원사업.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1e7ociF0quKTxsT7Kk0ATzF8s_jKhx999q26FoKDqSI_jfQ)
+- [2026 벤처확인 인증준비기업 맞춤형 무료 진단 지원사업.txt](https://www.k-startup.go.kr/afile/fileDownload/v1Xi7IBefcoG4Z3AbVgD19ACwQ80j13anlcpOTLACe4MQSAw)
 
 ## 18. [2026년「스마트제조창업 팩토리관」입주기업 추가 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179921)
 
@@ -2202,8 +2202,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임 1. 2026년「스마트제조창업 팩토리관」입주기업 추가 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1zZQvYOYQpGtxxf9MDCa1K2qvJ1rb_vdAQYJMld7VFaVaQw)
-- [붙임 2. 2026년「스마트제조창업 팩토리관」입주기업 추가 모집 공고_서식.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Isc_qbO03XiHYhg233XPsgWDfNoAUimI76TIBC87kX3U3g)
+- [붙임 1. 2026년「스마트제조창업 팩토리관」입주기업 추가 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1p4gq9CdbhibZEXQtbjCO3J6QkjL3OfzHV_sdG5i-H1kaCA)
+- [붙임 2. 2026년「스마트제조창업 팩토리관」입주기업 추가 모집 공고_서식.hwp](https://www.k-startup.go.kr/afile/fileDownload/v17yHiOcQ7BtkRFQlslHijHRwCTmXmkIwD2qIB6GRWUrZxmA)
 
 ## 19. [안양대학교 창업보육센터 2026년 하반기 신규 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179866)
 
@@ -2344,10 +2344,10 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [안양대학교 창업보육센터 입주신청서(2026).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1-oVh6zd-fyeBZYB16PBlK7FYmPSmc1NWigDKE_lfGc7ZfA)
-- [안양대학교 창업보육센터 개인정보 이용동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1kES3Mlscx15m-dShI-UI8UG9zYtWQ-BYMMo8_DaWt1Xybw)
-- [안양대학교 창업보육센터 입주공간 사진(1506호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1UkPNuIDXQZKkpcWGwvQp0swRN51y2Vxl_vXHcD23iJh3ng)
-- [안양대학교 창업보육센터 입주공간 사진(1507호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1efE8FXpDZMEY_R8I8QEjcOujb8o1l0aAP2GxntLvMqQMFA)
+- [안양대학교 창업보육센터 입주신청서(2026).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1KlhwEikydi29CP5MNpNy130ndIQGKbkdwANxHO-Jwuu53Q)
+- [안양대학교 창업보육센터 개인정보 이용동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1o191xdNXh69n2w-qykrWqj268cFG-Cy2rpaGTSR-oD4Tiw)
+- [안양대학교 창업보육센터 입주공간 사진(1506호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1v2w0yr0d4NiC-w0t7GVJzkmMrbTC_pb_FKQI5ANcetA2LQ)
+- [안양대학교 창업보육센터 입주공간 사진(1507호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Bh5swNnWZtmMLMTErWzVc620dzA1JfNcUokA75V7xFuizA)
 
 ## 20. [강동구 청년해냄센터 취약분야 상시 컨설팅 12월 참가자 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179853)
 
@@ -2447,8 +2447,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [포스터_취약분야 상시 컨설팅_2026년.png](https://www.k-startup.go.kr/afile/fileDownload/v15Bd5smPxTxBxAYLsn5440_va2q6RQiXnOEeFJvKZMwdaqg)
-- [포스터_취약분야 상시 컨설팅_2026년.txt](https://www.k-startup.go.kr/afile/fileDownload/v1b3SzD7YdSpXD6GItQmbu2JAtpStjqqN2l-ZslctzKgHTtA)
+- [포스터_취약분야 상시 컨설팅_2026년.png](https://www.k-startup.go.kr/afile/fileDownload/v1lkFXIegQ0nE6lTN-TZgZ-qHRcqZBodIHyWkG6s-eFQASxg)
+- [포스터_취약분야 상시 컨설팅_2026년.txt](https://www.k-startup.go.kr/afile/fileDownload/v1uNNvZA1ONLTwcWGjxyTPzqTzZAqHj7qmCJAELrSx7pml1w)
 
 ## 21. [2026년 청주미래누리터(공공지식산업센터) 입주기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179704)
 
@@ -2564,14 +2564,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 청주미래누리터 입주기업 모집공고_261103.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1n6BjLb52pd5lGOht771j5tABb_ZqftqLdbTbvXE9WNcLLw)
-- [(양식)_청주지식산업센터_입주신청서 등.hwp](https://www.k-startup.go.kr/afile/fileDownload/v13WWEuh3WvKUSwWUkP90Xcx3-194409A4mlXO_ottO2H8Fw)
-- [101호.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1NaSpPdwhGuGSQi-P6GS_SWIbwElT2MVGdhgtnbt2XVrDGg)
-- [101.txt](https://www.k-startup.go.kr/afile/fileDownload/v1RKZxukiBMArXLUEHdOvaGS5qXZHZqdycRBOh2BpvW029_w)
-- [102호.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1JkGZnkhDO8IhqE_5XGCZX8yU7VpSjDw3Bi3njuIy8iekzw)
-- [102.txt](https://www.k-startup.go.kr/afile/fileDownload/v1tCc_5g1eYib9MWj2OgmLJ-VVnPK3toYn9QDD77j4upB7FA)
-- [103호.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1UGqVQ6X4Bo3U9KwY9lbowcZNVNlTBUdVBu04RX7XWVmTsA)
-- [103.txt](https://www.k-startup.go.kr/afile/fileDownload/v1NyV2oRYtMVnwF6WAtSGSqhY7DNYfG3IqLfvtIbiQNfVsbQ)
+- [2026년 청주미래누리터 입주기업 모집공고_261103.pdf](https://www.k-startup.go.kr/afile/fileDownload/v13BeRCNVGJdFX6gD6a_x-RAEwu_Dj5ySyQ4kMBGSg9ZRlnA)
+- [(양식)_청주지식산업센터_입주신청서 등.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1cRUYbwmKFgB9Rh6dbUUZWO9oeyr03wFeL8tBFd6L55Pevg)
+- [101호.jpg](https://www.k-startup.go.kr/afile/fileDownload/v15ExhPMl5SqF3zRTYrxcE1-dTp98xDZb1YKwneba23WpILw)
+- [101.txt](https://www.k-startup.go.kr/afile/fileDownload/v1BKSIDqXawyufDKCo6rWO8C9AvXEwuAa5h9yft5cjsF_osQ)
+- [102호.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1Neg-umI9Faswgs4l9_nzH9z7yB2ocPOcD4jCkEoBu4LGdg)
+- [102.txt](https://www.k-startup.go.kr/afile/fileDownload/v1CeShdaIMGlA33SKTPQ5bgYAYasQteB8Trux8PW_R8LuGxg)
+- [103호.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1iwN3zIbMrsX9zWaRGfdRe9C90F11QQ3C_Ld9rDE-82M8Mg)
+- [103.txt](https://www.k-startup.go.kr/afile/fileDownload/v1Zwwq5Re586VP8ggSksAj2N8QV9-hfBuRAs4b8LOkdhDnSQ)
 
 ## 22. [2026 대덕특구 딥테크 혁신성장 플랫폼(전략기술 발굴 및 매칭) (11/1 ~ 12/31)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179675)
 
@@ -2661,8 +2661,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [딥테크혁신성장플랫폼_공공기술_11월~12월.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1YlIbAO1M8U-z8xOxdSJEsJ8B5JOml6dJcG11F85CEQHZHQ)
-- [[붙임1] 기술수요조사서_양식.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1oxLEV6t5jLBcS8pFMCh4u2_OpQQfQ_CiREsg5-aATxRqNw)
+- [딥테크혁신성장플랫폼_공공기술_11월~12월.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1jro7J8kIP-4JIsZGNpRILAT-jTSRdH2oTs5amAcmc_lDEg)
+- [[붙임1] 기술수요조사서_양식.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1PKOPxxPHD4calCg3iiLv0kNNE0qfV_ElEJIEPUyfEFJ2wQ)
 
 ## 23. [글로벌 행사 운영 지원을 위한「아네스노트」컨퍼런스·강의 통역 이용권 지원(11월)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179618)
 
@@ -2847,7 +2847,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [포스터_BAN 포럼 지원_260914(QR 수정).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1e286IEq8BQgJscZBPISX0ZOZ1UrvPKJYHUh9pVTEsQftJw)
+- [포스터_BAN 포럼 지원_260914(QR 수정).pdf](https://www.k-startup.go.kr/afile/fileDownload/v15UR1FQDdkUZclBrE3mUzNMdZ5WRakZV9SjXNZYq7z37xBQ)
 
 ## 25. [2026 하반기 스타트업·소상공인 언론홍보 무료 기사 배포 지원사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178990)
 
@@ -2970,8 +2970,8 @@ e-news25 언론홍보지원.txt
 목록
 
 **첨부파일**:
-- [e-news25 언론홍보지원.png](https://www.k-startup.go.kr/afile/fileDownload/v1cgajCcNG3y-3uSMvHeGkk-k52h4r06T_z2hdDCLta-uw5w)
-- [e-news25 언론홍보지원.txt](https://www.k-startup.go.kr/afile/fileDownload/v1guiuUGbeXDfjUUg7E1dtIJFDNmKBxRtybd5TfB1mYTqUzQ)
+- [e-news25 언론홍보지원.png](https://www.k-startup.go.kr/afile/fileDownload/v1fQfaw23qDfwyyJfMDRPcPHaZGQU4axPsNmlupcBnMnZ3lw)
+- [e-news25 언론홍보지원.txt](https://www.k-startup.go.kr/afile/fileDownload/v12byv9-XZp_7kMb5vL3ZcA-7jh3sBADjce-hH0EnUOQ5DsA)
 
 ## 26. [한동 알럼나이 파운더스 - 한동대 출신 창업가를 찾습니다!](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178850)
 
@@ -3066,8 +3066,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [한동알럼나이파운더스(a2).pdf](https://www.k-startup.go.kr/afile/fileDownload/v11TeUIYBwLlu6D0ZGJD8fBUJn-DcE6Fe4DibAcXzJV_qn2g)
-- [한동알럼나이파운더스(a2)_링크추가.txt](https://www.k-startup.go.kr/afile/fileDownload/v1XGaQ1ejcVKuWF9v7sjO2mXXJigzV5dh7cakK5nFigzDoyg)
+- [한동알럼나이파운더스(a2).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1eFNIveHLYFpsGixgy63vG0GlbvpvxJpftV1z-dQ_Dd-uWA)
+- [한동알럼나이파운더스(a2)_링크추가.txt](https://www.k-startup.go.kr/afile/fileDownload/v1NxDgGVHVXu3XcEVIpFTAo7IYdSitEZ57AC1-vodqVL2YEw)
 
 ## 27. [2026 명지전문대학 MJC 창업보육(Ⅰ)센터 신규 입주기업 상시모집 안내](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178835)
 
@@ -3204,11 +3204,11 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1. [공고문] 명지전문대학 창업보육센터 입주기업 모집(2026)_최종.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1roheVrhMCvhZ1m3DFXk9RblAiNmUGfdt-9qIpwYz5VIrSw)
-- [2. [명지전문대학] 창업보육센터_입주_신청서 및 사업계획서 양식 1부.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1I1nJM1Bm4i_Sy-gMi2KRbRmMBS4wYXcnpY74zaeERxhA8w)
-- [(포스터) 명지전문대학 창업보육센터 입주기업 상시모집.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1prdCM3nXCuFuQqJSkR4t2YqIMeNzQWmuWL8uOpZfppzuYQ)
-- [(포스터)명지전문대학 창업보육센터 입주기업 상시모집_텍스트.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1M3Y3UTqtXZv5DYXycD0f-RfHCqBMv-OO5gkHqGmtKOXNug)
-- [창업센터 공간사진.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1gTQxtR42u2Lt7mZawE24y6Du_xt6TDjCGHWHq29Upgx9Ag)
+- [1. [공고문] 명지전문대학 창업보육센터 입주기업 모집(2026)_최종.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1VRCQk_xFdO_DkjEOfmFZF1GpSnVu5R9bW_v9wZiigS7DCQ)
+- [2. [명지전문대학] 창업보육센터_입주_신청서 및 사업계획서 양식 1부.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1uKn3IJMjf2qCYcI_PruYa9sSA-VwnZ4bosjHA9YxLQqlSQ)
+- [(포스터) 명지전문대학 창업보육센터 입주기업 상시모집.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1M4nP6uXfTO5NaZn45koEhSJpqdw9InHTAitrkMqgl0OkOA)
+- [(포스터)명지전문대학 창업보육센터 입주기업 상시모집_텍스트.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v14wk88kTNAhiNw9ZThyeU89CaYUx1WVfgDpkghy4UIcas8Q)
+- [창업센터 공간사진.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1yXb8dQ4VN9safnqA04wed79_KZaRlTIVKfNaBx4lkIoSfQ)
 
 ## 28. [안양대학교 창업보육센터 2026년 하반기 신규 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178527)
 
@@ -3349,10 +3349,10 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [안양대학교 창업보육센터 입주신청서(2026).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1oA0JJJP-HS7Tx-vpK0n_hNaiTZ-O07H2J4rFf3Ih7QbJpQ)
-- [안양대학교 창업보육센터 개인정보 이용동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1VLQlABBIGJ4YiDKxw6JkZoDL9hYW3eD3glofXKyJ5Gi6sw)
-- [안양대학교 창업보육센터 입주공간 사진(1506호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1xJ3ASt6XkzGLRkfEpGV1E2crv0tAwwIzP91OKv9t0QnR4g)
-- [안양대학교 창업보육센터 입주공간 사진(1507호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1nzaHAXoEsG8x8EZEu8ABZM-bHHuyAd08jPhVEBm0k_LwIw)
+- [안양대학교 창업보육센터 입주신청서(2026).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1fzuFm0IjR92hXirL0x2ub2JeGH6lLQCyOaI0m38xvewGew)
+- [안양대학교 창업보육센터 개인정보 이용동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1QcQcuY8GdaUvkcZVrShHNILiXfoz7C7SDYU-koFrAwC_yg)
+- [안양대학교 창업보육센터 입주공간 사진(1506호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1-LMp5ZwlFKODDobshHqrARWAkXw2O4Zis6TqcWMOG9SjXw)
+- [안양대학교 창업보육센터 입주공간 사진(1507호).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Sd2UtuJGOPiHYkcxYT8c8O4NNw6J2owawchzK5aLTlDq5w)
 
 ## 29. [제주창조경제혁신센터「상시매칭 오픈이노베이션 플랫폼」수요기업 및 스타트업 상시 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178489)
 
@@ -3440,8 +3440,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[붙임] (포스터) 상시매칭 오픈이노베이션 플랫폼_최종.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1WsKJi4XYLwm2PpM13h-XNoDsKQ2rjpoZzMOcv9ajQo3bew)
-- [[붙임] (포스터) 상시매칭 오픈이노베이션 플랫폼_최종.hwp](https://www.k-startup.go.kr/afile/fileDownload/v15AZ5VjfqRLIL64yE04r5bNM1IUHRdI23G3lCNSGKjfgtfw)
+- [[붙임] (포스터) 상시매칭 오픈이노베이션 플랫폼_최종.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1t4YqnOgTEU2mORd66ZIaIf35-oLZ-ijPZbFr_ZES6c8OzA)
+- [[붙임] (포스터) 상시매칭 오픈이노베이션 플랫폼_최종.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1b7GFyhB6SAwVMJpqy0S1DXVwpyfxLZ9x7azB93qIfZtdwg)
 
 ## 30. [2026년 서울 기후테크 기업 및 예비창업자를 위한 멘토링 지원사업 안내](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178445)
 
@@ -3541,9 +3541,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1. 2026 서울기후테크산업지원센터 경영 및 기술컨설팅(멘토링) 안내문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1oQUciCv-fozhuLWuLHOBZC8CtROuajgqCXYexP6vfuOI9w)
-- [2. 멘토링_신청서_(기업명)_(멘토성명)_(차수)_(신청일자26.mm.dd).hwp](https://www.k-startup.go.kr/afile/fileDownload/v14ORiP6FoxdKLcWzPRP6mu6uz1Bc0doBsJtiLHtmP37lurA)
-- [3. 시스템_정보활용_동의서(멘티).hwp](https://www.k-startup.go.kr/afile/fileDownload/v19Kqr2FZ4MQax-3sbCHGHfIkhQuOEvomEBeud-3CvDe34vw)
+- [1. 2026 서울기후테크산업지원센터 경영 및 기술컨설팅(멘토링) 안내문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1gKjSjFWhzakPf6iPQ6mMTgF5HEIRPmNSwIooQLRSKCXk2g)
+- [2. 멘토링_신청서_(기업명)_(멘토성명)_(차수)_(신청일자26.mm.dd).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1L_iW4v50i7ySIoPaxo9arofxV4IntmEs7buEFZVg0NbMLw)
+- [3. 시스템_정보활용_동의서(멘티).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1haxfZQWojuV801gqZhRhh_lIwNm2XWIqMg4vqSqF66hT8w)
 
 ## 31. [한국폴리텍Ⅱ대학 창업보육센터 입주기업 상시 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178214)
 
@@ -3667,9 +3667,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년도 한국폴리텍Ⅱ대학 창업보육센터 입주기업 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1e8VRDN0R624nqsK7u5YavFHTXNK30o4ODvbY3O-LIlhJvA)
-- [한국폴리텍Ⅱ대학 창업보육센터 신규입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1JTozd5ccmNJEe8_vcxGyu4Dj7_qA5LS921SxTk8tUFX5Yw)
-- [한국폴리텍Ⅱ대학 창업보육센터 내ㆍ외부 사진.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1kxzMAODy18JoiR-V3eJa4WmyUkb5u9rGF-S3vkuor4JmqQ)
+- [2026년도 한국폴리텍Ⅱ대학 창업보육센터 입주기업 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1PxYoWUeCrfUbH0ljTIEoaGJnobodQhQiNyeEw6wTEsOhog)
+- [한국폴리텍Ⅱ대학 창업보육센터 신규입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1NVwHgF6DyHQnqdwLwIkO-5zyRQnn2LFVJvME35tvZtazPw)
+- [한국폴리텍Ⅱ대학 창업보육센터 내ㆍ외부 사진.pdf](https://www.k-startup.go.kr/afile/fileDownload/v13Nyhfz7TtNoZ8MHD_j4WJPp_nr4jtfm9FuAMInrUm4JfTg)
 
 ## 32. [서울창업허브 스타트업플러스 플랫폼 온라인 투자밋업 참가안내](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178113)
 
@@ -3761,7 +3761,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026 스타트업플러스 투자밋업 이용 매뉴얼.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1ryPj80Q5CHPKzMuHJwjklLUPlNsiANE_VZmHlmgoTDKM2w)
+- [2026 스타트업플러스 투자밋업 이용 매뉴얼.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1j4VoKLAV8W9BGotEus0wX42piPvEisyU62wjFvnf68PHAg)
 
 ## 33. [정부지원 2026년 중소기업 AI 역량 강화 및 실무 자동화 교육생 모집 (인재키움 프리미엄)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178023)
 
@@ -3852,7 +3852,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[정부지원] 2026년 중소기업 AI 역량 강화 및 실무 자동화 교육생 모집 (인재키움 프리미엄).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1CZkkrufgDaUQgyKi3EdNBBTpGQGnXpUG1IoYVBwJ5JQAsA)
+- [[정부지원] 2026년 중소기업 AI 역량 강화 및 실무 자동화 교육생 모집 (인재키움 프리미엄).pdf](https://www.k-startup.go.kr/afile/fileDownload/v17BWd-tBO7xFi9YWBHGMdKorNdi48tfn3IRtY_dMF5vDopQ)
 
 ## 34. [2026년 경기 스타트업 아카데미 민간협력 프로그램 「링크업」 운영 제안 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178017)
 
@@ -3965,10 +3965,10 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [모집공고문_2026년 경기 스타트업 아카데미 민간협력 프로그램 「링크업」 운영 제안 모집공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1g1mCsj8TndH784EqnUrnqEA7SXu174cUHfeL8SC7Dc4mRA)
-- [모집공고문_2026년 경기 스타트업 아카데미 민간협력 프로그램 「링크업」 운영 제안 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v10tex7ctnGQoEMtCRm033GNPG2hxSd7mULUelZ9c7U42Nng)
-- [링크업 홍보물 최종.png](https://www.k-startup.go.kr/afile/fileDownload/v16XOogdYQKXRMkZSRlQpigiKKyW5QnBANOFPBIxW4JLH3lQ)
-- [링크업 홍보물 최종.txt](https://www.k-startup.go.kr/afile/fileDownload/v1MHFdPF6hWvmv6K_sypsEAILqHF2lhhGXBg2EXQNtvcg63g)
+- [모집공고문_2026년 경기 스타트업 아카데미 민간협력 프로그램 「링크업」 운영 제안 모집공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1AngQ1fU_6f7hUtwx7sqOU2YwwFb8LxFI3B6ZoepQFCzjWg)
+- [모집공고문_2026년 경기 스타트업 아카데미 민간협력 프로그램 「링크업」 운영 제안 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v158Cv2RnaNV40092ywn07jrzsn_fW58Vo5za4TZob5PUt4Q)
+- [링크업 홍보물 최종.png](https://www.k-startup.go.kr/afile/fileDownload/v1TXHrjAJ0Xl2C1tB94UceYYK_E_iNRCDnJ1vM-vwxzuxHEg)
+- [링크업 홍보물 최종.txt](https://www.k-startup.go.kr/afile/fileDownload/v1Nmgg4qTmI-lFvUgi90QP9dWOr2djCVIhh2UdxGNTNTeRww)
 
 ## 35. [화성동탄2 인큐베이팅센터 및 스마트주차장 상가 임대공급 선착순 수의계약 공고(정착,창업형)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177970)
 
@@ -4153,12 +4153,12 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_임대공급_수의계약_정정공고문(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v14JIEY1H6sE3ynHwDHqpMziRWKFISik5iQOYP_LLn9LHXag)
-- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_임대공급_수의계약_정정공고문(정착·창업형).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1_0pZYf3yj-NtmDFVqsXwBTp4f69BgILakskwE1seu4rqkg)
-- [붙임2_개인정보제공동의서_양식(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1ORzQHISHf2ytPLkd4VvqqizbFVrSW6IT1sXxh7Fl5BEddQ)
-- [붙임2_사업계획서_양식(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1NSZ7vW_D6AxDlwJBFdj15FRPbTKu7Aa3sbF_23iuAzhZzQ)
-- [붙임2_입점신청서_양식(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1HXDHuoa5Fy0x6OJ8oo-beBwDvfEU_DKcsSv7MEeaim5VTA)
-- [동탄2_인큐베이팅센터_상가_리플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1oLC-0ueJ0vXHv1KKMgn8YhbCza1L4hW4Q7J_cAjGMkGKfA)
+- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_임대공급_수의계약_정정공고문(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1nNbHMI1QYP-byyOcK8w2tGJU_FIrcHok8UYX8Nkf66svFg)
+- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_임대공급_수의계약_정정공고문(정착·창업형).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1TMfuxlN0QNVxICVtsBYK_KL38hXX6XnfAd2eZ4rtSBpyFA)
+- [붙임2_개인정보제공동의서_양식(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1jj6TKm6t8VttBodwC9Dx8uFZe5u_ZHw-Pf4BtzQS0wOGTw)
+- [붙임2_사업계획서_양식(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Yen7bU14gz1B-IwP3IiOxl_7JWK7kvbYl7EcDJEL9K_gxw)
+- [붙임2_입점신청서_양식(정착·창업형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1wQrZhqR5_y3YszhSg7sZkoxrrLTNKY_K7_GYZiyBo_zhkg)
+- [동탄2_인큐베이팅센터_상가_리플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1-baOR9wYaAVZ1CHgvNOSgiPegeyGdEBHPsoyXmXdQMewvg)
 
 ## 36. [화성동탄2 인큐베이팅센터 및 스마트주차장 상가 임대공급 선착순 수의계약 공고(일반형)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177957)
 
@@ -4286,12 +4286,12 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_수의계약_정정공고문(일반형).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1DDt2HMvCb8b2Zo47SE-6WqC8TuVOSrML5jhwjtGOib8upg)
-- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_수의계약_정정공고문(일반형).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1yXLMbQO-6cKT329_PXKPCSH9NqhOqBEkSwDmacy0MdIl9Q)
-- [붙임2_입점신청서_양식(일반형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1EoIF3U7_A60fKT2NYenFjdJQJLW7JhpZN7qat7EnlA9uaA)
-- [붙임2_개인정보제공동의서_양식(일반형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1EuKAyS8RH7MkMZGneMLVr5Z0EBzGIt9WoHkAmWH7ZlMiSA)
-- [동탄2_인큐베이팅센터_상가_리플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1AiKNVogRouYLgJdLBQ47S7NYJWw1WOEhkw78dvbRbA2B8w)
-- [동탄2_스마트주차장_팜플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1fFOQgoYdMwzHCMZv6ZyFSHK1yxJMiKvJ3M5OGdaltZvfAA)
+- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_수의계약_정정공고문(일반형).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1ogH7ZnJNpZ3Bzm1kNFw3G2-SEUMTWyoBVsT0tCAtaZrBJw)
+- [붙임1_화성동탄2_인큐베이팅센터_및_스마트주차장_상가_수의계약_정정공고문(일반형).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1vzQJLzgVGkAtgFOqZCBqVU4KmIvSGiA34CTPix9Xw70yqw)
+- [붙임2_입점신청서_양식(일반형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1QxqNjMxoJgpGTALBR_OAOI7eUNGFN6TuLu599bQHtXWnPg)
+- [붙임2_개인정보제공동의서_양식(일반형).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1fmT4pYDm0fiDrZb5oPYo4bPBB_KSQLhEBMLir43nqNFBAw)
+- [동탄2_인큐베이팅센터_상가_리플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1P2RLlTuc6iVcAyGQP0bkYP4_V0npRRMiIi2-RILqmAFjQw)
+- [동탄2_스마트주차장_팜플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1ycJzfErWMqLPf4CbWv1XclaiOLSJp_1Uxua5ychVRq6JTw)
 
 ## 37. [경기도 중장년 최초 창업 지원 2026년 생애 최초 경영안정화 교육지원 사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177922)
 
@@ -4389,9 +4389,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년_생애_최초_경영안정화_교육지원_모집공고_및_신청서식_ver3.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1KFsztkqA2CdFzN7Q9PKr7sbgdaccIeYUb8Lk4YmHAgwN1w)
-- [[경기도 중장년 최초 창업 지원] 생애 최초 경영안정화 교육지원 인포그래픽.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1dC_rtXl4LALrRChrJfuFRzqbtzZBka3qAlJpGNZIahzVvQ)
-- [[경기도 중장년 최초 창업 지원] 생애 최초 경영안정화 교육지원 대체 텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v1WAkK9s9xAY3RPaQYaqM7K9UxGmffQ_14-mi-ubiMbcCMVw)
+- [2026년_생애_최초_경영안정화_교육지원_모집공고_및_신청서식_ver3.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1uJOMFY0TYDGJnnRLMXccaT5jH5KKEDoW3nulXIHJdd_t-Q)
+- [[경기도 중장년 최초 창업 지원] 생애 최초 경영안정화 교육지원 인포그래픽.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1V4RVBt38KCOXd6zbyaThtFCZ-tfliofr1EPfzrCjsCVyFQ)
+- [[경기도 중장년 최초 창업 지원] 생애 최초 경영안정화 교육지원 대체 텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v1Rkir-rfrg2WBPN2AxsgTGJgs1V46y7EnpzjCueLPXsqJHw)
 
 ## 38. [LH한국토지주택공사화성동탄2 인큐베이팅센터 업무시설 입점기업 임대공급 선착순 수의계약 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177844)
 
@@ -4508,12 +4508,12 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임1_인큐베이팅센터_업무시설_입점기업_수의계약_공고문(정정).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Xr7CtxueEqwTBtRM6GGt1bLyOafAnzv4xu2owpJsWOSxVw)
-- [붙임2_인큐베이팅센터_업무시설_상세_임대조건(26.6월).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1OZhn4Bc6uIrU9I_mCXX8iD_iWkrrc-K6yhXV_bHhTrYtMQ)
-- [붙임3_임대신청서_서식_(기업부설연구소,연구개발전담부서용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1OyvQk5S_AIvfDpODH8vLAruDwVFbcNsJCEcEPPxGFhN0ag)
-- [붙임3_임대신청서_서식_(창업기업용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1dAFF-1T5NjpVnfrbE0sYyH7rRz0GVPiGo62a_zz4QU30ww)
-- [붙임3_개인정보_수집_및_이용_동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1VRNO9-K4qwbRerese2BDBW5_Dglf4Jy9-usI_K2iPSm7dw)
-- [동탄인큐베이팅센터_업무시설_팜플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1yMJr43meJtN2qAD9buswrCf7YzZGdFY1X8MvUiI9qx8U4g)
+- [붙임1_인큐베이팅센터_업무시설_입점기업_수의계약_공고문(정정).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1E4k0UBRt-4qrLrdDeG4FPrvTaQYdI-564X9qGGUKCnJhlQ)
+- [붙임2_인큐베이팅센터_업무시설_상세_임대조건(26.6월).pdf](https://www.k-startup.go.kr/afile/fileDownload/v108FZNC5bOiTeuCrcEht2scfxZKnFogTToMBpVPQaXS4wUg)
+- [붙임3_임대신청서_서식_(기업부설연구소,연구개발전담부서용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v16FqUyoxHzhFCb925Xi2mCFtD3K66vUmedbZmHO4jHiz4wA)
+- [붙임3_임대신청서_서식_(창업기업용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1D-h2Kynmx5RL3eHBG38G1j2ge5fsAIMRqeyNd4irzbnNyg)
+- [붙임3_개인정보_수집_및_이용_동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1j6OifHH-CjB5ZpkMQ8_FzQEon6bBONCQqlfkQoUPmQjEwQ)
+- [동탄인큐베이팅센터_업무시설_팜플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1_ioUmx9ZKd8SirFgLHMiQTEBjPpMw4iN_NsedYUEnUgZGA)
 
 ## 39. [「한동대학교 제네시스랩」 스타트업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177837)
 
@@ -4669,10 +4669,10 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [한동대학교 제네시스랩 스타트업 입주 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1PyXoanFR-QvT8lUQthd92P8JljhfmXTSwH4E2SLsviAISg)
-- [한동대학교 제네시스랩 스타트업 입주 모집 공고.docx](https://www.k-startup.go.kr/afile/fileDownload/v1WQCzyF2e_voDuRWyPnK4UKBSjgUxoSNbrA_aqjaq684rqw)
-- [한동대학교 제네시스랩 입주신청서 (양식) (2).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1fX6N8mtL5NqWEY4bu8_hHyB7I-g0XVVVKlol9lx0FeT_pg)
-- [제네시스랩 층별 주요 시설 안내.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1f1FLufRBR0420xvbAA4498kd1SzO2e9_sCSRks8sXNe-og)
+- [한동대학교 제네시스랩 스타트업 입주 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1mhgjc5ny6laTJ0YjY7uiXEttcnuxuToiAscVgfzjXmsJRQ)
+- [한동대학교 제네시스랩 스타트업 입주 모집 공고.docx](https://www.k-startup.go.kr/afile/fileDownload/v1_HrIhcXDD_hOplntql1qDawQkuaurPL8Ex1AUOM5RW5zug)
+- [한동대학교 제네시스랩 입주신청서 (양식) (2).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1zaiDUg-uHeEv36ecSIZnCvKDD5-CQPVsI9_bAvY5IKz4wg)
+- [제네시스랩 층별 주요 시설 안내.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1mqvNdEjRTYIYfp6I5FicDC6ZwydDXKVhxjtiwDrzi2mSkA)
 
 ## 40. [2026년 스타트업-중견/대기업 비즈니스 매칭 및 홍보 지원 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177432)
 
@@ -4766,7 +4766,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v18mYOcabXEdaxQF7zaCo1lcPS5_zs5jVfOiOHrstgTUsklQ)
+- [공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1xxRmr42uyRZvxfN2xVlUM_2owdO6jLFZrOUTqw-4HA34hw)
 
 ## 41. [남서울대학교 창업보육센터 입주기업 모집(천안소재)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177357)
 
@@ -4880,10 +4880,10 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [첨부1 입주신청서(기창업자용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1318S7ORauVU9xAynYQh4xy9fORbH-V7JbebDEjwDj72dUQ)
-- [첨부2 입주신청서(예비창업자용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1tUcSFfVoS0nP_IivppojiXKAIycFULPSEEx7acODPQrgvg)
-- [첨부3 창업보육센터 입주기업 모집공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1ZRJ3MdCueGooJWxt3Bd7dc43jUwbDZP7vB504Wx8vllqYw)
-- [[사진] 남서울대학교 창업보육센터 보육실.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Xr90D-cW8722atq_52jzHPPHmxoXcaf-TyngW35we9zRdA)
+- [첨부1 입주신청서(기창업자용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Rw4s0ulZRtItHKGHIT7yAMl7pDU1-284DGSbH8MdP68FpA)
+- [첨부2 입주신청서(예비창업자용).hwp](https://www.k-startup.go.kr/afile/fileDownload/v16MxEso3jIYNKPQOoy-fu0qDdebXVZfdvLiw-HPxwxSyIWg)
+- [첨부3 창업보육센터 입주기업 모집공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1uc7dROSzsvOPe1YLfgVI2xRgIGHTz299y3NyJg7UWnTa3w)
+- [[사진] 남서울대학교 창업보육센터 보육실.pdf](https://www.k-startup.go.kr/afile/fileDownload/v17NUwSS-JOVKgrQKzjFApNWKhf138K5lIAxLarDK8MIkr0w)
 
 ## 42. [2026년 스타트업  원스톱 지원센터 참여기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177328)
 
@@ -4981,8 +4981,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 스타트업 원스톱 지원센터 공고문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v13KpYcTt46plX4M7vnEoVzB8sCVU8o435sf3_ikAhW8aJqg)
-- [2026년 스타트업 원스톱 지원센터 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1l_jSACtwUTF8yDHM9xuF4mzpSSL2Auj7mzrBwtzog02p0g)
+- [2026년 스타트업 원스톱 지원센터 공고문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1Bbk4_DCaoY4DcuJ-k2wmRVoAqE07onxvJJYarl_zekpD6g)
+- [2026년 스타트업 원스톱 지원센터 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1HmKhsI-wYTGWFZhHjXBJl-d3vCPCaEF9Q_W9EYbxSlvkvw)
 
 ## 43. [충주 바이오헬스산업 협의체  회원 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177275)
 
@@ -5069,8 +5069,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임. 모집공고문(충주 바이오헬스산업 협의체 회원 모집 공고).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1v4j0NzoPyfSg5dilgrPbTI-ZIonhyXabOhoIZ1Mmq6gu_Q)
-- [붙임. 모집공고문(충주 바이오헬스산업 협의체 회원 모집 공고).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1lApacqapyBBoP0FIt0z0eJOL4f5SLRWT8u5YzRNSUTcu2A)
+- [붙임. 모집공고문(충주 바이오헬스산업 협의체 회원 모집 공고).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1xovVrbDgC8ucMiDi17qA7_FEYiZSKXpUb9KVQECcpOLN-A)
+- [붙임. 모집공고문(충주 바이오헬스산업 협의체 회원 모집 공고).pdf](https://www.k-startup.go.kr/afile/fileDownload/v19u9VUOuHeSgK7aF9oXTDdImKEDb32-KJi4vTwY9vUdtLeA)
 
 ## 44. [2026년 보건의료빅데이터 창업 인큐베이팅 랩 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177072)
 
@@ -5153,7 +5153,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [보건의료빅데이터 창업 인큐베이팅 랩_리플릿.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1dI9XB42ktCaK1viBv3GvZEIkOuo8zCvhcHzZuw5rPW5zsg)
+- [보건의료빅데이터 창업 인큐베이팅 랩_리플릿.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1BMLMlM0R8IIBeEcqle4MjRu4ckO849aZGd3Pupy6NITK9A)
 
 ## 45. [2026년 노동아카데미(무료교육) 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177060)
 
@@ -5242,9 +5242,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026 노동아카데미 모집안내.png](https://www.k-startup.go.kr/afile/fileDownload/v1Y-pT9Q_npwKtSBIj58EhCQ3t-CvasL1Ehx9gFIyrzf6gNQ)
-- [2026 노동아카데미 모집안내.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1MbYLt-qVI_M5R5FYNCpxLdAGxmmOFXATErpeqqAV6H9JJw)
-- [2026 노동아카데미 신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1guZyNVLpDDvJzOwaEOLXospQsrfwMWz3rTUdNw0SoCWMgw)
+- [2026 노동아카데미 모집안내.png](https://www.k-startup.go.kr/afile/fileDownload/v1GB9_duG21kXOE4mNTe2CLcobhkr_O0Glws6GuqHS9DfNXA)
+- [2026 노동아카데미 모집안내.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1bi8nadUfoEpX_Rz61fiDwOiKhs8PEYYGQcTWlL0x4TtUuw)
+- [2026 노동아카데미 신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1P7cBFUwNLYht5pCV3L6xZEnwl9CIwDAEwOgSUIv2sLG33A)
 
 ## 46. [2026년 『창창 창업 멘토단 운영사업』 참여 창업가 모집(상시멘토링 모집)  공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176978)
 
@@ -5327,8 +5327,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 창창 창업 멘토단 운영사업 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1GCP6Y1-Qm-i89y28Pe7qotBySAZ05TbgGw3IkR130pUuXA)
-- [신청서_창창 창업 멘토단 운영사업.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1ofjEItboaE2a-8Lhzl9V9WM6qSElyChtzpBGE8dXCwfKDw)
+- [2026년 창창 창업 멘토단 운영사업 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1sUsD8-Ezr_uMVhqNOU90gS3VVlhUFvrz637sTkBjQ62EGQ)
+- [신청서_창창 창업 멘토단 운영사업.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1h4OSB_8XsE7Ha7yWVTwePE_upEcOA_E585BOWAGgDieOsw)
 
 ## 47. [부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176953)
 
@@ -5425,9 +5425,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[공고문] 부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업.hwp](https://www.k-startup.go.kr/afile/fileDownload/v14gyLLpQ5YXU1TRBDAw3QHsClaJvYTI8qBZKmm7x7A7Z0gQ)
-- [부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1MFnqrJuUMUOttluA0vIGgfs42OXb-KY2NUNYc6rosWz15w)
-- [부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업 포스터.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v14HcgM1stUwXbODA-vgyOY2yX4M7zIhAGwlIZL_eF62gbpA)
+- [[공고문] 부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1oVLPW_GTSu3MFOEGcaETrvEYu2x5y7dIaw79SMIjPiyXRw)
+- [부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1Nlm3Y00FpX0_LeTcibzc9VbXTmg35GRQGHlo6-Wk5TiKTA)
+- [부산 관광ㆍ마이스 그로우업(Grow-up) 지원사업 포스터.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v12VMe7_qNM5Y5B9vXZfSiA6OMSk5b7ilWuLnodOCjfwH_-g)
 
 ## 48. [2026년도 찾아가는 노무서비스 지원(방문) 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176952)
 
@@ -5516,8 +5516,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(공고문) 찾아가는 노무서비스 지원.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1TeRWTgRHrSjyz34q492n2ht6bfP09Lj8VRKSr5bNp152Fg)
-- [(서식) 찾아가는 노무서비스 지원.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1TwDrDS97ht65HVSpUlHyQfvtIswudMWVjV27ZwlS8D0PNQ)
+- [(공고문) 찾아가는 노무서비스 지원.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1bHops5ipBvm9VNm5E65magLYutrw2n8WB_L19ICTzKONzQ)
+- [(서식) 찾아가는 노무서비스 지원.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1u8sQj4H0flrKhLdQrzGJ2-jfRI9XLid-eKedrDKgCHhJ0g)
 
 ## 49. [2026년 소상공인 투자연계 지원사업 립스 프로그램 참여 소상공인 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176940)
 
@@ -5607,9 +5607,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[별첨] 2026년 립스(LIPS) 운영사 현황.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1aNL56lY9lAqMqfoOf4saEoPAIanrWU1qBPM77-7tzDkcZg)
-- [2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1UaO4iUaswnMNsj_1-uUfl9zmLy2tlKkf_XxDjQ4hJHBCRg)
-- [[서식] LIPS 프로그램 운영사 투자제안서 및 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1-dldH1h6CRDc1hDR2-krN6V2Obx_ufO-hOarvPbgGnS0Sg)
+- [[별첨] 2026년 립스(LIPS) 운영사 현황.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1OlINGrFCQVdfAy_PpjcAzimQmRl5KSbmT59K3-aNNhMO7Q)
+- [2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1xP3UhYV6XQ1wF-SJZBxdWoF1wKpK7PWjTrkI0VpVLnXvGg)
+- [[서식] LIPS 프로그램 운영사 투자제안서 및 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1WZ2AtVxMAY7hWKp2krIpPVaPiZBYVBzJbMjAClF3B_WN_g)
 
 ## 50. [종로여성인력개발센터 2026년 청년일자리도약장려금 참여기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176856)
 
@@ -5723,9 +5723,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[웹포스터] 종로여성인력개발센터 청년일자리도약장려금.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1qpctayNabsyZoNdI4Z0NcoNFSJjrjTyw4bMG6MmWqqzG0w)
-- [[웹포스터] 종로여성인력개발센터 청년일자리도약장려금.hwp](https://www.k-startup.go.kr/afile/fileDownload/v16xGJv3dJXztDj12KGKIQpRyxSQDR2uupaVra8duVz7_xJA)
-- [[첨부] 청년일자리도약장려금 사업 참여 신청 안내문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1NC-pUr39RvEMOW3Ou2-EVgjLdBAOGADM-jFTEj5LsTLYdw)
+- [[웹포스터] 종로여성인력개발센터 청년일자리도약장려금.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1xpihkTTaKR752_S0ysRixFE9U8p0nkedb0b-HGW2OhyATw)
+- [[웹포스터] 종로여성인력개발센터 청년일자리도약장려금.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1dSo3Ru0RRiNxFRX0Xh7SBV_DXWzGXAXedDM_nsBRU_v3-A)
+- [[첨부] 청년일자리도약장려금 사업 참여 신청 안내문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1ORTuvLCai0dr55NDVmGa_ApPyzeWxu1xYZUvSIrerrbyFg)
 
 ## 51. [2026년 판교테크노밸리 입주기업 임대보증금 지원사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176855)
 
@@ -5841,11 +5841,11 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1. 판교테크노밸리 임대보증금 지원사업 공고문(2026).pdf](https://www.k-startup.go.kr/afile/fileDownload/v14aNgfaYu8r4JYb9d9x6icP-ChBaNeQT_4AFTbPUbQAqZug)
-- [2. 판교테크노밸리 임대보증금 지원사업 협약서(2026).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1IJWQfrk9VY2O-B3tGJdbsevnHZhgRB0U10_r58Lch_zdMw)
-- [3. 판교테크노밸리 임대보증금 지원사업 신청서 및 동의서(2026).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1CdGtCFTx6gQBfGmz0Q4-uX9nNLqllf88QhF5GZyrR5r-sA)
-- [[크기변환]판교테크노밸리 임대보증금 지원사업 포스터(2026).jpg](https://www.k-startup.go.kr/afile/fileDownload/v1z9s5nPmICIJzcrbYMlbL3bmhCssAt1_8gbkIfzjCijAapA)
-- [2026년 판교테크노밸리 입주기업 임대보증금 지원사업.txt](https://www.k-startup.go.kr/afile/fileDownload/v1ZofR3ETWKfa-ipViSOpcWhdZudmywicLtOfMWJl5ZEsr-Q)
+- [1. 판교테크노밸리 임대보증금 지원사업 공고문(2026).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1sC7jg2n2g9I4_301HnXRrSKDZEZH_pHLqwOunB1d9LZwwg)
+- [2. 판교테크노밸리 임대보증금 지원사업 협약서(2026).pdf](https://www.k-startup.go.kr/afile/fileDownload/v19wtQRANohDikdCoXG0AmYNqBJ872xHwrH5eHLrWzD0nrfg)
+- [3. 판교테크노밸리 임대보증금 지원사업 신청서 및 동의서(2026).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1adIKOgqZJpKmi0RrvWhwVTraxupY7GSy3ux0PJsD3vN-Bw)
+- [[크기변환]판교테크노밸리 임대보증금 지원사업 포스터(2026).jpg](https://www.k-startup.go.kr/afile/fileDownload/v15MCXpFXyokgDL-csfJ8RurWtB9iFLYTfK4odinEVP2ho5w)
+- [2026년 판교테크노밸리 입주기업 임대보증금 지원사업.txt](https://www.k-startup.go.kr/afile/fileDownload/v18tW8m4D2e5UidNNGVChzh-Yo7FfR89-p-SoqfaBrtgkFlA)
 
 ## 52. [창원시 벤처투자 『매칭&피칭데이』참여기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176810)
 
@@ -5935,8 +5935,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1. 매칭&피칭데이 참여기업 모집공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1iAA8ZxVxZYRl1_0tPx_bFh1mPtcmjDxhnqJlQjogLMJAJA)
-- [붙임. 참가신청서 양식(매칭&피칭데이).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Ah43odahll0ICWU0eBsEUPtnL7AXhatc9n4XgMED_etBPg)
+- [1. 매칭&피칭데이 참여기업 모집공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1l43V9CJMeV9_f-_GESxW5GBZoUS93zadUvLhSPSZNCXXgg)
+- [붙임. 참가신청서 양식(매칭&피칭데이).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Dp4zLSiy4eR8P7rQUFCTfdW3M3X9uKsh-EgmBNz-NwwmuA)
 
 ## 53. [2026년 기술컨설팅 지원사업(서울 스타트업 Tech trade-on 프로그램) 참여기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176741)
 
@@ -6026,7 +6026,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 서울 스타트업 Tech trade-on 기술컨설팅 지원사업 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1iYWg_qsrxJ7TQgWuI0cL5OrZbnsM-2B7DqHIu1h-g_6LBg)
+- [2026년 서울 스타트업 Tech trade-on 기술컨설팅 지원사업 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v15dROgYzn8T6dOrUc8KFTdaKFeuFWC3l5_QeiOtS2D20TWQ)
 
 ## 54. [2026년 기술이전 지원사업 (서울 Tech trade-on 프로그램) 참여기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176739)
 
@@ -6123,7 +6123,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 서울 스타트업 Tech trade-on 기술이전 지원사업 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1fYgmwfDx0GP7UYRzwBFPScwz2qY1Udd5iXYM6lv6pa8cpQ)
+- [2026년 서울 스타트업 Tech trade-on 기술이전 지원사업 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v10X3kXuRIU5zgI9t2Gw1HFtSE-mD5sSX2SLgXq7BN1cT6Gw)
 
 ## 55. [한남대학교 캠퍼스혁신파크 산학연혁신허브 입점기업 모집 공고(A동 교차지원 허용)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176566)
 
@@ -6230,9 +6230,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [한남대캠퍼스혁신파크상시모집공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1JnIUkOhWz_K61tDHovr78v6gnym-diyTp5dpSoiAk0evFw)
-- [(제출서류)임대신청서및사업계획서 (1).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1wf_YqOVZNP5O7m7lmvwzg9f8AipS5XAnABTHWij1tC-3pQ)
-- [공급호실세부내역(총28실).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1yaULpLhmFZTbZvs8PQdCbD3IS20z1jEL3Bn8XPkWgrknfg)
+- [한남대캠퍼스혁신파크상시모집공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1PwCTF1ZC93of9nBA569qlmkCzw4VFN8YyvRnPgYYI6uCKA)
+- [(제출서류)임대신청서및사업계획서 (1).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1zLwvBNxrs0fJwTmTMet3nOEw3mYB6pTDfouHH2G2mnX3tg)
+- [공급호실세부내역(총28실).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1ytCujYMThZtvg31Tr8m8Gk4hZ1yhZDVZAnC80zn_JIexAA)
 
 ## 56. [2026년 부산AI실증지원센터 고성능  컴퓨터 이용 지원사업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176563)
 
@@ -6324,9 +6324,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[모집공고] 고성능 컴퓨터(HPC) 이용 지원사업.hwp](https://www.k-startup.go.kr/afile/fileDownload/v17PsTs14W3_F7x8e_dgWWT4LghzO138B5a8GtyfZa1g-MVQ)
-- [[포스터] 고성능 컴퓨터 이용 지원사업.png](https://www.k-startup.go.kr/afile/fileDownload/v1tYb8hPNi6t86xDcGI7FtmNxToCjIYn3QqKWCPSKJFfYwpw)
-- [[포스터] 고성능 컴퓨터 이용 지원사업.txt](https://www.k-startup.go.kr/afile/fileDownload/v1jGra6ZV4wUhoWY7gpqPd23MiXkjELdXdDvRMYPUgwdsbeg)
+- [[모집공고] 고성능 컴퓨터(HPC) 이용 지원사업.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1AfUt9Y-BtINUfFfVxLtlcTD6cLc8yZL-2ff5FJ0E08aGqQ)
+- [[포스터] 고성능 컴퓨터 이용 지원사업.png](https://www.k-startup.go.kr/afile/fileDownload/v1gfFNvIP6YfcWgsrujt8zUAOtCgvtojLh_YA3eMCfAJUDjA)
+- [[포스터] 고성능 컴퓨터 이용 지원사업.txt](https://www.k-startup.go.kr/afile/fileDownload/v1e0-_UwatYkxwA6Mc7IJ-2ypUME2ZFIVOrW3yJwTxMkLTmQ)
 
 ## 57. [『글로벌 교류·투자유치 지원사업』2026년 자율형 프로그램 참가 기업 모집 정정 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176497)
 
@@ -6434,13 +6434,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [『글로벌교류투자유치지원사업』 자율형 프로그램 참가기업 모집 공고 및 신청서식(안)_26년 정정 (1).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1bOYaLq3lHQuZ4jev5f7Qlu_2OTcZGRJ-rmaZuktu2Tk8ZA)
-- [『글로벌교류투자유치지원사업』 자율형 프로그램 참가기업 모집 공고 및 신청서식(안)_26년 정정 (1).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1erO0kpxzfsxzjdvrGFUFmQQb3fqqksZwnI_uLS95AY6J4g)
+- [『글로벌교류투자유치지원사업』 자율형 프로그램 참가기업 모집 공고 및 신청서식(안)_26년 정정 (1).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1x9B-GuPemx8Q0BmggC4vqnbDK8F3YkUD6xW-FatDn849AQ)
+- [『글로벌교류투자유치지원사업』 자율형 프로그램 참가기업 모집 공고 및 신청서식(안)_26년 정정 (1).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1qdSGyf_8eV9HbJ0gURVWSHg-q4OFOgDsOTlKLjJB8avoWA)
 
 ## 58. [2026년 3D프린팅 전문기술 활용지원 사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176442)
 
 - **기관**: 3D프린팅혁신성장센터
-- 주관 민간 · 분야 기술개발(R&amp;D) · 지역 전국
+- 주관 민간 · 분야 기술개발(R&D) · 지역 전국
 - **접수**: 2026-01-01 ~ 2026-12-31 (D-1)
 - **신청 대상**: 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
@@ -6535,7 +6535,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[공고문] '26년 3D-FAB3D프린팅 전문기술 활용지원 기업 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1aA6bozSllOUZL9Dd5Dd4kXQXTy7x8WJfpoW2Iv1QrPw-lA)
+- [[공고문] '26년 3D-FAB3D프린팅 전문기술 활용지원 기업 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1ZWxzEdirslN6yA6WgLle30lQnKbjXrkqKwQUw6rDvEzB5g)
 
 ## 59. [경기경영자총협회 26년 청년일자리도약장려금 사업 참여 기업 모집 안내](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176224)
 
@@ -6650,7 +6650,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1.2026년 청년일자리도약장려금 사업 안내(기업 배부용).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1F40Egjodt3trFht1MlQOWmtRaMhjtIeksbLnUsqGA4lapw)
+- [1.2026년 청년일자리도약장려금 사업 안내(기업 배부용).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1J96oww708Ry67E_09DvnmPbCiZw5IRmWktHCPCsLGX-Wow)
 
 ## 60. [2026년 기업인력애로센터 활용 취업지원 사업 구인기업 및 구직자 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176129)
 
@@ -6735,8 +6735,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 기업인력애로센터 활용 취업 지원 사업 구인기업 및 구직자 모집 공고_수정.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1iu6_16XOqXmFm9-FrThOR_2-PBeHkHxIfn-uLR0V2uay-Q)
-- [2026년 기업인력애로센터 활용 취업 지원 사업 구인기업 및 구직자 모집 공고_수정.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1iq6GYyFQm9BVKS_etgqGPqRqbvtOhmnXKU_bEj_k9ddUfg)
+- [2026년 기업인력애로센터 활용 취업 지원 사업 구인기업 및 구직자 모집 공고_수정.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1lgUsy1D4sT9cpUDhDjKySG80JjrLiOOEhACg65dsUokSOA)
+- [2026년 기업인력애로센터 활용 취업 지원 사업 구인기업 및 구직자 모집 공고_수정.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1vrBJmSHp-fFC4stjcHxyMfr2Cx6bde4DbtjPgs34pN55Fw)
 
 ## 61. [2026년 팁스(TIPS) 창업기업 지원계획 수정 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176076)
 
@@ -6850,12 +6850,12 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026년 팁스 창업기업 지원계획 수정 공고.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v15CnFNX9WddAjhgDArtVxbTvDAM5-K6bQwdlMEG4c9t8Asg)
-- [2026년 팁스 창업기업 지원계획 수정 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1_ERqTABeqhkjQP92Y-5OS4aYdutpVdLGFPa-Yev7nkiQKQ)
-- [[붙임1] 팁스 운영사 현황.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1kY3AeKci8eIvb8AepEAQOmjuL-fjw4EZ_MifCl6MomtC2Q)
-- [[붙임2] 창업기업 확인에 관한 유의사항.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1lfxnSYf91xlXoNLU3FHPWGO6UT2OwkWD0c4bZLsUnckUxw)
-- [[붙임3] 팁스 신청방법, 신청제한 및 유의사항.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1GJHaYVLBnfCWJu0TYBgmoyaAhmanNWfYfhcFxjswS5RriA)
-- [[붙임4] 팁스 비R&D 연계사업(창업사업화·해외마케팅) 관련 안내.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1fGeilG6uVPEs1y5vZnp6pONTm-ZfBfzgdFKcg9u2_pb80Q)
+- [2026년 팁스 창업기업 지원계획 수정 공고.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1P6PNm4JbJC7T637SL96iegw_xJy6TU7vKhpb3GQ0bb3AlA)
+- [2026년 팁스 창업기업 지원계획 수정 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1XmtrrCxbE4VDkq5gZVCx_YaB-N8HnalpbN3LS9BT7gZSmg)
+- [[붙임1] 팁스 운영사 현황.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1YmE_pbAKwvajGJ-KdBqDdedb5VRug3hmBL86LobuEizRXQ)
+- [[붙임2] 창업기업 확인에 관한 유의사항.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1WVisc60WhEc4YafQPR-QVRgDa4adPnL53NJ0tSqVLz2Yag)
+- [[붙임3] 팁스 신청방법, 신청제한 및 유의사항.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1vMKH9R_WEmEiEiqZPDqCBu2d4SfDM5TO-9n0t92cYg52aQ)
+- [[붙임4] 팁스 비R&D 연계사업(창업사업화·해외마케팅) 관련 안내.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1iBNT49ispYRSPf0iqt0_3R2CugT3l8vWmmiSeeYR4Q4SKw)
 
 ## 62. [대구 동성로 1인 창조기업 지원센터 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175849)
 
@@ -6976,8 +6976,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [대구 동성로 1인 창조기업 지원센터 입주모집 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1kvn9jC1kgTWYB6DFcdVO_4LFgPV3oOSJnQkheUpnKC6VfA)
-- [대구 동성로 1인 창조기업 지원센터 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v10G6m0XN0O8P9LrKBarLqOScTc9fDbTmneO-rWeWr4B0YXg)
+- [대구 동성로 1인 창조기업 지원센터 입주모집 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1YDieIUWKcP2ZI8J17YYlohkKnmTMr9qFg2EEoQYIpCCfrw)
+- [대구 동성로 1인 창조기업 지원센터 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1L5cSQrk_FF6J4Yle30OM3LmizWUybZVAAF_MyZf1mn9rAg)
 
 ## 63. [SK하이닉스청년창업파크 입주기업 모집(상시모집)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175366)
 
@@ -7093,15 +7093,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2025년 SK하이닉스청년창업파크 입주기업 모집 공고문(첨부).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Mk5uMsPJLsM-ngPafzBh8jadJHwR-iqGKblk2VFKpShVRA)
-- [[별지 제2호 서식] 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1vGxd_aGynqYJNOexlYQ2lMDhpu1olII9SCv2_0i4zJ4iuA)
-- [[별지 제4호 서식] 개인정보 수집·이용 및 제3자 제공동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1U3DqKr6mTrl_AEOfF5Ng7zCDFx8BhDQYpksRGQMaV8OGgQ)
-- [[별지 제1호 서식] 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1IBsD-CF7YS8DDjeC6sqeO5iuH3QebtAejHyR1WYUY0MJ3w)
+- [2025년 SK하이닉스청년창업파크 입주기업 모집 공고문(첨부).pdf](https://www.k-startup.go.kr/afile/fileDownload/v160xaO9iEwDgLvIurB5eiFWC-zdwYqPSE1Gzv0wgCjRqpaw)
+- [[별지 제2호 서식] 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1NGU6Y8iIDW-uDdXhja_PULwAXYOolLMmTVetcAfhI_2iBg)
+- [[별지 제4호 서식] 개인정보 수집·이용 및 제3자 제공동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1fqkfzrZHAm52sTPRiNwMvPN_twFiWJI0dvhZa6qqijKY7g)
+- [[별지 제1호 서식] 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1x-tBT_FDKkA333hFdWbWBA2s5_m103iklfLZ2pTXwq3IIA)
 
 ## 64. [바이오 협력, 지금 시작하세요 – "BioLink Starup Hub"에서 필요한 기술을 찾고, 가진 기술을 연결하세요!](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=173424)
 
 - **기관**: (재)충북창조경제혁신센터
-- 주관 공공기관 · 분야 기술개발(R&amp;D) · 지역 전국
+- 주관 공공기관 · 분야 기술개발(R&D) · 지역 전국
 - **접수**: 2025-05-23 ~ 2026-12-31 (D-1)
 - **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
 - **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
@@ -7200,10 +7200,10 @@ k-starup 안내문.hwp
 목록
 
 **첨부파일**:
-- [바이오링크스타트업허브_메일용.png](https://www.k-startup.go.kr/afile/fileDownload/v1xywI9JeotMURrsz6qNcu7im4-9_v2O_wfyRiBB0xQ8BGBA)
-- [바이오링크스타트업허브_메일용.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1f7mn73DVvjtihXZ5zszEinTMwpVhaDDCQThILoHdW9zWaQ)
-- [K-Startup 안내문.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1yLUICwit6vrzMddiv_GjqLehKo62pLuDhayvOsAtowyemw)
-- [k-starup 안내문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v17fWF9JKUE9LYKic6c8gTqai6N7xwpZkQk2lVlB75vORMig)
+- [바이오링크스타트업허브_메일용.png](https://www.k-startup.go.kr/afile/fileDownload/v1_JhZ3wKbA906QjafkfsHFglJmkqnFLiELL3gSWVPCIBvcA)
+- [바이오링크스타트업허브_메일용.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1_9xP-QwWtxO4BykGZEVjto2Zr1TP5gvEfhvUCw2WMFnX5Q)
+- [K-Startup 안내문.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1BAz2HYJ8y81QbzefZ_mL8JUKuI25izTBY-mmbO2sjbPniA)
+- [k-starup 안내문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v15m2qFVgsDEPVP733oERyQwi-M_Nw_SU-QJu8v7eU3WAzbg)
 
 ## 65. [2027년 서귀포시 스타트업타운(STARTUPTOWN) 입주기업 3기 모집 ( ~ 01/03 까지)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180012)
 
@@ -7403,11 +7403,11 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[공고문] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1na62DSDTisb_PZGr7AlhOHrTGVT7PS7NkFwtRDZQBLTlJg)
-- [[포스터] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v17B7UEKLbJWgyPTulRpcTJ37wnfT2pvz7hgVU9Yg3AepPHQ)
-- [[포스터]2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 포스터.hwp](https://www.k-startup.go.kr/afile/fileDownload/v13k1u5erjjJA9Uj1WcX7hKjVXMK1spvM2fgdtWWi6tO3CMw)
-- [[붙임1~4] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 입주신청서 양식 일체.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1GaN_jI4oRcu1X275S78eceztMiUrzyMh-hoPqyF78fTinw)
-- [[붙임5] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 신분증사본 양식.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1-DhdSp99kTPbVkkLifMGnhH4lBqQDdB59Px5I4DqpjRYZw)
+- [[공고문] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v14DFiMdfJ23PwGAyOW-s8d06sGT1CoL-BxPCeVMHoFf7SWA)
+- [[포스터] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v17DPgriYusvObkK0Ubwm5kOdQfx50sBGIONzdBGPU3IejUQ)
+- [[포스터]2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 포스터.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1NzOH-GIneE9DytURidQvD5mboqzOjJSQbPHqWJELI6S-XQ)
+- [[붙임1~4] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 입주신청서 양식 일체.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1IMv321bl5IuOi6i2VmOvTCAhltRkHMKLjtyMh8w-dzTn2Q)
+- [[붙임5] 2027년 서귀포시 STARTUPTOWN 입주기업 3기 모집 신분증사본 양식.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Hu-YQ2zrFekBw5X9doytOPK5TEiyaCsxoPEI4asRw2qh5Q)
 
 ## 66. [2027년 창업혁신공간 남서부권(안양) 신규 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179920)
 
@@ -7520,9 +7520,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1. 2027년 창업혁신공간_남서부권 신규입주 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1QvxiQfw3yQSO_k96JGnPE5874ApirdjfOyj3TFfLb6zEEA)
-- [2. 입주기업 모집 신청서 및 사업계획서(양식).hwp](https://www.k-startup.go.kr/afile/fileDownload/v154wwzI9lha7sMrgHD9KnqHV_XpkUzh7KuGZWEeNw-Qxucw)
-- [3. 홍보포스터.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1yK1EJTgG2o-TxdQH0zNqeZFbBI3yQkRK-_Sg93EmJJnfaw)
+- [1. 2027년 창업혁신공간_남서부권 신규입주 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1S1e_7WwtMeSIugQfE8_2FCwO8CJvCqjFdDAjlMQtreJRpw)
+- [2. 입주기업 모집 신청서 및 사업계획서(양식).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1QD1IeUIeFBIIBMKKr-TBNu5fNeMXryNhD9l92yuLkAv2tQ)
+- [3. 홍보포스터.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1k4TRGTEvT9CtZdYehM9qwwYXEUGjmJc-4K9wokJ40fELbg)
 
 ## 67. [홍익대학교(세종) 지역 청년&학생  창업 부트캠프「HIVE : Local Value Creator」 신청자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180007)
 
@@ -7627,8 +7627,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(HUSS) 창업부트캠프_홍보용_39세이하_creator.jpg](https://www.k-startup.go.kr/afile/fileDownload/v17PhDNIFW1tRyNwphNWRrzCzH_PVt6GfzsafNpdBDZ-dFjA)
-- [(HUSS) 창업부트캠프_홍보용_39세이하_creator- 대체텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v1cFtey-I4iEa0pNq16iL_uVEokxuKyxQJZmZ8sTno2E3uOA)
+- [(HUSS) 창업부트캠프_홍보용_39세이하_creator.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1b7dOIX7uHujDWsMUcYcfHQ1NBKaSqGLzGjqaY-wLUy9QOA)
+- [(HUSS) 창업부트캠프_홍보용_39세이하_creator- 대체텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v1Rqx_Uivrtb4d-UxGqChqCTD9bEhznIZirPqFXuzje6JQJQ)
 
 ## 68. [2027년 지역 제조창업허브 협업기관(제조 전문기업) 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180033)
 
@@ -7743,10 +7743,10 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2027년 지역 제조창업허브 협업기관(제조 전문기업) 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1lLv1KkfefF-ZSqtaBxXfdgWOfcq6uCSz1cwU1m3gbllOfg)
-- [1. 협업기관 선정평가표(안).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1xTnfePsqHzSDI97bVThVFuJLP33H8QT-SELOa89ZxVbLrQ)
-- [2. (참고) 2027년 제조창업활성화 주관기관 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1X4FTl6KLHpmNsH1CAk3HMrd-xYgYkD4j_lPmLQv7taI82g)
-- [3. 이의신청서.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1For9RtTw3qMP4ypeCySXXW8tvq8NUq5DQ2USvNAsQ_8dXw)
+- [2027년 지역 제조창업허브 협업기관(제조 전문기업) 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1VflWtWPK9SkKePTda_7HHWUM8Vkz9IpziHkYMtSGiTzZNw)
+- [1. 협업기관 선정평가표(안).pdf](https://www.k-startup.go.kr/afile/fileDownload/v10x7_5ZaGbgl45W45CQ74n7IHWr8M8Yt1S5Izzgxbf-54DQ)
+- [2. (참고) 2027년 제조창업활성화 주관기관 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1gP4RPMB2Rbszs-p2MafxhfpASRULGlFB9QRKoAqnzEAf0Q)
+- [3. 이의신청서.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1DoYkDb9ON_T2FV73WVtvGjql2jEpHdNOB9TkinTh1ddatA)
 
 ## 69. [국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985)
 
@@ -7876,8 +7876,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [국민대학교 AX-Startup 부트캠프 3기 모집 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1F8JJFgnjkenPezLzdZzgeCPPA96l-3Ry6kVpNX8sgFfa_A)
-- [국민대학교 AX-Startup 부트캠프 3기 모집 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1ir_JA2TtEgDVjGiG6r4XMY_bJT4ayLK9HcgccnFs3kLknQ)
+- [국민대학교 AX-Startup 부트캠프 3기 모집 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1eFJArl9rMqT9m-6ZxSHkmgIcHLuxyWd50qwK3JaZKQUqlQ)
+- [국민대학교 AX-Startup 부트캠프 3기 모집 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v10J7Nn_Z-dtqaRfbpEbS1M4F4dQy9lwFwl1TYdZl98ww-4A)
 
 ## 70. [2026 디캠프 배치 10기 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179979)
 
@@ -8001,8 +8001,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [배치10기_썸네일.txt](https://www.k-startup.go.kr/afile/fileDownload/v12G4T1srMM34B8aKZZ-EXlp979r7i642B8ljKbnlyyQ-vNA)
-- [배치10기_썸네일.png](https://www.k-startup.go.kr/afile/fileDownload/v1IVx01OH8UBBgqMUTbr3BLXsDfwyh7dUJJ7dzvqoxlVwqKg)
+- [배치10기_썸네일.txt](https://www.k-startup.go.kr/afile/fileDownload/v1ojXz_fmBY2VHM0OAMgJAOCiWd1YDG-iq3FZDee3IMWUTiQ)
+- [배치10기_썸네일.png](https://www.k-startup.go.kr/afile/fileDownload/v13dPuBqeMFRGZFtqpoTLRvNe5xXeeO2rODsxMwiLnxWScYw)
 
 ## 71. [2026 우송대학교 AI 활용 LOCAL 창업교육](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179951)
 
@@ -8112,8 +8112,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [우송대학교 ai활용 로컬 창업 교육.png](https://www.k-startup.go.kr/afile/fileDownload/v1SGrPty1RoONwkip1AekHpn0gs-tjTpVojqFXnodenVjguQ)
-- [우송대학교 ai활용 로컬 창업 교육.txt](https://www.k-startup.go.kr/afile/fileDownload/v1u0yu9FjPkZWvDuEjh13ZhuDYll0UgMytbxiFfDbqvjtkRQ)
+- [우송대학교 ai활용 로컬 창업 교육.png](https://www.k-startup.go.kr/afile/fileDownload/v1qHWpWa2kWkqSUZ1DPyQBj5fKPLurUg0esS4ve_ujlHk3fw)
+- [우송대학교 ai활용 로컬 창업 교육.txt](https://www.k-startup.go.kr/afile/fileDownload/v1Y5Qb36KQmAxnKgT0x-KC6vcs4kahm6fKtnJxG0tuuC8dRg)
 
 ## 72. [2027년 안양산업진흥원 제1차 신규 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179980)
 
@@ -8229,8 +8229,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임1_신규모집 공고문 (1).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Es3G0OJLzIV2Ye5EEE7fYdazEDogphpuYKft7nACCriXyA)
-- [붙임2 입주 신청서(2027).hwp](https://www.k-startup.go.kr/afile/fileDownload/v13U7Oo-VZ3F0TINsEItz2Sr1Zmqiz7hS08y93AUIbJZPqIw)
+- [붙임1_신규모집 공고문 (1).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1ss8iSKcNbgA8U3vo3WOMW4rlsgYGkfLXNAMBNHXkW5q7_Q)
+- [붙임2 입주 신청서(2027).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1oczjyA6K7H_lUgeoOh15nOqCS-hCy4RXBMq7o_16C9HeLw)
 
 ## 73. [SK이노컨소시엄 중소기업 탄소감축 상생협력(탄생) 지원과제 참여 중소기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180021)
 
@@ -8354,7 +8354,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(공고문)+SK이노컨소시엄+중소기업+탄소감축+상생협력(탄생)+지원과제+참여+중소기업+모집.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1RlIW-a9eHPmaX1xIBacy8M-nSK72nhZKL3nPFlmX49yPCQ)
+- [(공고문)+SK이노컨소시엄+중소기업+탄소감축+상생협력(탄생)+지원과제+참여+중소기업+모집.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1AQNK2xerJn4s-RvD0HVfEif9naxxTZ4bYLk4XDeB9BlUmw)
 
 ## 74. [2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999)
 
@@ -8450,11 +8450,122 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(붙임1) 2027년 글로벌 스타트업 페스티벌 COMEUP 주관기관 모집공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1TgqcxMZfmv_aUcB_kKo__IlaT869oqD9YpPU3BWsTVfY9w)
-- [(붙임2) 2027년 글로벌 스타트업 페스티벌(COMEUP) 주관기관 신청서.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v13jikIrEld-LWBmf8jNrmr_xhBAU2qzVRHa4J19Z9_oolIA)
-- [(붙임3) 주관기관 사업계획서 증빙서류 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v127N5KohKedKipmtcrGLey7WbEqepVCfe8rmKaGilShpI_w)
+- [(붙임1) 2027년 글로벌 스타트업 페스티벌 COMEUP 주관기관 모집공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1l9Cbphv8qm-klt2LF6reg4MBQbPgoavRFLslSkA1Jag17A)
+- [(붙임2) 2027년 글로벌 스타트업 페스티벌(COMEUP) 주관기관 신청서.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1JBJgDMCc7n4plpgP2BmTfxeNjz25BXV_zdcRfn_gf0rjfA)
+- [(붙임3) 주관기관 사업계획서 증빙서류 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v18viTxxUGyunhESqP5vWwTvjfim8IoZb2FwdFycLW_5HdgQ)
 
-## 75. [제6회 전국 장애-비장애  대학(원)생 창업경진대회](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179992)
+## 75. [글로벌네트워킹 UKF New Year Networking 2027 참여 기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180035)
+
+- **기관**: 주식회사 유나이티드코리안파운더스
+- 주관 민간 · 분야 행사ㆍ네트워크 · 지역 전국
+- **접수**: 2026-12-22 ~ 2027-01-09 (D-10)
+- **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
+- **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
+- **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
+- **문의**: 07041620300
+
+안녕하세요 UKF 입니다. 많은 한국 스타트업과 기관들을 위해 CES 전후해 큰 도전을 펼쳐나가고 있으신 여러분을 미국, 실리콘밸리에서 맞이하고자 합니다.
+다가오는 1/9 [UKF New Year Networking 2027]를 통해 새해 인사와 함께 UKF가 2027년에 준비하고 있는 일들을 소개해 드리며, 현지에서 활동하는 한인 창업자·투자자분들과 편하게 인사 나누실 수 있도록 작지만 정성스러운 자리를 마련했습니다. 미국 진출에 관심 있으신 분들의 많은 신청 기다리고 있겠습니다.
+
+**신청 대상 상세**: · 미국 진출을 준비 중이거나 진출한 한국 스타트업 창업자 및 실무자
+· CES 2027 전후 미국 현지에 체류하는 창업자 및 실무자
+· 한국 스타트업에 관심 있는 미국 현지 창업자, 투자자, 협력기관 관계자
+※ CES 참가 여부와 관계없이 신청할 수 있습니다.
+
+### 상세 페이지 본문 (K-Startup 원문)
+
+[글로벌네트워킹] UKF New Year Networking 2027 참여 기업 모집
+사업안내 바로가기
+지원분야
+행사ㆍ네트워크
+대상연령
+전체
+기관구분
+민간
+담당부서
+UKF Korea
+지역
+전국
+접수기간
+2026-12-22 ~ 2027-01-09 23:59
+주관기관명
+주식회사 유나이티드코리안파운더스
+대상
+전체
+창업업력
+전체
+연락처
+070-4162-0300
+[글로벌네트워킹] UKF New Year Networking 2027 참여 기업 모집
+※(유의)해당 공고는 중소벤처기업부와 창업진흥원이 아닌 민간에서 지원하는 사업으로, 신청부터 관리까지 모든 과정을 해당기관에서 전담
+안녕하세요 UKF 입니다. 많은 한국 스타트업과 기관들을 위해 CES 전후해 큰 도전을 펼쳐나가고 있으신 여러분을 미국, 실리콘밸리에서 맞이하고자 합니다.
+다가오는 1/9 [UKF New Year Networking 2027]를 통해 새해 인사와 함께 UKF가 2027년에 준비하고 있는 일들을 소개해 드리며, 현지에서 활동하는 한인 창업자·투자자분들과 편하게 인사 나누실 수 있도록 작지만 정성스러운 자리를 마련했습니다. 미국 진출에 관심 있으신 분들의 많은 신청 기다리고 있겠습니다.
+2026년 12월 22일
+주식회사 유나이티드코리안파운더스
+신청방법 및 대상
+신청기간
+2026.12.22(화) 00:00
+~
+2027.01.09(토) 23:59
+까지
+신청방법
+온라인 접수 :
+접수 바로가기
+신청대상
+· 미국 진출을 준비 중이거나 진출한 한국 스타트업 창업자 및 실무자
+· CES 2027 전후 미국 현지에 체류하는 창업자 및 실무자
+· 한국 스타트업에 관심 있는 미국 현지 창업자, 투자자, 협력기관 관계자
+※ CES 참가 여부와 관계없이 신청할 수 있습니다.
+신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.
+제출서류
+온라인 신청서 작성
+· 신청링크: https://luma.com/i00hajvr
+· 신청경로: 신청링크 접속 → 페이지 상단 [Registration - Reques to Join] 신청서 제출
+제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.
+선정절차 및 평가방법
+Luma로 참가 신청 → 주최 측 확인 후, 승인 → 승인 결과, Luma 및 이메일 안내 확인
+행사안내
+UKF New Year Networking 2027
+· 일시: 2027년 1월 9일 (토) 17:00~20:00 (미국 서부시간, PST) / 2027년 1월 10일 (일) 10:00~13:00 (한국시간, KST)
+· 장소: 82 Office (Sazze Partners 실리콘밸리 오피스), 20 Park Rd, Burlingame, CA 94010, USA
+· 연사: Kiha Lee (UKF 의장, Sazze Partners 파운딩 파트너), 김성훈 (UKF Korea 대표, 법무법인 미션 대표변호사), 공경록 (A2G 대표), 김진성 (GS Futures 파트너), Sungjun Cho (Fortitude Ventures 파트너)
+· 참가비: 무료
+프로그램 안내 (미국 서부시간, PST)
+· 16:30~17:00 등록 및 자유 네트워킹
+· 17:00~17:30 참석 기관 및 후원사 소개, 신년 인사, UKF 소개, 82 Startup Week 2027 안내
+· 17:45~18:05 UKF 비영리법인 출범 및 한국 커뮤니티·교육·정책 프로그램 소개
+· 18:05~18:35 연사 파이어사이드 챗
+· 18:35~20:00 자유 네트워킹
+상기 일정은 사업운영기관의 내부사정으로 변경될 수 있습니다.
+지원내용
+한미 스타트업 네트워킹 및 연사 세션 참여
+· 한미 스타트업 생태계 연사 세션 및 파이어사이드 챗 참여
+· 미국 현지 창업자·투자자·협력기관과의 네트워킹 기회
+· 82 Startup Week 2027 (3/17~18, 샌프란시스코) 사전 안내
+· 케이터링 제공
+문의처
+이메일
+pr-korea@ukf.net
+자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.
+K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 되오니
+이점 유의하여 주시기 바랍니다.
+※(유의)해당 공고는 중소벤처기업부와 창업진흥원이 아닌 민간에서 지원하는 사업으로, 신청부터 관리까지 모든 과정을 해당기관에서 전담
+첨부파일 일괄 다운로드
+[포스터]UKF New Year Welcoming Networking 2027.png
+바로보기
+다운로드
+[포스터]UKF New Year Welcoming Networking 2027.txt
+바로보기
+다운로드
+본 저작물은 창업진흥원(K-Startup)이 게시한 공공누리 제1유형의 저작물이며, 공공데이터포털(www.data.go.kr)에서 공공데이터로 개방중이며 무료로 활용할 수 있습니다.
+접수 바로가기
+목록
+
+**첨부파일**:
+- [[포스터]UKF New Year Welcoming Networking 2027.png](https://www.k-startup.go.kr/afile/fileDownload/v1wt7zhqIP2a2k5XCaAcvOqanpKUfG01_CxXGmLmDZ3kpr_w)
+- [[포스터]UKF New Year Welcoming Networking 2027.txt](https://www.k-startup.go.kr/afile/fileDownload/v1sQUUaCJqqjc8Kuq72ZKF1YDH6Sr7ohGrhK3LMSRpPJ5lSg)
+
+## 76. [제6회 전국 장애-비장애  대학(원)생 창업경진대회](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179992)
 
 - **기관**: 한경국립대학교
 - 주관 교육기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
@@ -8550,10 +8661,10 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [제6회 전국 장애-비장애 대학(원)생 창업경진대회 홍보 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1s6wkryCrqrhCunLTsaW8NKoe6-VioOgeulQPEy7217urpg)
-- [제6회 전국 장애-비장애 대학(원)생 창업경진대회 홍보포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1H2nYkHl1273QvF93R88yKBKdSuwiVhZQm0LVuPOxjjAvWw)
+- [제6회 전국 장애-비장애 대학(원)생 창업경진대회 홍보 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1ULLFMTtnt9nzgP1LfZOXQ2g1c4celRr39ZqVCkb1c_wIkA)
+- [제6회 전국 장애-비장애 대학(원)생 창업경진대회 홍보포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1XThBpip7RDA9IhZpnds52L5mQ6fm_BvWvkXldaNU86wmXA)
 
-## 76. [2027년 ICT 학점연계 프로젝트 인턴십 참여 기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180011)
+## 77. [2027년 ICT 학점연계 프로젝트 인턴십 참여 기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180011)
 
 - **기관**: 과학기술정보통신부
 - 주관 민간 · 분야 인력 · 지역 전국
@@ -8652,11 +8763,11 @@ ICT학점연계프로젝트인턴십 국내과정 참여기업 모집 안내.txt
 목록
 
 **첨부파일**:
-- [★2027년 ICT 학점연계 프로젝트 인턴십 사업 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Je6mtEdK_7vLsNhhIW-BBB5TxfIbEYnDlvvB04Q-rLRpyw)
-- [ICT학점연계프로젝트인턴십 국내과정 참여기업 모집 안내.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1XFO6-WQvXt8Pdqh-nCBZOrOIwAXC8yed1n9qoZQst6jYfQ)
-- [ICT학점연계프로젝트인턴십 국내과정 참여기업 모집 안내.txt](https://www.k-startup.go.kr/afile/fileDownload/v1zaPv30hDAUALtnjmZjg8SOymoZRjphSjZ7q7aBRBNUNUHw)
+- [★2027년 ICT 학점연계 프로젝트 인턴십 사업 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1SOB-ubatZwlSLqA8NulGSNIBTqVhTYYAw1E22_m4UJ_i_Q)
+- [ICT학점연계프로젝트인턴십 국내과정 참여기업 모집 안내.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1PcMnU51cV3oGNkNhBGdjpQO3n8QaiiLY9baPKxoZLx3Sow)
+- [ICT학점연계프로젝트인턴십 국내과정 참여기업 모집 안내.txt](https://www.k-startup.go.kr/afile/fileDownload/v1awQLhI3JwwPWLYEDeTGzBv8DBA097_Grx3ISTobAxOeTVQ)
 
-## 77. [’26년 하반기 소규모 중소기업 혁신 도약(Jump-Up) 지원 사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179901)
+## 78. [’26년 하반기 소규모 중소기업 혁신 도약(Jump-Up) 지원 사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179901)
 
 - **기관**: 포항공과대학교
 - 주관 교육기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
@@ -8743,10 +8854,10 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [('26년 하반기 소규모 Jump-up)참여기업 모집 공고 및 첨부서류양식(공고용).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1SNr4iQO57Zy88QpSrm3sXI6IZ4Cc6dGUZJmkC-bg2Knv8A)
-- [('26년 하반기 소규모 Jump-up)포스터(공고용).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1mivTtLMUdAmczJev1r-ZMMgSZm5XcsSOSYvri-FBz_rqsw)
+- [('26년 하반기 소규모 Jump-up)참여기업 모집 공고 및 첨부서류양식(공고용).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v19B4qgbmYBxX8ym4LzDHVuvR7WjReW6e7L33vmA9y9fPGpA)
+- [('26년 하반기 소규모 Jump-up)포스터(공고용).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1QH-PnP7Q-v0zoIJRYeMgrbrddcOyGxyWO1wKYjJeYzfgAw)
 
-## 78. ['26년 하반기 중소기업 장기 정보화 전략 수립 컨설팅 지원 사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179890)
+## 79. ['26년 하반기 중소기업 장기 정보화 전략 수립 컨설팅 지원 사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179890)
 
 - **기관**: 포항공과대학교
 - 주관 교육기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
@@ -8833,10 +8944,10 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(’26년하반기 포스텍 장기ISP) 참여기업 모집 공고 및 첨부서류양식(공고용).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1eR8I8ZY8-4oZo_n-3tS9XFt6zGd1IHATaa2LaFS94pY7tA)
-- [(’26년하반기 포스텍 하반기 장기ISP) 포스터(공고용).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1nYrEHCuPTOz1G70OVm5GERDUB4_x0flHnV_Y_ptI0al1nA)
+- [(’26년하반기 포스텍 장기ISP) 참여기업 모집 공고 및 첨부서류양식(공고용).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1ET42vTo3fgwOYXmekTDNRFINX4JFAyG6A96rDI3ZtXTskg)
+- [(’26년하반기 포스텍 하반기 장기ISP) 포스터(공고용).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1DdhPZnpCzoVGRiueuzwnJISKIkk8mrrAx03smVozXvfxAQ)
 
-## 79. [서귀포시 스타트업베이 2027년 서귀포시 STARTUPBAY 입주기업 9기 추가 모집(~1/13)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180029)
+## 80. [서귀포시 스타트업베이 2027년 서귀포시 STARTUPBAY 입주기업 9기 추가 모집(~1/13)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180029)
 
 - **기관**: 서귀포시 스타트업베이 센터장
 - 주관 민간 · 분야 시설ㆍ공간ㆍ보육 · 지역 제주
@@ -8947,7 +9058,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 접수 바로가기
 목록
 
-## 80. [2026년 강원연구개발특구육성(R&D)사업」강원 특구 배치 프로그램 2기](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180028)
+## 81. [2026년 강원연구개발특구육성(R&D)사업」강원 특구 배치 프로그램 2기](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180028)
 
 - **기관**: 재단법인 강원창조경제혁신센터
 - 주관 공공기관 · 분야 사업화 · 지역 전국
@@ -9057,13 +9168,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임 1. [강원 특구 배치 프로그램 2기] 창업기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1OcJm0FUsNJgmm4xbLJOPDqQNx5PHRxH6ZA4KHuqOOA7wyg)
-- [붙임 2. [강원 특구 배치 프로그램 2기] 참가신청서 및 개인정보 이용 동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v18_9-311pAdHoY6OKc0j70V-OCq5CXZHBD-Dnc4gaN-B6SA)
-- [붙임 3. 강원연구개발특구 입주의향서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1fPcoY5b3yKrxm53rM9nYNPdyY35fte_gZKl_IFMEQl3aUA)
-- [강원특구2기_블루_포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1iNbmmItDTnq3HJcw8yL33BUXWcQ1jmVFxYo61Y81SBOK1Q)
-- [강원특구2기_블루_포스터_대체텍스트.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1anBhilgiVUliykUFRI7mC-tklEZmYr40Op4mfkstPK9-CQ)
+- [붙임 1. [강원 특구 배치 프로그램 2기] 창업기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v17epvOz3shIAKA8ha_NxuDi_bAIVJZZf7h4qJ3tROo2B8Wg)
+- [붙임 2. [강원 특구 배치 프로그램 2기] 참가신청서 및 개인정보 이용 동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Fw9YfY3iNiIFQlO9aeeevJACk8PYMByZTw_Jy2j3BQXntQ)
+- [붙임 3. 강원연구개발특구 입주의향서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1AqChsSQsZwmz-HGkUy5cYP5byvbG3nKp-NjWMfi-oDyoqw)
+- [강원특구2기_블루_포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1p7VdGiwm6kwdLF9kKnR4EuVPfA2iMumWH_ocrX53VY6nzw)
+- [강원특구2기_블루_포스터_대체텍스트.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1zM5qvBBBttiohnZsv12fHVV7567MsaN5wFSfdtVMNXWQzw)
 
-## 81. [광주청년창업지원센터 입주스타트업(21기) 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180025)
+## 82. [광주청년창업지원센터 입주스타트업(21기) 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180025)
 
 - **기관**: (재)광주테크노파크
 - 주관 공공기관 · 분야 사업화 · 지역 전남광주
@@ -9171,12 +9282,12 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(공고문) 광주청년창업지원센터 입주스타트업(21기) 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1R8nZPCrU_tU6bZUxkLmRoIQ8eKxwQihfI9yG5L2SBGEnHQ)
-- [붙임1.입주스타트업(21기) 입주신청서 및 사업계획서(양식) 각 1부.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1APueSPT6bH6JM3sN7dFQDiWb68OmVAFHnWpiAWd3fkpAYw)
-- [붙임2.중소기업 전략기술로드맵(2026~2028) 품목개요.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1J-jtiy-w0ytSkVyrAyTTlT1HMwOFg6v-mQPSxAF_yOpjhg)
-- [붙임3.광주청년창업지원센터 입주공간_261224.pdf](https://www.k-startup.go.kr/afile/fileDownload/v14oW2gY5ZZQmh_JA3WO5AXb8IC-dFx4tRPrzx8ntN5SZUmw)
+- [(공고문) 광주청년창업지원센터 입주스타트업(21기) 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v14dkPuWvLL35ot1WWMB_ILOgIRZr9OTaF4dilO9aCY0UevQ)
+- [붙임1.입주스타트업(21기) 입주신청서 및 사업계획서(양식) 각 1부.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1ZGSWR3NffXJhZFBTliCa0OMhgVHabDustEAmlfAKsNwi_w)
+- [붙임2.중소기업 전략기술로드맵(2026~2028) 품목개요.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1PStKrDS7bqbFoenHxABkQC7hFC0H2tgpnFb8iOkuoytXcQ)
+- [붙임3.광주청년창업지원센터 입주공간_261224.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1is7YAr6KjH3YEBgZk8AHxMy15ya9xNoxXCBtBzCXrf6-9Q)
 
-## 82. [2027년 제조 창업 활성화 지원사업 주관기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180018)
+## 83. [2027년 제조 창업 활성화 지원사업 주관기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180018)
 
 - **기관**: 중소벤처기업부
 - 주관 공공기관 · 분야 사업화 · 지역 전국
@@ -9290,17 +9401,17 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[공고문] 2027년 제조창업활성화 주관기관 모집 공고.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1XJrHMzIRsz-TfBtn0_OmJz35j0DBmmvWC3bZQUWIsFjUKA)
-- [[공고문] 2027년 제조창업활성화 주관기관 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1VZATi_1Bk6YBhjXF-soBk5Zx7FQqoP0TC0yUo4FYw3E2Dw)
-- [1-1. [지역제조창업허브] (붙임1) (기관명) 지역제조창업허브 대표기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1RuPsR0Ci-sa52-MrFCyBYkwgdaPVMroI36Q4vrKmlOjNaA)
-- [1-2. [지역제조창업허브] (붙임2) (기관명) 지역제조창업허브 협업기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1tgYZH0nyKopSfVRgPZY1C9jtcH_gDQefdEGCSwQNWeoyPA)
-- [1-3. [지역제조창업허브] (붙임3) (기관명) 지역제조창업허브 사업계획서 증빙자료 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1yKun7bFN-cH_DHBiK11r3GtvrimmKcT3Jlkerw3FS3yz4Q)
-- [2-1. [제품화 올인원팩] (붙임1) (기관명) 2027년 제품화 올인원팩 주관기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1Y-xWde6zyBkzWAnaBcaBQk1Li_1ZbNoA2NsQW4qY5EXbXg)
-- [2-2. [제품화 올인원팩] (붙임2) (기관명) 2027년 제품화 올인원팩 주관기관 증빙자료 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1KdXhH76J_YFDRru7xBnV0bsUnB1CTQOW16MOIaqltCYFYw)
-- [3-1. [권역별 성장엔진] (붙임1) (기관명) 권역별 성장엔진 기반 제조창업 스케일업 주관기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1c-pyBtmo64FEiltS_mKdBVg-gblo7AqcbqlEuc4aa7gaSg)
-- [3-2. [권역별 성장엔진] (붙임2) (기관명) 권역별 성장엔진 기반 제조창업 스케일업 주관기관 사업계획서 증빙자료 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1hpU1r885DXJyWb0tZnhzVKZl4G5O-ZaBhkFOWdTJw2xPpQ)
+- [[공고문] 2027년 제조창업활성화 주관기관 모집 공고.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1o9fqLxfirlQD1zUyEDNQnptMHXvqwtA5IEP1aXNGfb_CDQ)
+- [[공고문] 2027년 제조창업활성화 주관기관 모집 공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Yhgc5YKu7yLCcN9M90mcWLDpRaVVKPxGYVZWzG6dCRzibw)
+- [1-1. [지역제조창업허브] (붙임1) (기관명) 지역제조창업허브 대표기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1kaW5aciItXyCjdrr78YAH-BiyGvfSvO7-z1Jo_OVTLHhig)
+- [1-2. [지역제조창업허브] (붙임2) (기관명) 지역제조창업허브 협업기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1ofZy_9hPb2nrKsor6C_XZ-3dDqlFbDuXIYSFDhh6sEv9iw)
+- [1-3. [지역제조창업허브] (붙임3) (기관명) 지역제조창업허브 사업계획서 증빙자료 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1nbqVfD5wLfH1d4GNCBGcxCwWHjcc6kA2tBzFZYJvdKt8og)
+- [2-1. [제품화 올인원팩] (붙임1) (기관명) 2027년 제품화 올인원팩 주관기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1_v7RpWUwRnaePAcKTbjnD3sy8QFW-r5Ix7JwbwAXBNplAg)
+- [2-2. [제품화 올인원팩] (붙임2) (기관명) 2027년 제품화 올인원팩 주관기관 증빙자료 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1fKghEt6VRM2DzVRk0_sLEMzBMp5PpdEekiypbxlZ7XRAsA)
+- [3-1. [권역별 성장엔진] (붙임1) (기관명) 권역별 성장엔진 기반 제조창업 스케일업 주관기관 사업계획서 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1ZnjNoq95HzVn6sA8zOloRutOvr3V9z7UOIJNJbOBoFQQKA)
+- [3-2. [권역별 성장엔진] (붙임2) (기관명) 권역별 성장엔진 기반 제조창업 스케일업 주관기관 사업계획서 증빙자료 양식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1-QTbo0uG2CjZg_wVTAiO2_av-2kMebCEZ-IsunAP17luug)
 
-## 83. [2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180030)
+## 84. [2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180030)
 
 - **기관**: 중소벤처기업부
 - 주관 공공기관 · 분야 사업화 · 지역 전국
@@ -9399,13 +9510,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[공고 제2026-696호] 2027년 모두의 창업 프로젝트 멘토기관 모집 수정공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v13v2LKGpUp-2iXRaK1-KbD5vS_ROdUkkHy7jZjEHnFxMx5A)
-- [[공고 제2026-696호]2027년 모두의 창업 프로젝트 멘토기관 모집 수정공고.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1-MDTsiP4Fk3Sf-FeXhA8aibckEJo4gzqadNxiU3vjwSHSw)
-- [(붙임) 2027년 모두의 창업 프로젝트 멘토기관 사업계획서(양식).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1A78GSH8vagJEDMxL5yuqOk96c9TY6NqI2s14S6GkBAksFw)
-- [(별첨1) 2027년 모두의 창업 프로젝트 멘토기관 증빙서류(양식).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1VvMzIyCzGptDZfJShVlkuWm7bIB5Pt4vV3gTZSiN0R1kLw)
-- [(별첨2) 2027년 모두의 창업 프로젝트 멘토기관 사업설명회 안내문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v11Td5QkCPF60gYL1SB3o037WEPXGmL56etE9Qozk0cZfNCg)
+- [[공고 제2026-696호] 2027년 모두의 창업 프로젝트 멘토기관 모집 수정공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1WDw57RmRAtDMpJ8akGH3IsxffqZ0ZWv6hA_1k3ECMGxN2A)
+- [[공고 제2026-696호]2027년 모두의 창업 프로젝트 멘토기관 모집 수정공고.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1tpuQKqKPdGw8xO_3rtTNmpGcv47_w9hN6JM5URVcFQdyqQ)
+- [(붙임) 2027년 모두의 창업 프로젝트 멘토기관 사업계획서(양식).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1lRuHWdA_mJvVjI96s-A5yi--fPoyO6YKIRBhwou0tTjKYg)
+- [(별첨1) 2027년 모두의 창업 프로젝트 멘토기관 증빙서류(양식).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1szdlCXU9Nx6CRb3o0L9w-HpHpYvOSSsJpiTKntbGN60C0A)
+- [(별첨2) 2027년 모두의 창업 프로젝트 멘토기관 사업설명회 안내문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1bDtNuKT4YWkFUXpRw6KQF-I1aYotm5p7JVBc8iRbT2Jkwg)
 
-## 84. [2027년 상반기 광진경제허브센터 신규 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180014)
+## 85. [2027년 상반기 광진경제허브센터 신규 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180014)
 
 - **기관**: 광진구청장
 - 주관 민간 · 분야 시설ㆍ공간ㆍ보육 · 지역 서울
@@ -9566,12 +9677,12 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2027년 상반기 광진경제허브센터 입주기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1e4OP06HVJAWUx2PL42jb5y_BcBZT1dpEfveqO4f_5iIO8A)
-- [2027년 상반기 광진경제허브센터 입주신청서 등 서식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1iXPTlSZuj_tD1pJGEvyskTatC9CxSP5gFZtl8m3lEYMW_A)
-- [포스터_2027 상반기 광진경제허브센터_입주기업모집.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1x4IxKiC56Bp_8YrblWdr5YwRTFAlceT_YAUsvpl1yY3_dA)
-- [포스터_2027 상반기 광진경제허브센터_입주기업모집.txt](https://www.k-startup.go.kr/afile/fileDownload/v19LaDsh7POYyJ5ncQli_UVL-YB3g-GgbVtNl-i2EfmltQ9g)
+- [2027년 상반기 광진경제허브센터 입주기업 모집 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1gBpwMHW5oBPVbHG85k_V3e5mAvthFyNEOpbuigNvvMIfHA)
+- [2027년 상반기 광진경제허브센터 입주신청서 등 서식.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1uEkW1UJ0X3tbjfO-5OT2jxrApYxQ8xi9WssEyQtfjh1OSw)
+- [포스터_2027 상반기 광진경제허브센터_입주기업모집.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1zRBOoqpHDiSCQun6XGbWm5SEqsNTGI6yJn700BcPiAW1cg)
+- [포스터_2027 상반기 광진경제허브센터_입주기업모집.txt](https://www.k-startup.go.kr/afile/fileDownload/v1AD2Meax8KE8vIFCP-Sw4eeDi3o42cBkQe6VtXjyAFjeb2g)
 
-## 85. [2027년 상반기 신촌 청년푸드스토어 청년창업가 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180026)
+## 86. [2027년 상반기 신촌 청년푸드스토어 청년창업가 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180026)
 
 - **기관**: 서울특별시 서대문구청장
 - 주관 지자체 · 분야 창업교육 · 지역 전국
@@ -9714,12 +9825,138 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임1 2027년 상반기 신촌 청년푸드스토어 입점 청년창업가 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1FFtyf7rQoxbOkkqOIDLoVlk-vYVPFwyYhQV40ooZaxG8nA)
-- [붙임2 푸드스토어 청년창업가 입점 신청서류 일체(서식).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1mG-U64AUbf8UNFsnDYo61dZCKMuSIbcCPHFeXna243oiCQ)
-- [★★★포스터-27년 상반기 신촌 청년푸드스토어 청년창업가 모집.png](https://www.k-startup.go.kr/afile/fileDownload/v1ofGGQqOeUVFGkK06Apcs38JB-12v_fWrRaZwhf-D6wcMqg)
-- [★★★포스터-27년 상반기 신촌 청년푸드스토어 청년창업가 모집.txt](https://www.k-startup.go.kr/afile/fileDownload/v1xF8qsNdaHBWh0fWA6QMW3xCHmxPeI-EpKdKfAmvpYM3gFA)
+- [붙임1 2027년 상반기 신촌 청년푸드스토어 입점 청년창업가 공고문.pdf](https://www.k-startup.go.kr/afile/fileDownload/v10ZA4yAc7DHanxfm7lUCEfZSstemfz6alIv_C9hxmlIa6Jg)
+- [붙임2 푸드스토어 청년창업가 입점 신청서류 일체(서식).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v16suQtUU8vvtVZ9sEEC-JR_B8wxmGGoGrVYvvEahqIMVQdA)
+- [★★★포스터-27년 상반기 신촌 청년푸드스토어 청년창업가 모집.png](https://www.k-startup.go.kr/afile/fileDownload/v1zZ481sH8sBcCeKKHUWGXO1tj4Uw66NKMkDw_jCieE1XPLw)
+- [★★★포스터-27년 상반기 신촌 청년푸드스토어 청년창업가 모집.txt](https://www.k-startup.go.kr/afile/fileDownload/v1d9BU3pYU_TgVb2WAURbYL3ndkxlyCJieelbk-euZlx7u_Q)
 
-## 86. [우리금융그룹 지정기탁사업 청년사업가 도약기반 지원사업 '우리새희망가게' 5차 참여자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180019)
+## 87. [2027년도 『산업융합 신제품 적합성 인증(융합특례인증)』 신청 기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180034)
+
+- **기관**: 산업통상부 국가기술표준원
+- 주관 공공기관 · 분야 판로ㆍ해외진출 · 지역 전국
+- **접수**: 2026-12-28 ~ 2027-01-22 (D-23)
+- **신청 대상**: 청소년, 대학생, 일반인, 대학, 연구기관, 일반기업, 1인 창조기업
+- **창업 기간**: 예비창업자, 1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만
+- **대상 연령**: 만 20세 미만, 만 20세 이상 ~ 만 39세 이하, 만 40세 이상
+- **문의**: 03180406832
+
+융합 특성으로 기존 인증(KS, KC등)을 취득하지 못하는 혁신 융합신제품을 위해 인증기준을 제정하여 인증취득 기회를 부여함으로써, 시장출시 성공 및 수출 등 안정적인 성장을 지원하는 사업입니다.
+
+**신청 대상 상세**: - 산업융합 신제품 적합성 인증(이하, 적합성 인증) 신청 사유에 해당하는 융합 신제품
+- 성능·품질의 우수성 및 기술적·경제적·사회적 파급효과가 인정되며 지원시점에서 시제품 이상의 제품 개발이 완료된 제품
+* 기준 제정 난이도를 고려하여 최대 5개 제품* 선정
+* 기준 제정 난이도에 따라 선정위원회에서 조정될 수 있으며, 미선정된제품은 추후 예산 확보 시 우선 순위에 따라 지원 예정
+* 선정된 기업은 적합성 인증 기준에 따라 인증 심사를 받아야 함
+
+### 상세 페이지 본문 (K-Startup 원문)
+
+2027년도 『산업융합 신제품 적합성 인증(융합특례인증)』 신청 기업 모집 공고
+사업안내 바로가기
+지원분야
+판로ㆍ해외진출
+대상연령
+전체
+기관구분
+공공기관
+담당부서
+산업융합규제대응실
+지역
+전국
+접수기간
+2026-12-28 ~ 2027-01-22 18:00
+주관기관명
+한국생산기술연구원
+대상
+전체
+창업업력
+전체
+연락처
+031-8040-6832
+국가기술표준원 공고 제2026 – 388호
+2027년도 『산업융합 신제품 적합성 인증(융합특례인증)』 신청 기업 모집 공고
+융합 특성으로 기존 인증(KS, KC등)을 취득하지 못하는 혁신 융합신제품을 위해 인증기준을 제정하여 인증취득 기회를 부여함으로써, 시장출시 성공 및 수출 등 안정적인 성장을 지원하는 사업입니다.
+2026년 12월 28일
+산업통상부 국가기술표준원
+신청방법 및 대상
+신청기간
+2026.12.28(월) 17:00
+~
+2027.01.22(금) 18:00
+까지
+신청방법
+이메일 접수 : certi@kitech.re.kr
+신청대상
+- 산업융합 신제품 적합성 인증(이하, 적합성 인증) 신청 사유에 해당하는 융합 신제품
+- 성능·품질의 우수성 및 기술적·경제적·사회적 파급효과가 인정되며 지원시점에서 시제품 이상의 제품 개발이 완료된 제품
+* 기준 제정 난이도를 고려하여 최대 5개 제품* 선정
+* 기준 제정 난이도에 따라 선정위원회에서 조정될 수 있으며, 미선정된제품은 추후 예산 확보 시 우선 순위에 따라 지원 예정
+* 선정된 기업은 적합성 인증 기준에 따라 인증 심사를 받아야 함
+신청 시 요청하는 정보(개인정보포함)는 사업운영기관에서 관리되오니 이점 반드시 유의하여 주시기 바랍니다.
+제출서류
+산업융합 신제품 적합성 인증 공모 신청서
+- 신청서 제출 시(모든 공모 신청 기업)
+① (필수)산업융합 신제품 적합성 인증(융합특례인증) 공모 신청서
+② (필수)산업융합 신제품 적합성 인증(융합특례인증) 공모 대상 증명자료
+- 심사서류 제출 시(심사서류 제출 대상 기업(신청서 접수 후 재안내)에 한함)
+① (필수)사업자등록증명
+② (필수)산업융합 신제품 증명자료
+③ (필수)자격심사 발표자료(자유양식으로, 제품설명, 기존 인증 취득불가사유, 우수성 등 필수 작성)
+④ 신청 제품의 검사, 검증 절차를 거쳤음을 증명하는 자료 (보유시, (예) 시험성적서 등)
+⑤ 규제샌드박스 신청·승인 관련 자료(해당시)
+* 실증을 위한 규제특례신청서 및 붙임서류(산업융합촉진법 시행령 제11조의3 제1항), 실증을 위한 규제특례(연장) 확인서
+* 임시허가 신청서 및 붙임서류(산업융합촉진법 시행령 제11조의6 제1항), 임시허가(연장)서
+⑥ 기타 평가 관련 증빙자료 (지식재산권 출원･등록증, 수상 실적, 신청제품 구매의향서 등)
+※ 제출하신 서류 및 증빙자료는 반환되지 않음
+제출하신 서류는 사업운영기관에서 관리되오니 서류 반환 등 문의는 해당 기관으로 하시기 바랍니다.
+선정절차 및 평가방법
+선정절차 및 평가방법
+- (선정 절차) 신청서 접수 → 사전확인 → 자격심사 → 최종심사 →선정결과 안내
+- (인증 절차) 적합성 인증 신청 → 인증 기준 통보 → 인증 심사 → 인증서발급
+지원내용
+산업융합 신제품 적합성 인증(산업융합 촉진법) 취득을 위해 필요한‘산업융합 신제품 적합성 인증 기준’ 제정(소관부처/전액 정부예산 활용)
+* 선정 제품별로 소관부처(산업부)에서 적합성인증협의체를 구성하여인증기준 제정
+* 선정된 기업은 산업융합 신제품 적합성 인증 기준에 따라 인증 심사를받아야 하며, 인증 심사 비용은 본 공모를 통해 지원되지 않음(기업 부담)
+산업융합 신제품 적합성 인증 취득 시 주요 혜택
+- ｢산업융합 촉진법｣에 따라 허가등의 근거 법령에 따른 인증을 받은것으로 의제(KS, KC등 기존 인증의 인증마크 부착 후 출시 가능)
+- ｢지방계약법｣에 따라 수의계약 체결 가능
+- ｢우수조달물품지정관리규정｣에 따라 우수조달물품 심사 시 가점 부여(신인도 심사)
+- ‘수출지원기반활용사업(수출바우처)’ 가점 부여
+- ｢군수품 상용화 업무 훈령｣에 따라 ‘우수상용품 시범사용 제도’ 평가 시산업융합 신제품 또는 신기술 제품 점수 부여(대면평가)
+문의처
+031-8040-6833
+031-8040-6832
+031-8040-6834
+031-8040-6835
+자세한 내용은 첨부파일 참조 및 문의처로 문의하여 주시기 바랍니다.
+K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩니다. 입주, 교육, 사업 신청 시 요청하는 정보(개인정보 포함)는 해당 기관에서 관리 되오니
+이점 유의하여 주시기 바랍니다.
+첨부파일 일괄 다운로드
+[붙임1] 2027년 「산업융합 신제품 적합성 인증(융합특례인증)」 신청 기업 모집 공고문.hwpx
+바로보기
+다운로드
+[붙임2] [서식] 산업융합 신제품 적합성 인증(융합특례인증) 공모 신청서 (신청시 제출 ~27.1.22).hwpx
+바로보기
+다운로드
+[붙임3] [서식] 산업융합 신제품 적합성 인증(융합특례인증) 공모 대상 증명 자료 (신청시 제출 ~27.1.22).hwpx
+바로보기
+다운로드
+[붙임4] [서식] 산업융합 신제품 증명 자료 (제출대상으로 선정된 기업에 한함 ~27.2.17).hwpx
+바로보기
+다운로드
+[붙임5] 적합성 인증 신청기업 모집 공모 포스터.pdf
+바로보기
+다운로드
+본 저작물은 창업진흥원(K-Startup)이 게시한 공공누리 제1유형의 저작물이며, 공공데이터포털(www.data.go.kr)에서 공공데이터로 개방중이며 무료로 활용할 수 있습니다.
+목록
+
+**첨부파일**:
+- [[붙임1] 2027년 「산업융합 신제품 적합성 인증(융합특례인증)」 신청 기업 모집 공고문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1jjl8JGskHFb9QWF6LVLqQNwMpYp6m2yK5WTmPaV3z6a5MA)
+- [[붙임2] [서식] 산업융합 신제품 적합성 인증(융합특례인증) 공모 신청서 (신청시 제출 ~27.1.22).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1cuCvu6k84NqrHlqpSHQP0JMuAaTIv6IHEb5k9ChPSrQdng)
+- [[붙임3] [서식] 산업융합 신제품 적합성 인증(융합특례인증) 공모 대상 증명 자료 (신청시 제출 ~27.1.22).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1TbxCf-ZC7EXVSb0w8NJVrgWiL5MHvFQxWaQFGaWzzl8Rbw)
+- [[붙임4] [서식] 산업융합 신제품 증명 자료 (제출대상으로 선정된 기업에 한함 ~27.2.17).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1JYG6C6F7FyDmbOzd_5YiFEULVCDaLyaOiCX4mqmNORw__Q)
+- [[붙임5] 적합성 인증 신청기업 모집 공모 포스터.pdf](https://www.k-startup.go.kr/afile/fileDownload/v16j9cLJYIcc62YYZZJKXVBzh--Y9PzL_DeB-GlPELDs05gA)
+
+## 88. [우리금융그룹 지정기탁사업 청년사업가 도약기반 지원사업 '우리새희망가게' 5차 참여자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180019)
 
 - **기관**: 드림메이커스 사회적협동조합
 - 주관 민간 · 분야 사업화 · 지역 전국
@@ -9815,9 +10052,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[게시용] 우리금융그룹 공동모금회 지정기탁 우리 새희망가게 모집안내문 및 신청양식_5차_261217.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1eWqcuzEYg_PuX8i7skmldHSoE7yWGC4OpFEs2B-RJpO9tg)
+- [[게시용] 우리금융그룹 공동모금회 지정기탁 우리 새희망가게 모집안내문 및 신청양식_5차_261217.hwp](https://www.k-startup.go.kr/afile/fileDownload/v19vRFiWCE9yOq41eS80lJAV9oIrB4SVR7YsZSR1qa3aiRZw)
 
-## 87. [서대문구-서울시립대학교 창업지원센터 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180032)
+## 89. [서대문구-서울시립대학교 창업지원센터 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180032)
 
 - **기관**: 서울시립대학교 창업보육센터장
 - 주관 교육기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 서울
@@ -9944,15 +10181,15 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [270104_모집공고문_신규입주(2027).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1m3p_vxQPT2m3h8i0Nw3sch-E72CaXvv20_ImPz8JFuzaSg)
-- [개인(기업) 정보 수집 및 이용(제3자 제공) 동의서(2027).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1Q2PLUzyaT4F32vLA-DK-SkygaFwZRcTaqxZvB_kMc2waBA)
-- [서울시립대학교 창업보육센터 입주 신청서(2027).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1XK_2I4v6oYmUoK9b31PnwBRPY3OpnFX_F8MiKMSCMhNJcQ)
-- [사무실 예시.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1uSU6xBYhoNjzvTd922uUVaksrL5mp1R3MPm9EKvEwif1fg)
-- [사무실 예시 텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v1m4e0Lo_92pLzJVCpxXmYS3UspSiQfJF8zlc2gEmevW61EA)
-- [신규입주_서대문_모집공고_270104포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1Siz7jmEBYL0RqmktJKHW7RJcWAH1DxvqHBoAEXHYGu2ZKQ)
-- [신규입주_서대문_모집공고_270104텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v1LrzO2MLkdcpnBt8XrQ8UhXrEfjXOEXhVfSy9rRAzk2K-vA)
+- [270104_모집공고문_신규입주(2027).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1tKUs83L7uUiJeolG0QahFoGfxHb7OWIvfI0MdL4A0kzYEQ)
+- [개인(기업) 정보 수집 및 이용(제3자 제공) 동의서(2027).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v12atwy9N17F8BYfr2pe1kioa4zbfEcrkWI4gMxe1TpTbwOw)
+- [서울시립대학교 창업보육센터 입주 신청서(2027).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1_MFbDuXSRa64y-c9sMNaHN5otVtnlAhT_BTiwgGnF1nfMA)
+- [사무실 예시.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1I1b3odbmMEArs7mAZHIyrC9qqQyVGBPwhsCev2Dt7cvdFw)
+- [사무실 예시 텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v1zTT3jUj7e3DwjWH8--CmVusNgf1WldLgxG1875K9z-VldQ)
+- [신규입주_서대문_모집공고_270104포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1lJ_Ttm3nT0a_Hiyeig1Kh6Xu4OKoR-41uVAf-QrxbgZJvw)
+- [신규입주_서대문_모집공고_270104텍스트.txt](https://www.k-startup.go.kr/afile/fileDownload/v1jHSngvCXGvOAyIGotm3yG_CnYSjfB8ocSh4HBegFAU0MPg)
 
-## 88. [강동구 청년해냄센터 취약분야 상시 컨설팅 1월 참가자 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180004)
+## 90. [강동구 청년해냄센터 취약분야 상시 컨설팅 1월 참가자 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180004)
 
 - **기관**: 강동구 청년해냄센터
 - 주관 공공기관 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
@@ -10052,10 +10289,10 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2027 취약분야 상시 컨설팅 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1Jv909cI-f4w0JFUvnTFTDeo2UqriUmXzXwlRXYALriSGkA)
-- [2027 취약분야 상시 컨설팅 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1xlMgHsYzhQxak5phAX9LW2mcyytKl_IwKrXnxja5-BeO-g)
+- [2027 취약분야 상시 컨설팅 포스터.png](https://www.k-startup.go.kr/afile/fileDownload/v1-yJtBRLvVbPnj33-AAV_eZvYSTGN95zO2QWvShtWLvYVuw)
+- [2027 취약분야 상시 컨설팅 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1Mtg-9fAKzLmBW6ZMtbuLQtG3roBfjmYumPbHASkSHSip3A)
 
-## 89. [2026년 충청남도 로컬 창업 특화 교육생 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179595)
+## 91. [2026년 충청남도 로컬 창업 특화 교육생 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179595)
 
 - **기관**: 한국능률협회
 - 주관 민간 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 충남
@@ -10147,10 +10384,10 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [2026 충청남도 로컬창업 특화교육.png](https://www.k-startup.go.kr/afile/fileDownload/v1OXjCow52pfy516ASeRmYayFN-rE92DWLeJNCEqjOckiNmg)
-- [2026 충청남도 로컬창업 특화교육.txt](https://www.k-startup.go.kr/afile/fileDownload/v1RoG40nZ8MomiZSouPzYvjHLmEjZwJcAhuEw6LWwSjqdw1w)
+- [2026 충청남도 로컬창업 특화교육.png](https://www.k-startup.go.kr/afile/fileDownload/v1_10cIGLQKQWmdBHLSYPl6A6V-S0EQXfn7kkd1fpB379fFA)
+- [2026 충청남도 로컬창업 특화교육.txt](https://www.k-startup.go.kr/afile/fileDownload/v1JKZo-l2OWwq3Hi3tJw2014WP8HJ9H5N3DRzsOLJMHUmMtA)
 
-## 90. [경남 수도권 투자유치 거점센터 (G-Space@TIPS) 2026 G-Demoday&G-Mentoring day](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177113)
+## 92. [경남 수도권 투자유치 거점센터 (G-Space@TIPS) 2026 G-Demoday&G-Mentoring day](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177113)
 
 - **기관**: 제피러스랩
 - 주관 민간 · 분야 시설ㆍ공간ㆍ보육 · 지역 경남
@@ -10252,9 +10489,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[G-Space@TIPS] 2026 G-Demoday&G-Mentoring day 포스터.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1uOn2RB7ksmeMUhyjPgkP9esqB5KrQ8AQhyv1MFQdFP6XQA)
+- [[G-Space@TIPS] 2026 G-Demoday&G-Mentoring day 포스터.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1FXion7YjP9bKDFwvBZe7LieOMnSCRmMc3R1n2dUQKxMHIA)
 
-## 91. [성남 식품제조 소공인특화지원센터 촬영스튜디오 대관 및 사용자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176085)
+## 93. [성남 식품제조 소공인특화지원센터 촬영스튜디오 대관 및 사용자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176085)
 
 - **기관**: 성남산업진흥원
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 경기
@@ -10336,7 +10573,7 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 접수 바로가기
 목록
 
-## 92. [리벤처스 「2026 Station C - TIPS 발굴지원 사업」 상담 기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180013)
+## 94. [리벤처스 「2026 Station C - TIPS 발굴지원 사업」 상담 기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180013)
 
 - **기관**: (주)리벤처스
 - 주관 민간 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 강원
@@ -10456,12 +10693,12 @@ Station C TIPS 발굴지원 프로그램 지원신청서.hwp
 목록
 
 **첨부파일**:
-- [2026 TIPS 상담기업 모집 웹포스터.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1AvQrfE8Ok5kURlDYH8DETQ1Y7wxETOhD8ySpkBbBsCweXg)
-- [모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v13VE9ILQJdy4idNWRy7OLOsRuWkKDW3ljCYad5QBlSjBXiw)
-- [Station C TIPS 발굴지원 프로그램 지원신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1dz_-zCGveJF_B8wr110po5GLDvpZVAuK7SKhP9rcjMaKUw)
-- [개인정보 수집 및 이용에 관한 동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1BjjDMJbuesuXZg1BLB8A3mMpDYXopcjMxWcQANoA_wFdAw)
+- [2026 TIPS 상담기업 모집 웹포스터.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1dpw4MhxiHOwZaDo8TqMKhWrfDELhd_F8tV01KSPhCKaEZg)
+- [모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1qHQ-XYqnKwUZFfmB1zdaR-gTQEq5Nwhv97SSvXMg6q1fQA)
+- [Station C TIPS 발굴지원 프로그램 지원신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1hhyFJySka2JqsN7Spf3zI6-PyJOEFPDNCE_b9_LhnFKmkQ)
+- [개인정보 수집 및 이용에 관한 동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1dOGv5_VZlD5YzIlMM3TPNx7HkQhgCg5pfXnigoPnJvFWmw)
 
-## 93. [2026 창업지원사업 통합공고 요약본, 챗봇 제공 지원사업 준비를 AI와 함께 하는 방법](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175817)
+## 95. [2026 창업지원사업 통합공고 요약본, 챗봇 제공 지원사업 준비를 AI와 함께 하는 방법](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175817)
 
 - **기관**: (주)위커밋
 - 주관 민간 · 분야 사업화 · 지역 전국
@@ -10563,9 +10800,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [위커밋_2026년통합공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1innymevabrlqZEbzxQjCJCFaMhoeBc_bA5m7QHQkpuY9Sg)
+- [위커밋_2026년통합공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1UQnPpBE5O3YHjZQU6tzeMqqh-seKPtGaD-m9MjWpBmpIaA)
 
-## 94. [대전창조경제혁신센터 2026년 웰컴 스테이 지원사업 참여기업 모집 재공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179656)
+## 96. [대전창조경제혁신센터 2026년 웰컴 스테이 지원사업 참여기업 모집 재공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179656)
 
 - **기관**: (재)대전창조경제혁신센터
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 대전
@@ -10662,9 +10899,9 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(붙임1) 2026년 웰컴 스테이 지원사업 참여기업 모집 재공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1pSpBEDXBkt9EVG_rVOwEg5jrzgpiIeODSPkMKYmIdbG4QQ)
+- [(붙임1) 2026년 웰컴 스테이 지원사업 참여기업 모집 재공고.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1jR4xFDGYevNht2Vo45FsnYGhv-9j_sM6qtmFbQybKMMhMA)
 
-## 95. [앤틀러코리아 인셉션 프로그램 9기 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179902)
+## 97. [앤틀러코리아 인셉션 프로그램 9기 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179902)
 
 - **기관**: 앤틀러코리아 주식회사 
 - 주관 민간 · 분야 사업화 · 지역 전국
@@ -10792,14 +11029,14 @@ KOR9_4.txt
 목록
 
 **첨부파일**:
-- [KOR9.png](https://www.k-startup.go.kr/afile/fileDownload/v1ClKEY56Q_rfggQDbX3jcSegsqHFyikrQnS-WiMbv7qpw8Q)
-- [KOR9 4.png](https://www.k-startup.go.kr/afile/fileDownload/v1lj5A0xhQNfQQQG6t3J8RGzr2LnTkymnJ2luOS6kvJZi-sg)
-- [KOR9 3.png](https://www.k-startup.go.kr/afile/fileDownload/v1cVN194RUc14Y7rHBLmZZ6R-blQj0DxnFOjhP4ziatyab-w)
-- [KOR9.txt](https://www.k-startup.go.kr/afile/fileDownload/v1PPvhvag5uJPhDRaDFcafA1AVl9V-ohmMa2M-l53GXuIwwQ)
-- [KOR9_3.txt](https://www.k-startup.go.kr/afile/fileDownload/v1UXYGgm3Q9CgSkxoGB6_QC_HFFDg0sjMgO5h9c6OIDGsTUg)
-- [KOR9_4.txt](https://www.k-startup.go.kr/afile/fileDownload/v1rMoi7kRYdottPLuT9lddqYE8AzuGtYjgDbkUjR_QtMTr-w)
+- [KOR9.png](https://www.k-startup.go.kr/afile/fileDownload/v1loNxMRaQRyCj9T5CJElIGQIH5SPJz2d3mJ-ybLMrnMcV5A)
+- [KOR9 4.png](https://www.k-startup.go.kr/afile/fileDownload/v1-M6QFtKoWKmdVoTjjRXyDByIcepuq71mAxdfe-Zf-DeHsg)
+- [KOR9 3.png](https://www.k-startup.go.kr/afile/fileDownload/v1lHBCpdShRZovTKNzkB3v1bHrIlLXP6zpnkOJc2cUoXNqlQ)
+- [KOR9.txt](https://www.k-startup.go.kr/afile/fileDownload/v1iDSlK94HOtEwod5ERaSAbv0S_FHaeh5YL-NEARiwndiV4A)
+- [KOR9_3.txt](https://www.k-startup.go.kr/afile/fileDownload/v1_a9fEC4lvsgrVeu9MEkFOGaTN3ioRnUt2BD24gAkBaVunA)
+- [KOR9_4.txt](https://www.k-startup.go.kr/afile/fileDownload/v1edFAUQzNQA_s5W9bSyP8bAYgyy-b-t5zDq8wS2SMUESz6w)
 
-## 96. [2027년 청년농산업 창업지원센터 보육생  모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179685)
+## 98. [2027년 청년농산업 창업지원센터 보육생  모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179685)
 
 - **기관**: 경북대학교 상주캠퍼스 청년농산업 창업지원센터
 - 주관 교육기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 경북
@@ -10910,13 +11147,13 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [1. 청년농산업 창업지원센터 지원신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v13biCPE3M3PLCnecNq0TZ_3TdyNTUnINPv7jCQ3I91zuHCQ)
-- [2. 개인정보동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1mTngf3q5sS3mdZ05El86uwIQr3ABhblwOh9ZBv3hfNt3ew)
-- [청년농산업 예비창업자 모집 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1fU3vSqlm2-OsOKOq8hGa6XKv_dCwojuejVj4stw7_jsnqA)
-- [경북대(상주)청년농산업창업지원센터 모집공고 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1_0q8XZHEaE9WhzBYtyzQtSyvl0sPv_10L-ZNXWH5e3Nfww)
-- [경북대(상주)청년농산업창업지원센터 모집공고 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1Uz9nBLjWvw4Zp8NxHXba4gZCmOo73MXv9O3OS-53oU0vCQ)
+- [1. 청년농산업 창업지원센터 지원신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1pQliCxj9-jhzDSfJlJElXR6Ki896TYVuJ8159CP1dX5c5g)
+- [2. 개인정보동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1f-VJa1D5p5XmsaaWkfd9i9FSPM5RxAn5rnSMAzUWQhKV7g)
+- [청년농산업 예비창업자 모집 공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1He9yMbRe8pHt59m3kcbjH5-q5E4gLqdzZ4YDGVD0sAX0Mg)
+- [경북대(상주)청년농산업창업지원센터 모집공고 포스터.jpg](https://www.k-startup.go.kr/afile/fileDownload/v1ylSacim5QqoXjP1rM4GmaMPJWg3d6sFs72kMJXkBQxxVjQ)
+- [경북대(상주)청년농산업창업지원센터 모집공고 포스터.txt](https://www.k-startup.go.kr/afile/fileDownload/v1r8dwYy18vh83mAe7k3PDN4Pj9yE1X1U1vu6f3tN-F_JzEA)
 
-## 97. [LH한국토지주택공사 판교제2테크노밸리 기업지원허브 업무지원시설(지상 1층 115호실) 임대공급 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179577)
+## 99. [LH한국토지주택공사 판교제2테크노밸리 기업지원허브 업무지원시설(지상 1층 115호실) 임대공급 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179577)
 
 - **기관**: 한국토지주택공사
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 경기
@@ -11026,11 +11263,11 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임2.판교기업지원허브_업무지원시설(지상1층_115호실)_임대공급_공고문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1orRvI3OuCqRS8qeBwuVDwj74j4CeiBS7fIBK0DUz_H07LA)
-- [붙임3.임대공급신청서등_양식(판교_기업지원허브_업무지원시설).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1ItcS6_XvjOfxvRJk3VOISQC-OgN4aMX995f8UXrPPQII7g)
-- [붙임4.도면_및_임대조건.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Mg667qr-0fuIOs-Xpwa_dZ8Q5HHdVTczc8Au5FFQSHobGg)
+- [붙임2.판교기업지원허브_업무지원시설(지상1층_115호실)_임대공급_공고문.hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1_CTUXI12z9MqtbWbqr6-OZUOibYV4XF9Hl0KDR-Zv5SSog)
+- [붙임3.임대공급신청서등_양식(판교_기업지원허브_업무지원시설).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1Z7oVcdzfB-_nKWrBHIQeFMcrkhpKS78NRZ-xRa1N0svdPw)
+- [붙임4.도면_및_임대조건.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1kZdfsOcbr8SLpN_YbwfUl0B_HGPu8kxOh4Vj1cEReFS80Q)
 
-## 98. [LH한국토지주택공사 판교제2테크노밸리 기업지원허브 업무지원시설  선착순 수의계약 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177944)
+## 100. [LH한국토지주택공사 판교제2테크노밸리 기업지원허브 업무지원시설  선착순 수의계약 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177944)
 
 - **기관**: 한국토지주택공사
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 경기
@@ -11143,14 +11380,14 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [붙임1. 판교기업지원허브_업무지원시설_임대공급_수의계약_공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1TFOWMnsYAU3t9S6bfxop65NZKgT4MPgR_QI79Rtd8Ze6Xg)
-- [붙임2_판교기업지원허브_업무지원시설_임대공급신청서(양식).hwp](https://www.k-startup.go.kr/afile/fileDownload/v12ZpyVR_jeNcZeziuYINHyAOrIRAZ1IebCasJSLNkIfbmBQ)
-- [붙임2_개인정보_수집_및_이용_동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1q4gwy-3oqqt-N3md3J4g-kDlhT-7X7Y1sm0rVVZIUtnyfA)
-- [2605_판교기업지원허브_업무지원시설_팜플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v14GJ3-AbY0MIlpqVvfTA5ZeEi0yVd4pvX7YreN84pmu1hKQ)
-- [판교기업지원허브_업무지원시설_165호.jpeg](https://www.k-startup.go.kr/afile/fileDownload/v1VjMJ8VJhxi3HScnIWp6o9h1i30SXoQl84oCuM4sA8UbslA)
-- [판교기업지원허브_업무지원시설_166호.jpeg](https://www.k-startup.go.kr/afile/fileDownload/v1yL7ydSeXjQP-FC7XBznYV_8Rk_HIYkc7z6jc8mDX9-NYSA)
+- [붙임1. 판교기업지원허브_업무지원시설_임대공급_수의계약_공고문.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1liMj5FjD-L4Hg17FRzXq29Lgyf9eS-kY-MS7Zoug9OUiZg)
+- [붙임2_판교기업지원허브_업무지원시설_임대공급신청서(양식).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1AY7uhjq5EiAYvFsX90-bSPINdwY88GR1EgicV2fnjxwlaQ)
+- [붙임2_개인정보_수집_및_이용_동의서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1MJlrBzJVqLM3OmiToTosPHCsHm_kAoeJjnjNLLBpM2TD_g)
+- [2605_판교기업지원허브_업무지원시설_팜플렛.pdf](https://www.k-startup.go.kr/afile/fileDownload/v15uE3S7evHnNalKWnZDjNKHCmKWLkWB9NhTptIa7pGC4i-g)
+- [판교기업지원허브_업무지원시설_165호.jpeg](https://www.k-startup.go.kr/afile/fileDownload/v1FVZ801LQ8xQobvufIu2j-gRvtd9l46PrP54FeOWwRzGN3Q)
+- [판교기업지원허브_업무지원시설_166호.jpeg](https://www.k-startup.go.kr/afile/fileDownload/v1qIjhi2zW_Nu3qedLZMOhsofRWMs-A2dhdb7WWd47ll63Kg)
 
-## 99. [27년  창업지원사업대비 IR피칭 역량강화 무료특강(비대면 줌)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177721)
+## 101. [27년  창업지원사업대비 IR피칭 역량강화 무료특강(비대면 줌)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177721)
 
 - **기관**: 디지플래닛
 - 주관 민간 · 분야 멘토링ㆍ컨설팅ㆍ교육 · 지역 전국
@@ -11243,10 +11480,10 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [27년 창업지원사업대비 IR피칭 역량강화 무료특강(비대면 줌).png](https://www.k-startup.go.kr/afile/fileDownload/v1-3OB-AMeMnHZUdhuqAb1tSuLTddFIBMJyCK71Z8xHJAzXA)
-- [27년 창업지원사업대비 IR피칭 역량강화 무료특강(비대면 줌).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v19uYYcFu-Z3e40QnYEwVpeCO3x2LBYH1NzxtUUXIxkQbSxQ)
+- [27년 창업지원사업대비 IR피칭 역량강화 무료특강(비대면 줌).png](https://www.k-startup.go.kr/afile/fileDownload/v1fHSq9xMIYDjlF91JAyecOUsSFF5DWEy3HbPaU7NsxHmYBw)
+- [27년 창업지원사업대비 IR피칭 역량강화 무료특강(비대면 줌).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1fLnuCh-o7qudJLGSyRfX69UPX2odMnSxeODkrwyAZhft9g)
 
-## 100. [2027년 중앙부처 및 지방정부 창업지원사업 통합공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009)
+## 102. [2027년 중앙부처 및 지방정부 창업지원사업 통합공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009)
 
 - **기관**: 중소벤처기업부장관
 - 주관 공공기관 · 분야 사업화 · 지역 전국
@@ -11324,10 +11561,10 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [(공고문)2027년도 중앙부처 및 지방정부 창업지원사업 통합공고(제2026-693호, 2026.12.24).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1xKAF2hhbWxn_yxfUKuGBIY61Ai1jChSv7lsfa6EKEYSoGg)
-- [(공고문)2027년도 중앙부처 및 지방정부 창업지원사업 통합공고(제2026-693호, 2026.12.24).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1Mm4dtKa_ZKP8LayqJbIs1Cc6JIK8bhfAWFROPkZwk-WrZg)
+- [(공고문)2027년도 중앙부처 및 지방정부 창업지원사업 통합공고(제2026-693호, 2026.12.24).hwpx](https://www.k-startup.go.kr/afile/fileDownload/v1ckEZajaa6f1c3a-cYPRYf8y1MAnHY2SNWcLey0k_ekp5pQ)
+- [(공고문)2027년도 중앙부처 및 지방정부 창업지원사업 통합공고(제2026-693호, 2026.12.24).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1fr2qdzMfkZCQHvGeNoYMEYIHl49T4XDknqbRBrlj7e1N9A)
 
-## 101. [2026년 ICT혁신센터 입주기업 모집공고(상시)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177493)
+## 103. [2026년 ICT혁신센터 입주기업 모집공고(상시)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177493)
 
 - **기관**: (재)충북과학기술혁신원
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 전국
@@ -11441,11 +11678,11 @@ ICT혁신센터 전경.png
 목록
 
 **첨부파일**:
-- [ICT혁신센터 전경.png](https://www.k-startup.go.kr/afile/fileDownload/v1cFuwNwJw0qWIfTwe95PlFPBEHfxykd0DK64ud1wOIqFU6w)
-- [붙임 1. (공고문) ICT혁신센터 입주공고문(상시).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1u66sWklesF8O5EV3w3rMk6MpAJDHih-I1rBlC18mtL0jlQ)
-- [붙임 2. (신청서) ICT혁신센터 입주기업 신청서류(상시).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1hrrvWVVp0GNZbswXGSsZVBbYVPIiDbK4CaXUtK_8q1fLzA)
+- [ICT혁신센터 전경.png](https://www.k-startup.go.kr/afile/fileDownload/v1KFP7vDCv-J3f8pDuclDaeoolhyoSdMPcheXIlvVqI8HdCQ)
+- [붙임 1. (공고문) ICT혁신센터 입주공고문(상시).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1Wur6O065iS-lR8ccOYsh692CAG26EycXgB1u_ZGU8qX1zw)
+- [붙임 2. (신청서) ICT혁신센터 입주기업 신청서류(상시).hwp](https://www.k-startup.go.kr/afile/fileDownload/v1xS8AW1e6jkFOWeaa5fkyNL8ClXgMImjFkm3TRyeJfnrUJw)
 
-## 102. [민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고  (Announcement on the Call for Applications for  Recommendation for Special Naturalization of Outstanding  Private-Sector Talent)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176286)
+## 104. [민간기업 분야 우수인재 특별귀화 추천 신청 모집 공고  (Announcement on the Call for Applications for  Recommendation for Special Naturalization of Outstanding  Private-Sector Talent)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176286)
 
 - **기관**: 중소벤처기업부 장관
 - 주관 공공기관 · 분야 사업화 · 지역 전국
@@ -11544,11 +11781,11 @@ Notice_Call_for_Applications_Special_Naturalization_Recommendation.pdf
 목록
 
 **첨부파일**:
-- [민간기업 분야 우수인재 특별귀화 추천 신청 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1I8GqxnY_3viVo6ZhYJPnAabhiaqW2JxoRvmJ0fwVK8V1Og)
-- [Notice_Call_for_Applications_Special_Naturalization_Recommendation.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1afT98iL01lKf6j2aMNUeYKISaZ2Mxo0eJhiF8JkcIfTVKA)
-- [(제출 양식, Submission Form) 특별귀화 추천 신청, Application for Recommendation for Special Naturalization.docx](https://www.k-startup.go.kr/afile/fileDownload/v1dfADSYNE2lrnWSq9a1yk86GXNxghRPns39rqwntxbqjtGQ)
+- [민간기업 분야 우수인재 특별귀화 추천 신청 모집공고.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1r77NMlZ7onngSbo8qpAA1TNGIb514WE7ViBTDiUuStcimg)
+- [Notice_Call_for_Applications_Special_Naturalization_Recommendation.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1cCu7IVeLpqXvRSi0MLUyTvM17IhMA5ashphfgwBRVPtSPQ)
+- [(제출 양식, Submission Form) 특별귀화 추천 신청, Application for Recommendation for Special Naturalization.docx](https://www.k-startup.go.kr/afile/fileDownload/v1ie6jowdvLsGsJ1BUpTEwSYUQT7LPJmyIoAY-0Jgi5MwQTg)
 
-## 103. [Startup Korea Special Visa Announcement on Application for Recommendations for the “Startup Korea Special Visa”](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=171419)
+## 105. [Startup Korea Special Visa Announcement on Application for Recommendations for the “Startup Korea Special Visa”](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=171419)
 
 - **기관**: Minister of SMEs and Startups
 - 주관 공공기관 · 분야 인력 · 지역 전국
@@ -11651,13 +11888,13 @@ Consent to provision, use and collection of personal information.docx
 목록
 
 **첨부파일**:
-- [241203 스타트업 코리아 특별비자 추천 수시 신청 공고문(국문).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1YvH8b2jeCzlhgDHMyJl8ZiaNvZsLvx4Y0xbBLTnk1O4yzA)
-- [Announcement on Application for Recommendations for the “Startup Korea Special Visa”.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1IVsAZfcRzSduHL3LayfdWDJ0vFHbqSCvT00L9-x6OjRdrg)
-- [Recommendation application form.docx](https://www.k-startup.go.kr/afile/fileDownload/v1PLulPCtZFtjwksYZKU6kwWP1r8s-k70uuZ86bGmRNal-cA)
-- [Business Plan.docx](https://www.k-startup.go.kr/afile/fileDownload/v17-bW7l8R1ZNbjsifmts3sP0x1-cyazgurmNR8d3R3fXDhg)
-- [Consent to provision, use and collection of personal information.docx](https://www.k-startup.go.kr/afile/fileDownload/v1XjE0AeJsx_RMVkijbIJBYvEa1re_2RR8djkMCqrTQ4pUow)
+- [241203 스타트업 코리아 특별비자 추천 수시 신청 공고문(국문).pdf](https://www.k-startup.go.kr/afile/fileDownload/v1IyrdkjKy4XDAx9aJF0-oLMzHFdW_bgycI-TC-Z7cfCoPMg)
+- [Announcement on Application for Recommendations for the “Startup Korea Special Visa”.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1_QPVHb58GCu0f6okiHXbHqOIge6Fp06Q6bKoxCg3MlqH2g)
+- [Recommendation application form.docx](https://www.k-startup.go.kr/afile/fileDownload/v1n9CoN7hq0mo1ER95OmwDBifeDnLQ3Axg40HxP_RUH9xSvQ)
+- [Business Plan.docx](https://www.k-startup.go.kr/afile/fileDownload/v1idxReT8uZpHDpY11f_KrYmvUapiSHdY1vdT6UPoV-MYzug)
+- [Consent to provision, use and collection of personal information.docx](https://www.k-startup.go.kr/afile/fileDownload/v11YhN0gPO0ip88UGRdAOUV39-4hYzIeJAkAYhyh8dfsY8sg)
 
-## 104. [부산글로벌테크비즈센터 입주기관(기업) 모집공고(수시모집)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177241)
+## 106. [부산글로벌테크비즈센터 입주기관(기업) 모집공고(수시모집)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177241)
 
 - **기관**: 연구개발특구진흥재단
 - 주관 공공기관 · 분야 시설ㆍ공간ㆍ보육 · 지역 부산
@@ -11778,8 +12015,8 @@ K-Startup에 공고되는 정보는 해당 기관의 요청에 의해 제공됩�
 목록
 
 **첨부파일**:
-- [[공고문] 부산글로벌테크비즈센터(B-TBC) 입주 공고문(신청 안내자료)_수시모집.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1V3TcQ7pI9hF71n7jZWgksyNOzwv1nhh3PSKAZOl20LbtZg)
-- [붙임1. 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1GDutY4f3q7EwkO-_oDOL7LgI5_K1caedTejgNac5Q_cOyQ)
-- [붙임2-1. 비제조업 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1ytN1bJ14-T-jTs0iKq8pfRVQ3jBm0_G1Y_gYlyen38BBCA)
-- [붙임2-2. 제조업 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v13rWZY01cNOXtdVDaLQR4wGVY-8HiJT-3ElGwVlK-JWIM7Q)
-- [붙임3. 부산특구 R&D(미음일반산업단지) 허용업종 분류표.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1OMPjIqf1YU5StFVXiia863ZLeVpUAJ9j3rtEbMnQc57uwQ)
+- [[공고문] 부산글로벌테크비즈센터(B-TBC) 입주 공고문(신청 안내자료)_수시모집.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1QN6Lyx71ZkYlSPjEkSxm5BuyZJpAYbZDvJzjJ7_k6qpGiQ)
+- [붙임1. 입주신청서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1chwQLnJ3NCmrSLvtPjSbAa2ox1NrM66P9YXhC0XvSpojPw)
+- [붙임2-1. 비제조업 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1FmFe8N0wpzWe0LXT-MlwrJZCOTJ6CQXK7GJDw3lMpVe8iA)
+- [붙임2-2. 제조업 사업계획서.hwp](https://www.k-startup.go.kr/afile/fileDownload/v1jvPXbq3y4P3G0NvHW5PB_RvhBLkZmPgv5DalJyDyn1iMzA)
+- [붙임3. 부산특구 R&D(미음일반산업단지) 허용업종 분류표.pdf](https://www.k-startup.go.kr/afile/fileDownload/v1A0_OoHEth5_8a6KV24v3UHILP_6SX7r3WC5QHknniAhtvg)
