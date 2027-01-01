@@ -16,6 +16,7 @@ PROBE_HOSTS = ("apis.data.go.kr", "www.k-startup.go.kr", "github.com")
 
 # 종료 코드 — 서버 예약(server/grants.service)이 이 값으로 재시도 여부를 정한다
 EXIT_RETRY = 75  # 잠시 뒤 다시 하면 될 수 있음
+EXIT_MAINTENANCE = 76  # 상대 사이트 점검 중. GitHub 예비 실행은 실패로 치지 않는다
 EXIT_CONFIG = 78  # 인증키 문제 등, 다시 해도 같음
 
 

@@ -7,7 +7,7 @@ import time
 
 import requests
 from bs4 import BeautifulSoup
-from runlog import CollectError
+from runlog import EXIT_MAINTENANCE, CollectError
 
 SITE = "https://www.k-startup.go.kr"
 LIST_URL = f"{SITE}/web/contents/bizpbanc-ongoing.do"
@@ -29,6 +29,11 @@ HEADERS = {
     "Referer": LIST_URL,
 }
 
+# 점검 중에는 어느 주소로 가도 안내 페이지(…/sorryPage/…)로 넘어간다 (2027-01-01 확인)
+MAINTENANCE_URL = "/sorrypage/"
+MAINTENANCE_TITLE_RE = re.compile(r"시스템\s*(?:중단|점검)")
+PERIOD_RE = re.compile(r"\d{4}\.\s*\d{1,2}\.\s*\d{1,2}\..*?~.*?\d{1,2}:\d{2}")
+
 ATTACHMENT_HREF_RE = re.compile(r"/afile/fileDownload/")
 ATTACHMENT_NAME_RE = re.compile(
     r"[^\n\r\t/\\<>|:*?\"]+?\."
@@ -42,6 +47,34 @@ BUTTON_TEXT_RE = re.compile(
 
 def detail_url(sn) -> str:
     return f"{LIST_URL}?schM=view&pbancSn={sn}"
+
+
+def raise_if_maintenance(resp: requests.Response) -> None:
+    """점검 안내 페이지면 멈춘다. 고장과 구분되도록 종료 코드를 따로 쓴다."""
+    soup = BeautifulSoup(resp.content, "html.parser")
+    title = soup.title.get_text(" ", strip=True) if soup.title else ""
+    if MAINTENANCE_URL not in resp.url.lower() and not MAINTENANCE_TITLE_RE.search(
+        title
+    ):
+        return
+    period = PERIOD_RE.search(" ".join(soup.get_text(" ", strip=True).split()))
+    raise CollectError(
+        f"K-Startup 점검 중 (안내된 기간: {period[0] if period else '알 수 없음'})"
+        " — 기존 결과를 유지",
+        EXIT_MAINTENANCE,
+    )
+
+
+def open_site() -> requests.Session:
+    """목록 페이지에 들러 쿠키를 받고, 사이트가 점검 중인지 본다."""
+    session = requests.Session()
+    try:
+        resp = session.get(LIST_URL, headers=HEADERS, timeout=TIMEOUT)
+    except requests.RequestException as e:
+        print(f"[detail] 첫 접속 실패 (계속 진행): {e}")
+    else:
+        raise_if_maintenance(resp)
+    return session
 
 
 def extract_body(soup: BeautifulSoup) -> str:
@@ -80,6 +113,7 @@ def fetch_detail(session: requests.Session, sn) -> dict:
         resp = session.get(detail_url(sn), headers=HEADERS, timeout=TIMEOUT)
     except requests.RequestException as e:
         return {"error": str(e)}
+    raise_if_maintenance(resp)  # 수집하는 도중에 점검이 시작될 수도 있다
     if resp.status_code != 200:
         return {"error": f"HTTP {resp.status_code}"}
     soup = BeautifulSoup(resp.text, "html.parser")
@@ -91,12 +125,7 @@ def fetch_detail(session: requests.Session, sn) -> dict:
 
 def fetch_details(sns: list) -> dict:
     """상세 페이지를 모두 받고, 실패한 것만 모아 다시 받는다."""
-    session = requests.Session()
-    try:
-        session.get(LIST_URL, headers=HEADERS, timeout=TIMEOUT)  # 쿠키 확보
-    except requests.RequestException as e:
-        print(f"[detail] 첫 접속 실패 (계속 진행): {e}")
-
+    session = open_site()
     details: dict = {}
     pending = sns
     for wait in (0, *RETRY_WAITS):

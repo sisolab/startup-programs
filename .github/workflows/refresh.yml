@@ -22,6 +22,7 @@ jobs:
     outputs:
       needed: ${{ steps.check.outputs.needed }}
       since: ${{ steps.check.outputs.since }}
+      hours: ${{ steps.check.outputs.hours }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -37,6 +38,7 @@ jobs:
           echo "since=$now" >> "$GITHUB_OUTPUT"
           last=$(jq -er .fetched_at grants.json) || last='1970-01-01T00:00:00Z'
           hours=$(( (now - $(date -u -d "$last" +%s)) / 3600 ))
+          echo "hours=$hours" >> "$GITHUB_OUTPUT"
           if [[ "$IS_BACKUP" == 'true' ]] && (( hours < 12 )); then
             echo "${hours}시간 전에 갱신됨 — 건너뜀"
             echo 'needed=false' >> "$GITHUB_OUTPUT"
@@ -87,14 +89,26 @@ jobs:
         if: steps.recent.outputs.skip != 'true'
         run: uv sync --frozen
 
+      # 76 = K-Startup 점검 중. 고장이 아니므로 실패로 치지 않는다(실패 메일이 안 간다).
+      # 다만 일주일 넘게 갱신이 없으면 점검 안내가 떠 있어도 실패로 알린다.
       - name: Generate grants.md / grants.json
+        id: generate
         if: steps.recent.outputs.skip != 'true'
         env:
           KSTARTUP_API_KEY: ${{ secrets.KSTARTUP_API_KEY }}
-        run: uv run python scripts/generate.py
+          HOURS: ${{ needs.check.outputs.hours }}
+        run: |
+          rc=0
+          uv run python scripts/generate.py || rc=$?
+          if (( rc == 76 && HOURS < 168 )); then
+            echo '::notice::K-Startup 점검 중이라 건너뜀 — 기존 결과를 유지'
+            echo 'maintenance=true' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          exit "$rc"
 
       - name: Commit and push if changed
-        if: steps.recent.outputs.skip != 'true'
+        if: steps.recent.outputs.skip != 'true' && steps.generate.outputs.maintenance != 'true'
         run: |
           if [[ -z "$(git status --porcelain grants.md grants.json)" ]]; then
             echo "변경 없음 — 스킵"

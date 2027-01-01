@@ -12,7 +12,7 @@ import os
 from datetime import UTC, datetime
 from pathlib import Path
 
-from detail import fetch_details
+from detail import fetch_details, open_site
 from kstartup_api import fetch_active
 from render import build_item, build_markdown
 from runlog import KST, run
@@ -52,6 +52,7 @@ def warn_if_poor(items: list[dict]) -> None:
 def main() -> None:
     load_env_local()
     now = datetime.now(KST)
+    open_site()  # 점검 중이면 목록을 받기 전에 여기서 멈춘다
     notices = fetch_active(now.strftime("%Y%m%d"))
     if limit := os.environ.get("SAMPLE_LIMIT"):
         notices = notices[: int(limit)]
